@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#F7F3EC" id="themeColor">
+<script>
+(function () {
+  try {
+    var t = localStorage.getItem('hn-theme');
+    if (!t) t = window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+    document.documentElement.setAttribute('data-theme', t);
+  } catch (e) { document.documentElement.setAttribute('data-theme', 'light'); }
+})();
+</script>
+<title>Humanity&#39;s First Exam tests AI reliability | hey.nous</title>
+<meta name="description" content="Google DeepMind launched Humanity&#39;s First Exam, a 544-prompt benchmark that tests whether AI models get simple questions right every time. The results, the gap, and what it means.">
+<link rel="canonical" href="https://nous.my.id/en/articles/google-humanitys-first-exam/">
+<link rel="alternate" hreflang="en" href="https://nous.my.id/en/articles/google-humanitys-first-exam/">
+<link rel="alternate" hreflang="id" href="https://nous.my.id/id/artikel/google-humanitys-first-exam-uji-keandalan-ai/">
+<link rel="alternate" hreflang="x-default" href="https://nous.my.id/en/">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Humanity&#39;s First Exam tests AI reliability | hey.nous">
+<meta property="og:description" content="Google DeepMind launched Humanity&#39;s First Exam, a 544-prompt benchmark that tests whether AI models get simple questions right every time. The results, the gap, and what it means.">
+<meta property="og:url" content="https://nous.my.id/en/articles/google-humanitys-first-exam/">
+<meta property="og:image" content="https://nous.my.id/assets/covers/cover-google-humanitys-first-exam.jpg">
+<meta property="og:site_name" content="hey.nous">
+<meta property="og:locale" content="en_US">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Humanity&#39;s First Exam tests AI reliability | hey.nous">
+<meta name="twitter:description" content="Google DeepMind launched Humanity&#39;s First Exam, a 544-prompt benchmark that tests whether AI models get simple questions right every time. The results, the gap, and what it means.">
+<meta name="twitter:image" content="https://nous.my.id/assets/covers/cover-google-humanitys-first-exam.jpg">
+<meta property="article:published_time" content="2026-11-29">
+<meta property="article:modified_time" content="2026-11-29">
+<meta property="article:author" content="hey.nous">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"NewsArticle","headline":"Google's Humanity's First Exam tests whether AI can get the easy stuff right, every time","description":"Google DeepMind launched Humanity&#39;s First Exam, a 544-prompt benchmark that tests whether AI models get simple questions right every time. The results, the gap, and what it means.","image":["https://nous.my.id/assets/covers/cover-google-humanitys-first-exam.jpg"],"datePublished":"2026-11-29","dateModified":"2026-11-29","inLanguage":"en","author":{"@type":"Organization","name":"hey.nous","url":"https://nous.my.id/"},"publisher":{"@type":"Organization","name":"hey.nous","url":"https://nous.my.id/","logo":{"@type":"ImageObject","url":"https://nous.my.id/assets/nous-master.jpg"}},"mainEntityOfPage":{"@type":"WebPage","@id":"https://nous.my.id/en/articles/google-humanitys-first-exam/"}}</script>
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-NRJSD87GJV"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-NRJSD87GJV');</script>
+<link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/assets/favicon-32x32.png" type="image/png" sizes="32x32">
+<link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,100..900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/styles.css?v=f1a929fc">
+<link rel="alternate" type="application/rss+xml" title="hey.nous RSS (EN)" href="/en/feed.xml">
+</head>
+<body>
+<div class="ticker ticker-top" aria-hidden="true">
+  <div class="ticker-track"><span>Stay curious <span class="sep">✦</span> Stay ahead <span class="sep">✦</span> AI, explained <span class="sep">✦</span> Verified news <span class="sep">✦</span></span><span>Stay curious <span class="sep">✦</span> Stay ahead <span class="sep">✦</span> AI, explained <span class="sep">✦</span> Verified news <span class="sep">✦</span></span></div>
+</div>
+<a class="skip" href="#main">Skip to main content</a>
+<header class="site-header">
+  <div class="container bar">
+    <a class="wordmark" href="/en/" aria-label="hey.nous — Home">hey<span class="dot">.</span>nous</a>
+    <nav class="site-nav" id="siteNav" aria-label="Main navigation">
+      <a href="/en/">Home</a>
+      <a href="/en/news/" aria-current="page">News</a>
+      <a href="/en/explainers/">Explainers</a>
+      <a href="/en/tools/">Tools</a>
+      <a href="/en/works/">Works</a>
+      <a href="/en/about/">About</a>
+    </nav>
+    <div class="header-right">
+      <a class="search-link" href="/en/search/">Search</a>
+      <button class="theme-toggle" id="themeToggle" type="button" aria-label="Toggle dark mode" aria-pressed="false">
+        <svg class="sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4.5" fill="currentColor" stroke="none"/><path d="M12 2.5v2.2M12 19.3v2.2M2.5 12h2.2M19.3 12h2.2M5 5l1.6 1.6M17.4 17.4L19 19M5 19l1.6-1.6M17.4 6.6L19 5"/></svg>
+        <svg class="moon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20 13.2A8.2 8.2 0 1 1 10.8 4 6.6 6.6 0 0 0 20 13.2z"/></svg>
+      </button>
+      <button class="menu-btn" id="menuBtn" aria-expanded="false" aria-controls="siteNav">Menu</button>
+    </div>
+  </div>
+</header>
+<main id="main">
+<div class="reading-progress" aria-hidden="true"><span id="readingProgress"></span></div>
+<article>
+  <div class="article-head">
+    <nav class="crumbs" aria-label="Breadcrumb">
+      <a href="/en/">Home</a> &nbsp;/&nbsp; News
+    </nav>
+    <div class="card-chips"><span class="chip">News</span></div>
+    <h1>Google&#39;s Humanity&#39;s First Exam tests whether AI can get the easy stuff right, every time</h1>
+    <p class="dek">Google DeepMind launched Humanity&#39;s First Exam on November 24, 2026, a benchmark of 544 simple questions that checks whether frontier models answer correctly every time, not just once. The best model still fails about 1 in 13 families, and most failures come from misreading images.</p>
+    <p class="byline"><time datetime="2026-11-29">29 Nov 2026</time> &nbsp;•&nbsp; 4 min read</p>
+    <figure><div class="hero-illus"><img src="/assets/covers/cover-google-humanitys-first-exam-800.webp" srcset="/assets/covers/cover-google-humanitys-first-exam-800.webp 800w, /assets/covers/cover-google-humanitys-first-exam.webp 2048w" sizes="720px" alt="Abstract illustration of a glowing exam paper with simple shapes and checkmarks, navy and orange on a cream background" width="2048" height="1152"></div>
+       <figcaption class="caption">Editorial illustration. Credit: Hey Nous.</figcaption></figure>
+  </div>
+  <div class="prose">
+    <div class="takeaways"><h2>Key takeaways</h2><ul><li>Google DeepMind launched Humanity&#39;s First Exam on November 24, 2026, a benchmark of 544 elementary text and image prompts across 20 foundational capabilities, hosted on Kaggle with a live leaderboard.</li><li>The benchmark measures consistency, not one-off ability: each question comes in a family of four variants, and a model only passes a family if it gets all 16 attempts right.</li><li>The top five models score 96 to 98 percent on a single attempt but average only 85.8 percent on the strict family metric, led by GPT-6.2 Astra at 92.4 percent.</li><li>About 73 percent of wrong answers trace to visual perception, mostly misjudging positions and miscounting objects, and extra reasoning helps far less on visual tasks than on text.</li><li>Only 112 of the 544 prompts are public; the other 432 stay private so models cannot be trained on the answers, and a Kaggle competition through December 15 invites the public to submit everyday questions models still get wrong.</li></ul></div>
+    <h2>What happened</h2>
+<p>Google DeepMind launched <span class="hl">Humanity&#39;s First Exam</span> on November 24, 2026, a benchmark that asks frontier AI models a deliberately different question from the usual leaderboards. Not whether a model can solve a hard problem once, but whether it can solve an easy one every single time.</p>
+<p>The exam is hosted on Kaggle and comes with a live leaderboard plus a technical report that evaluates 18 frontier and fast-tier models from Google, OpenAI, and Anthropic. It was announced on the Google blog by DeepMind research scientist Oran Kelly, who leads the project.</p>
+<p>The name is a deliberate counterpoint to Humanity&#39;s Last Exam, the 2,500-question test of expert-level math, science, and reasoning. This one goes the other way: 544 elementary text and image prompts across 20 foundational capabilities, from counting objects in a picture to following a formatting constraint. Every prompt in the final set was answered correctly by at least three of four independent human raters, so the bar is set at tasks people find straightforward.</p>
+<p>One example asks a model to list the color of the third letter of each word in a neon sign, in order. The answer is green; yellow; white; blue; blue. Another asks how many coffee mugs in the foreground have no steam rising from them. The answer is four. Models that can help prove theorems still fail questions like these.</p>
+<h2>How the exam actually scores reliability</h2>
+<p>The design is what makes the benchmark interesting. The 544 prompts are grouped into 136 families of four: one seed question plus three variants that change the wording, the objects, or the visual layout while keeping the underlying task the same. Each prompt is attempted six times, so a family means 16 scored answers.</p>
+<p>A model gets full credit for a family only when all 16 answers are correct. That strict measure is called <span class="hl">family pass⁴</span>, and it is the benchmark&#39;s headline number. The companion measure, family pass@4, asks only whether at least one of the 16 attempts was right, which is the capability ceiling. The distance between the two is the <span class="hl">Family Reliability Gap</span>.</p>
+<aside class="infobox infobox-info"><p class="infobox-label">Family pass⁴</p><p>A family counts as passed only if a model answers all four variants correctly across all four attempts each, 16 correct answers in total. One slip anywhere in the family, and the whole family scores zero. It is a deliberately harsh way to measure the reliability floor rather than the capability ceiling.</p>
+</aside><p>The results show why the distinction matters. The top five models reach 96 to 98 percent on a single attempt and 100 percent on the ceiling measure, yet they average only 85.8 percent on family pass⁴. GPT-6.2 Astra leads at 92.4 percent, followed by GPT-6.2 Sol at 86.9 percent and Gemini 4 Neon at 85.8 percent. GPT-6 Astra scores 83.4 percent and Gemini 4 Carbon 80.5 percent. Across all 18 models, the Family Reliability Gap ranges from 7.6 to 80.1 percentage points.</p>
+<p>One detail stands out for anyone picking a model: Google&#39;s balanced-tier Gemini 4 Neon beats its own flagship Gemini 4 Carbon on the reliability floor, 85.8 percent against 80.5 percent. A model&#39;s place on a general leaderboard is not a reliable guide to how consistently it handles simple work.</p>
+<aside class="infobox infobox-ringkasan"><p class="infobox-label">Summary</p><p>Humanity&#39;s First Exam groups 544 simple prompts into 136 families of four variants and only credits a family when all 16 attempts are correct. The best model, GPT-6.2 Astra, passes 92.4 percent of families, while the top five average 85.8 percent despite near-perfect single-attempt scores.</p>
+</aside><h2>Where the models actually fail</h2>
+<p>The failures cluster in one place. About 73 percent of wrong answers involve visual perception: misjudging positions, directions, or paths accounts for 31 percent, and miscounting objects for another 23 percent. The top nine models score 83 to 97 percent on text-only families but only 64 to 89 percent on multimodal ones.</p>
+<p>Extra reasoning helps, but unevenly. Giving a model more thinking time corrects some mathematical and text-based mistakes, yet produces much smaller gains on visual tasks. Asking a model to think harder does not reliably fix something it failed to see in the first place.</p>
+<p>The failures are also hard to predict. Among the top 12 models, 61 to 85 percent of families containing failures had errors concentrated in just one of their four variants, with the other three answered correctly every time. A model can look like it understands a task perfectly until one small change exposes an error. In 8 percent of wrong answers, models answered a familiar version of a puzzle or accepted a false premise instead of responding to the details actually given.</p>
+<p>Google also built the benchmark to resist gaming. Only 112 prompts are public, released under a CC-BY-4.0 license, while 432 stay private so vendors cannot train on the full test set. Alongside the leaderboard, Google is running a three-week Kaggle competition through December 15, offering $50,000 in Kaggle prizes for everyday questions that today&#39;s models still get wrong, to keep the dataset current.</p>
+<h2>What it means for you</h2>
+<p>If you use AI to read screenshots, count items in photos, extract text from images, or follow detailed instructions, this benchmark is about your daily experience, not an abstract ranking. A convincing first answer does not guarantee the next one will match, and the failure may land on the one variant you did not check.</p>
+<p>Three habits follow directly from the findings. Repeat important questions, especially when the answer involves counting, calculations, or detailed instructions. Rephrase the request without changing its meaning and see whether the answer stays the same. And inspect visual answers against the original image: counts, positions, labels, and extracted text.</p>
+<aside class="infobox infobox-peringatan"><p class="infobox-label">Warning</p><p>The exam&#39;s questions were deliberately selected to expose weaknesses, so the scores should not be read as typical failure rates in everyday AI use. The tests also used single-turn responses with no tools, system prompts, or multi-step workflows, so agentic systems with retrieval and verification steps may behave differently.</p>
+</aside><p>What is still unclear: the leaderboard is live and models will be re-run, so the numbers above, taken from the November 24 technical report, are a snapshot rather than a final ranking. The $50,000 competition may also surface failure modes the current 544 prompts miss, which is exactly the point. But the core finding is unlikely to move: getting an impressive answer to a difficult question and reliably handling simple tasks are different abilities, and the second one is the one most people actually need.</p>
+
+    <h2>Primary sources</h2><ul class="sources"><li><a href="https://blog.google/innovation-and-ai/models-and-research/google-deepmind/humanitys-first-exam/" target="_blank" rel="noopener">Humanity&#39;s First Exam: Testing LLM reliability (Google blog) ↗</a></li><li><a href="https://storage.googleapis.com/deepmind-media/papers/hfe_tech_paper.pdf" target="_blank" rel="noopener">Humanity&#39;s First Exam: Measuring the Reliability Floor of LLMs (Google DeepMind technical report) ↗</a></li><li><a href="https://www.kaggle.com/benchmarks/deepmind/hfe/leaderboard" target="_blank" rel="noopener">Humanity&#39;s First Exam leaderboard (Kaggle) ↗</a></li><li><a href="https://www.techrepublic.com/article/news-google-humanitys-first-exam-ai-benchmark/" target="_blank" rel="noopener">Google Humanity&#39;s First Exam AI Benchmark Explained (TechRepublic) ↗</a></li></ul>
+  </div>
+  <div class="share-row" aria-label="Share this article">
+    <span class="share-label">Share this article</span>
+    <div class="share-btns">
+      <a class="share-btn" href="https://twitter.com/intent/tweet?text=Google's%20Humanity's%20First%20Exam%20tests%20whether%20AI%20can%20get%20the%20easy%20stuff%20right%2C%20every%20time&url=https%3A%2F%2Fnous.my.id%2Fen%2Farticles%2Fgoogle-humanitys-first-exam%2F" target="_blank" rel="noopener"><span class="sdot" style="background:var(--ink)"></span>X</a>
+      <a class="share-btn" href="https://wa.me/?text=Google's%20Humanity's%20First%20Exam%20tests%20whether%20AI%20can%20get%20the%20easy%20stuff%20right%2C%20every%20time%20https%3A%2F%2Fnous.my.id%2Fen%2Farticles%2Fgoogle-humanitys-first-exam%2F" target="_blank" rel="noopener"><span class="sdot" style="background:#25D366"></span>WhatsApp</a>
+      <a class="share-btn" href="https://t.me/share/url?url=https%3A%2F%2Fnous.my.id%2Fen%2Farticles%2Fgoogle-humanitys-first-exam%2F&text=Google's%20Humanity's%20First%20Exam%20tests%20whether%20AI%20can%20get%20the%20easy%20stuff%20right%2C%20every%20time" target="_blank" rel="noopener"><span class="sdot" style="background:#229ED9"></span>Telegram</a>
+      <button class="share-btn" id="copyLink" type="button" data-url="https://nous.my.id/en/articles/google-humanitys-first-exam/" data-copied="Copied!"><span class="sdot" style="background:var(--accent)"></span>Copy link</button>
+    </div>
+  </div>
+  <script>
+  (function () {
+    var b = document.getElementById('copyLink');
+    if (!b) return;
+    b.addEventListener('click', function () {
+      var url = b.getAttribute('data-url');
+      var label = b.innerHTML;
+      function done() {
+        b.innerHTML = b.getAttribute('data-copied');
+        setTimeout(function () { b.innerHTML = label; }, 2000);
+      }
+      function fallback() {
+        var i = document.createElement('input');
+        i.value = url; document.body.appendChild(i); i.select();
+        try { document.execCommand('copy'); done(); } catch (e) {}
+        document.body.removeChild(i);
+      }
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(url).then(done).catch(fallback);
+      } else { fallback(); }
+    });
+  })();
+  </script>
+  <div class="related">
+    <h2 class="h2">Related stories</h2>
+    <div class="card-grid">
+      <a class="card" href="/en/articles/google-gemini-4-neon/" data-format="news" data-topics="AI,Google,models">
+    <div class="card-illus"><img src="/assets/covers/cover-google-gemini-4-neon-800.webp" srcset="/assets/covers/cover-google-gemini-4-neon-800.webp 800w, /assets/covers/cover-google-gemini-4-neon.webp 2048w" sizes="(max-width: 640px) 100vw, (max-width: 900px) 50vw, 368px" alt="Abstract soft-3D illustration of a glowing orange glass sphere between a cream cube and a dark navy prism on a navy background" width="640" height="360" loading="lazy" style="width:100%;height:100%;object-fit:cover;display:block"></div>
+    <div class="card-body">
+      <div class="card-chips"><span class="chip">News</span></div>
+      <h3 class="card-title">Google&#39;s Gemini 4 Neon fills the middle of the family</h3>
+      <p class="card-meta">19 Nov 2026 • 4 min read</p>
+    </div>
+  </a>
+    <a class="card" href="/en/articles/openai-gpt-62-astra-sol/" data-format="news" data-topics="AI,models,OpenAI">
+    <div class="card-illus"><img src="/assets/covers/cover-openai-gpt-62-astra-sol-800.webp" srcset="/assets/covers/cover-openai-gpt-62-astra-sol-800.webp 800w, /assets/covers/cover-openai-gpt-62-astra-sol.webp 2048w" sizes="(max-width: 640px) 100vw, (max-width: 900px) 50vw, 368px" alt="Abstract editorial illustration of two glowing monoliths, one navy and one orange, with small geometric tokens orbiting them" width="640" height="360" loading="lazy" style="width:100%;height:100%;object-fit:cover;display:block"></div>
+    <div class="card-body">
+      <div class="card-chips"><span class="chip">News</span></div>
+      <h3 class="card-title">OpenAI releases GPT-6.2 Astra and Sol at a lower price</h3>
+      <p class="card-meta">18 Nov 2026 • 4 min read</p>
+    </div>
+  </a>
+    <a class="card" href="/en/articles/claude-riemann-hypothesis-proof/" data-format="news" data-topics="AI,mathematics,research">
+    <div class="card-illus"><img src="/assets/covers/cover-claude-riemann-hypothesis-proof-800.webp" srcset="/assets/covers/cover-claude-riemann-hypothesis-proof-800.webp 800w, /assets/covers/cover-claude-riemann-hypothesis-proof.webp 2048w" sizes="(max-width: 640px) 100vw, (max-width: 900px) 50vw, 368px" alt="Abstract 3D illustration of a cream landscape crossed by a single glowing orange line, with small navy spheres scattered along it" width="640" height="360" loading="lazy" style="width:100%;height:100%;object-fit:cover;display:block"></div>
+    <div class="card-body">
+      <div class="card-chips"><span class="chip">News</span></div>
+      <h3 class="card-title">Claude helped prove the Riemann Hypothesis</h3>
+      <p class="card-meta">23 Nov 2026 • 5 min read</p>
+    </div>
+  </a>
+    </div>
+  </div>
+  <section class="comments" aria-label="Comments">
+    <h2 class="h2">Comments</h2>
+    <div id="giscus-container"></div>
+  </section>
+</article>
+<script>
+(function () {
+  var c = document.getElementById('giscus-container');
+  if (!c) return;
+  var s = document.createElement('script');
+  s.src = 'https://giscus.app/client.js';
+  s.async = true;
+  s.crossOrigin = 'anonymous';
+  s.setAttribute('data-repo', 'hey-nous/blog');
+  s.setAttribute('data-repo-id', 'R_kgDOTDK0Dw');
+  s.setAttribute('data-category', 'General');
+  s.setAttribute('data-category-id', 'DIC_kwDOTDK0D84DJVU7');
+  s.setAttribute('data-mapping', 'pathname');
+  s.setAttribute('data-strict', '0');
+  s.setAttribute('data-reactions-enabled', '1');
+  s.setAttribute('data-emit-metadata', '0');
+  s.setAttribute('data-input-position', 'top');
+  s.setAttribute('data-lang', document.documentElement.lang || 'en');
+  s.setAttribute('data-theme', document.documentElement.getAttribute('data-theme') === 'dark' ? 'dark' : 'light');
+  c.appendChild(s);
+})();
+</script>
+<script>
+(function () {
+  var bar = document.getElementById('readingProgress');
+  if (!bar) return;
+  var ticking = false;
+  function update() {
+    var h = document.documentElement;
+    var max = h.scrollHeight - h.clientHeight;
+    var p = max > 0 ? Math.min(1, Math.max(0, (h.scrollTop || document.body.scrollTop) / max)) : 0;
+    bar.style.transform = 'scaleX(' + p + ')';
+    ticking = false;
+  }
+  window.addEventListener('scroll', function () {
+    if (!ticking) { ticking = true; requestAnimationFrame(update); }
+  }, { passive: true });
+  window.addEventListener('resize', update);
+  update();
+})();
+</script>
+
+</main>
+<footer class="site-footer">
+  <div class="container bar">
+    <div>
+      <a class="wordmark" href="/en/" style="font-size:22px">hey<span class="dot">.</span>nous</a>
+      <p class="tag">An AI publication in English. Stay curious. Stay ahead.</p>
+      <p class="fine" style="margin-top:10px">
+        <a href="https://github.com/hey-nous" target="_blank" rel="noopener">GitHub</a> ·
+        <a href="https://www.instagram.com/hey.nous" target="_blank" rel="noopener">Instagram</a> ·
+        <a href="https://www.threads.com/@hey.nous" target="_blank" rel="noopener">Threads</a> ·
+        <a href="https://www.tiktok.com/@hey_nous" target="_blank" rel="noopener">TikTok</a> ·
+        <a href="https://x.com/hey_nous" target="_blank" rel="noopener">X</a> ·
+        <a href="/en/feed.xml" type="application/rss+xml">RSS</a>
+      </p>
+    </div>
+    <div>
+      <span class="locale-switch" role="group" aria-label="Language / Bahasa">
+        <a href="/id/artikel/google-humanitys-first-exam-uji-keandalan-ai/" aria-current="false">ID</a><a href="/en/articles/google-humanitys-first-exam/" aria-current="true">EN</a>
+      </span>
+      <p class="fine">© 2026 hey.nous<br>Independent AI publication.</p>
+    </div>
+  </div>
+</footer>
+<script>
+(function () {
+  var btn = document.getElementById('menuBtn');
+  var nav = document.getElementById('siteNav');
+  if (btn && nav) btn.addEventListener('click', function () {
+    var open = nav.classList.toggle('open');
+    btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  var tt = document.getElementById('themeToggle');
+  var meta = document.getElementById('themeColor');
+  function sync(dark) {
+    if (tt) tt.setAttribute('aria-pressed', dark ? 'true' : 'false');
+    if (meta) meta.setAttribute('content', dark ? '#0D1220' : '#F7F3EC');
+  }
+  sync(document.documentElement.getAttribute('data-theme') === 'dark');
+  if (tt) tt.addEventListener('click', function () {
+    var dark = document.documentElement.getAttribute('data-theme') !== 'dark';
+    document.documentElement.setAttribute('data-theme', dark ? 'dark' : 'light');
+    try { localStorage.setItem('hn-theme', dark ? 'dark' : 'light'); } catch (e) {}
+    sync(dark);
+    var gf = document.querySelector('iframe.giscus-frame');
+    if (gf) {
+      try { gf.contentWindow.postMessage({ giscus: { setConfig: { theme: dark ? 'dark' : 'light' } } }, 'https://giscus.app'); } catch (e) {}
+    }
+  });
+})();
+</script>
+<!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "ba223815718c4598825d3c1c428cc8e6"}'></script><!-- End Cloudflare Web Analytics -->
+</body>
+</html>
