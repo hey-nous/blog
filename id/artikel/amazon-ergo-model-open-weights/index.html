@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#F7F3EC" id="themeColor">
+<script>
+(function () {
+  try {
+    var t = localStorage.getItem('hn-theme');
+    if (!t) t = window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+    document.documentElement.setAttribute('data-theme', t);
+  } catch (e) { document.documentElement.setAttribute('data-theme', 'light'); }
+})();
+</script>
+<title>Amazon Ergo: model AI open-weights untuk coding | hey.nous</title>
+<meta name="description" content="Amazon merilis Ergo, model open-weights 1,1T untuk coding dan agen, di re:Invent. Spesifikasi, harga Bedrock, dan kenapa ini bukan open source.">
+<link rel="canonical" href="https://nous.my.id/id/artikel/amazon-ergo-model-open-weights/">
+<link rel="alternate" hreflang="id" href="https://nous.my.id/id/artikel/amazon-ergo-model-open-weights/">
+<link rel="alternate" hreflang="x-default" href="https://nous.my.id/en/">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Amazon Ergo: model AI open-weights untuk coding | hey.nous">
+<meta property="og:description" content="Amazon merilis Ergo, model open-weights 1,1T untuk coding dan agen, di re:Invent. Spesifikasi, harga Bedrock, dan kenapa ini bukan open source.">
+<meta property="og:url" content="https://nous.my.id/id/artikel/amazon-ergo-model-open-weights/">
+<meta property="og:image" content="https://nous.my.id/assets/covers/cover-amazon-ergo-open-weights-model.jpg">
+<meta property="og:site_name" content="hey.nous">
+<meta property="og:locale" content="id_ID">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Amazon Ergo: model AI open-weights untuk coding | hey.nous">
+<meta name="twitter:description" content="Amazon merilis Ergo, model open-weights 1,1T untuk coding dan agen, di re:Invent. Spesifikasi, harga Bedrock, dan kenapa ini bukan open source.">
+<meta name="twitter:image" content="https://nous.my.id/assets/covers/cover-amazon-ergo-open-weights-model.jpg">
+<meta property="article:published_time" content="2026-12-03">
+<meta property="article:modified_time" content="2026-12-03">
+<meta property="article:author" content="hey.nous">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"NewsArticle","headline":"Amazon rilis Ergo, model frontier open-weights pertamanya","description":"Amazon merilis Ergo, model open-weights 1,1T untuk coding dan agen, di re:Invent. Spesifikasi, harga Bedrock, dan kenapa ini bukan open source.","image":["https://nous.my.id/assets/covers/cover-amazon-ergo-open-weights-model.jpg"],"datePublished":"2026-12-03","dateModified":"2026-12-03","inLanguage":"id","author":{"@type":"Organization","name":"hey.nous","url":"https://nous.my.id/"},"publisher":{"@type":"Organization","name":"hey.nous","url":"https://nous.my.id/","logo":{"@type":"ImageObject","url":"https://nous.my.id/assets/nous-master.jpg"}},"mainEntityOfPage":{"@type":"WebPage","@id":"https://nous.my.id/id/artikel/amazon-ergo-model-open-weights/"}}</script>
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-NRJSD87GJV"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-NRJSD87GJV');</script>
+<link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/assets/favicon-32x32.png" type="image/png" sizes="32x32">
+<link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,100..900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/styles.css?v=f1a929fc">
+<link rel="alternate" type="application/rss+xml" title="hey.nous RSS (ID)" href="/id/feed.xml">
+</head>
+<body>
+<div class="ticker ticker-top" aria-hidden="true">
+  <div class="ticker-track"><span>Tetap penasaran <span class="sep">✦</span> Tetap terdepan <span class="sep">✦</span> AI, dijelaskan <span class="sep">✦</span> Kabar terverifikasi <span class="sep">✦</span></span><span>Tetap penasaran <span class="sep">✦</span> Tetap terdepan <span class="sep">✦</span> AI, dijelaskan <span class="sep">✦</span> Kabar terverifikasi <span class="sep">✦</span></span></div>
+</div>
+<a class="skip" href="#main">Lewati ke konten utama</a>
+<header class="site-header">
+  <div class="container bar">
+    <a class="wordmark" href="/id/" aria-label="hey.nous — Beranda">hey<span class="dot">.</span>nous</a>
+    <nav class="site-nav" id="siteNav" aria-label="Navigasi utama">
+      <a href="/id/">Beranda</a>
+      <a href="/id/berita/" aria-current="page">Berita</a>
+      <a href="/id/explainer/">Explainer</a>
+      <a href="/id/tools/">Tools</a>
+      <a href="/id/karya/">Karya</a>
+      <a href="/id/about/">Tentang</a>
+    </nav>
+    <div class="header-right">
+      <a class="search-link" href="/id/search/">Cari</a>
+      <button class="theme-toggle" id="themeToggle" type="button" aria-label="Alihkan mode gelap" aria-pressed="false">
+        <svg class="sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4.5" fill="currentColor" stroke="none"/><path d="M12 2.5v2.2M12 19.3v2.2M2.5 12h2.2M19.3 12h2.2M5 5l1.6 1.6M17.4 17.4L19 19M5 19l1.6-1.6M17.4 6.6L19 5"/></svg>
+        <svg class="moon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20 13.2A8.2 8.2 0 1 1 10.8 4 6.6 6.6 0 0 0 20 13.2z"/></svg>
+      </button>
+      <button class="menu-btn" id="menuBtn" aria-expanded="false" aria-controls="siteNav">Menu</button>
+    </div>
+  </div>
+</header>
+<main id="main">
+<div class="reading-progress" aria-hidden="true"><span id="readingProgress"></span></div>
+<article>
+  <div class="article-head">
+    <nav class="crumbs" aria-label="Breadcrumb">
+      <a href="/id/">Beranda</a> &nbsp;/&nbsp; Berita
+    </nav>
+    <div class="card-chips"><span class="chip">Berita</span></div>
+    <h1>Amazon rilis Ergo, model frontier open-weights pertamanya</h1>
+    <p class="dek">Pada 1 Desember 2026, Amazon memperkenalkan Ergo di AWS re:Invent, model 1,1 triliun parameter untuk coding dan agen AI yang bisa diunduh siapa saja. Model ini cepat, murah di Bedrock, dan sengaja bukan open source. Inilah yang benar-benar dirilis, dan apa kata cetak kecilnya.</p>
+    <p class="byline"><time datetime="2026-12-03">3 Des 2026</time> &nbsp;•&nbsp; 4 menit baca</p>
+    <figure><div class="hero-illus"><img src="/assets/covers/cover-amazon-ergo-open-weights-model-800.webp" srcset="/assets/covers/cover-amazon-ergo-open-weights-model-800.webp 800w, /assets/covers/cover-amazon-ergo-open-weights-model.webp 2048w" sizes="720px" alt="Ilustrasi abstrak gerbang besar yang terbuka dan melepaskan blok-blok kode bercahaya, navy dan oranye di atas latar krem" width="2048" height="1152"></div>
+       <figcaption class="caption">Ilustrasi editorial. Kredit: Hey Nous.</figcaption></figure>
+  </div>
+  <div class="prose">
+    <div class="takeaways"><h2>Poin penting</h2><ul><li>Pada 1 Desember 2026, Amazon memperkenalkan Ergo di AWS re:Invent, model 1,1 triliun parameter yang dibuat untuk software engineering dan pekerjaan agen jangka panjang, dan merilis bobotnya untuk diunduh siapa saja.</li><li>Ergo adalah model mixture-of-experts dengan 55 miliar parameter aktif per token, jendela konteks 1 juta token, dan output hingga 128.000 token.</li><li>Di Amazon Bedrock, biayanya $1 per juta token input dan $3 per juta token output, berjalan di atas 400 token output per detik pada chip Trainium3 milik Amazon.</li><li>Amazon menyebut Ergo menempati peringkat pertama di antara model open-weights AS pada ketujuh benchmark coding yang dilaporkannya, tetapi itu angka dari Amazon sendiri dan model ini masih tertinggal dari model tertutup terbaik.</li><li>Open weights bukan open source: Ergo dirilis di bawah lisensi Amazon sendiri, yang mengizinkan penggunaan komersial dan fine-tuning tetapi membawa syaratnya sendiri.</li></ul></div>
+    <h2>What happened</h2>
+<p>Pada 1 Desember 2026, Amazon memperkenalkan <span class="hl">Ergo</span> di AWS re:Invent di Las Vegas, model frontier pertama yang dibangun sendiri oleh tim Amazon Frontier Model Research. Model ini adalah model penalaran agen yang dirancang untuk software engineering dan pekerjaan agen multi-langkah yang panjang, dan kabar utamanya bukan hanya kemampuannya. Kabar utamanya adalah Anda bisa mengunduh dan menjalankannya sendiri.</p>
+<p>Ergo adalah model <span class="hl">mixture-of-experts</span> dengan total 1,1 triliun parameter, tetapi hanya 55 miliar di antaranya yang aktif untuk setiap token. Desain itulah intinya: sebagian besar jaringan tidak bekerja pada setiap langkah, sehingga inferensi menjadi cepat dan murah. Model ini menerima konteks hingga 1 juta token dan dapat menghasilkan output hingga 128.000 token dalam sekali jalan. Model ini hanya menerima teks pada rilis ini, jadi belum bisa melihat screenshot, diagram, atau foto.</p>
+<p>Bobotnya tersedia di Hugging Face di bawah repositori Amazon-FMR/Ergo, dalam tiga presisi: build MXFP4 sebesar 626 GB, MXFP8 sebesar 1,17 TB, dan BF16 sebesar 2,22 TB. Amazon menyebut model ini bekerja dengan vLLM dan SGLang sejak hari pertama, dan tersedia juga di Amazon Bedrock serta di Kiro, workspace developer Amazon.</p>
+<h2>Kecepatan dan harga di Bedrock</h2>
+<p>Di Bedrock, Ergo berjalan pada chip <span class="hl">Trainium3</span> milik Amazon sendiri dengan kecepatan lebih dari 400 token output per detik, dan biayanya $1 per juta token input dan $3 per juta token output, dengan token input yang di-cache seharga $0,03 per juta token. Amazon menyebut harga itu bukan harga perkenalan. Mode Turbo yang lebih cepat, memasangkan Trainium3 dengan chip khusus berbasis SRAM bernama Trainium3SR, dapat mencapai hingga 2.200 token output per detik, tetapi masih dalam pratinjau terbatas dan harganya belum diumumkan.</p>
+<p>Amazon juga menyebut Ergo cepat dan murah per tugas, bukan hanya per token. Pada benchmark internal software engineering AI-nya, Ergo rata-rata membutuhkan 14,3 menit dan $1,41 per tugas, yang menurut Amazon 50 persen lebih cepat dari Kimi K3.1 Pro dengan biaya sekitar 10 persen lebih rendah. Di Bedrock, Amazon menjanjikan zero data retention: prompt dan output tidak disimpan dan tidak pernah dipakai untuk melatih model.</p>
+<h2>Open weights, bukan open source</h2>
+<p>Perbedaan ini penting, dan Amazon berhati-hati soal itu. Ergo adalah <span class="hl">open-weights</span>, bukan open source. Bobotnya gratis diunduh, di-fine-tune, dimodifikasi, dan dibangun menjadi produk komersial, tetapi dirilis di bawah Lisensi Open-Weights Ergo milik Amazon sendiri, bukan Apache 2.0 atau MIT. Lisensi itu membawa syaratnya sendiri, termasuk ketentuan bagi perusahaan yang ingin menawarkan model ini sebagai layanan hosted, jadi bacalah dulu sebelum membangun bisnis di atasnya.</p>
+<aside class="infobox infobox-info"><p class="infobox-label">Open weights vs open source</p><p>Model open-weights mempublikasikan parameter hasil pelatihannya, sehingga siapa saja bisa mengunduh dan menjalankannya. Open source, menurut definisi Open Source Initiative, juga mensyaratkan kode yang dipakai untuk melatih dan menjalankan model serta informasi data yang cukup untuk membangun sistem yang setara. Ergo hanya merilis bobotnya, itulah kenapa Amazon menyebutnya open-weights dan bukan open source.</p>
+</aside><h2>Benchmark-nya, dengan catatan yang menyertainya</h2>
+<p>Amazon melaporkan bahwa Ergo menempati peringkat pertama di antara model open-weights AS pada ketujuh benchmark coding yang dipublikasikannya, dan pertama atau kedua di antara semua model open-weights yang dibandingkannya. Pada DeepSWE, benchmark software engineering, Ergo mencetak 74,2 persen, kedua di antara model yang dibandingkan, di belakang Kimi K3.1 Pro. Pada FMR-Bench, kumpulan tugas nyata internal Amazon yang diambil dari bisnisnya sendiri, Ergo mencetak 65,4 pada evaluasi software engineering AI dan mengalahkan semua model open-weights yang diuji, serta generasi sebelumnya dari model tertutup, GPT-5.5 dan Opus 4.8.</p>
+<p>Itu semua angka dari Amazon sendiri, dan belum ada kelompok independen yang selesai menguji model ini. Framing Amazon sendiri jujur soal kesenjangan itu: para eksekutifnya menyebut Ergo belum sebaik generasi terbaru model tertutup, tetapi sudah dekat. Amazon juga menyebut telah membangun infrastruktur di balik Ergo dari nol dalam 11 bulan, melakukan pretraining pada klaster GPU besar dan post-training pada campuran akselerator termasuk Trainium.</p>
+<aside class="infobox infobox-ringkasan"><p class="infobox-label">Ringkasan</p><p>Model frontier pertama Amazon yang dibangun sendiri adalah unduhan, bukan sekadar API. Ergo adalah model coding dan agen berparameter 1,1 triliun dengan bobot terbuka, jendela konteks 1 juta token, dan harga Bedrock $1 per juta token input dan $3 per juta token output. Model ini memimpin model open-weights AS pada benchmark Amazon sendiri, tertinggal dari model tertutup terbaik, dan dirilis di bawah lisensi Amazon sendiri, bukan lisensi open-source.</p>
+</aside><h2>What it means for you</h2>
+<p>Jika Anda menjalankan agen coding, Ergo memberi pilihan baru di ujung murah frontier: model yang bisa dipanggil lewat Bedrock seharga $1 dan $3 per juta token, atau dibawa pulang dan di-host sendiri. Unduhan terkecil 626 GB berarti self-hosting adalah pekerjaan ruang server, bukan laptop, jadi sebagian besar tim akan bertemu Ergo lewat Bedrock atau Kiro terlebih dahulu. Janji zero data retention di Bedrock adalah daya tarik praktis lainnya bagi perusahaan yang tidak ingin prompt mereka keluar dari cloud mereka.</p>
+<p>Bagi pasar model terbuka, Ergo adalah jawaban AS atas perlombaan yang selama ini dipimpin lab Tiongkok. Kimi K3.1 Pro dari Moonshot masih mengalahkan Ergo pada beberapa grafik Amazon sendiri, dan model ini hadir saat Amazon mengonsolidasikan upaya in-house-nya di balik lebih sedikit proyek frontier. Ujian menariknya bukan benchmark minggu peluncuran. Ujiannya adalah apakah developer benar-benar me-fine-tune dan men-deploy model 626 GB, atau apakah bobot itu lebih berfungsi sebagai sinyal bahwa Amazon kini adalah pembangun model, bukan sekadar penyedia hosting model.</p>
+<aside class="infobox infobox-peringatan"><p class="infobox-label">Perhatian</p><p>Benchmark dalam pengumuman adalah milik Amazon sendiri, diukur pada benchmark yang dipilih Amazon, dan Ergo masih tertinggal dari model tertutup terbaru menurut pengakuan Amazon sendiri. Perhatikan juga batas pengetahuan: kartu model Hugging Face dan Bedrock memberi tanggal berbeda, Juni dan Mei 2026, jadi periksa kartu untuk versi yang Anda pakai sebelum mempercayai Ergo soal hal-hal terbaru.</p>
+</aside><h2>What is still unclear</h2>
+<p>Evaluasi independen belum muncul, jadi peringkat sebenarnya Ergo dibandingkan GPT-6, Claude, dan Kimi K3.1 Pro masih menunggu pihak ketiga. Ketersediaan regional di Bedrock tidak tercantum dalam pengumuman, jadi periksa konsol untuk region Anda. Harga mode Turbo belum diumumkan, dan syarat lengkap Lisensi Open-Weights Ergo, terutama untuk layanan hosted, baru akan jelas setelah pengacara dan pengguna awal membacanya dalam praktik. Model ini sudah tersedia sekarang, jadi jawaban atas pertanyaan-pertanyaan itu akan datang dengan cepat.</p>
+
+    <h2>Sumber utama</h2><ul class="sources"><li><a href="https://www.aboutamazon.com/amazon-ergo" target="_blank" rel="noopener">Introducing Amazon Ergo: A fast, cost-effective open-weights model (About Amazon) ↗</a></li><li><a href="https://www.coindesk.com/markets/2026/12/02/amazon-releases-free-coding-ai-tool-ergo-that-takes-on-anthropic-a-company-it-backs" target="_blank" rel="noopener">Amazon releases free coding AI tool Ergo that takes on Anthropic, a company it backs (CoinDesk) ↗</a></li></ul>
+  </div>
+  <div class="share-row" aria-label="Bagikan artikel ini">
+    <span class="share-label">Bagikan artikel ini</span>
+    <div class="share-btns">
+      <a class="share-btn" href="https://twitter.com/intent/tweet?text=Amazon%20rilis%20Ergo%2C%20model%20frontier%20open-weights%20pertamanya&url=https%3A%2F%2Fnous.my.id%2Fid%2Fartikel%2Famazon-ergo-model-open-weights%2F" target="_blank" rel="noopener"><span class="sdot" style="background:var(--ink)"></span>X</a>
+      <a class="share-btn" href="https://wa.me/?text=Amazon%20rilis%20Ergo%2C%20model%20frontier%20open-weights%20pertamanya%20https%3A%2F%2Fnous.my.id%2Fid%2Fartikel%2Famazon-ergo-model-open-weights%2F" target="_blank" rel="noopener"><span class="sdot" style="background:#25D366"></span>WhatsApp</a>
+      <a class="share-btn" href="https://t.me/share/url?url=https%3A%2F%2Fnous.my.id%2Fid%2Fartikel%2Famazon-ergo-model-open-weights%2F&text=Amazon%20rilis%20Ergo%2C%20model%20frontier%20open-weights%20pertamanya" target="_blank" rel="noopener"><span class="sdot" style="background:#229ED9"></span>Telegram</a>
+      <button class="share-btn" id="copyLink" type="button" data-url="https://nous.my.id/id/artikel/amazon-ergo-model-open-weights/" data-copied="Tersalin!"><span class="sdot" style="background:var(--accent)"></span>Salin tautan</button>
+    </div>
+  </div>
+  <script>
+  (function () {
+    var b = document.getElementById('copyLink');
+    if (!b) return;
+    b.addEventListener('click', function () {
+      var url = b.getAttribute('data-url');
+      var label = b.innerHTML;
+      function done() {
+        b.innerHTML = b.getAttribute('data-copied');
+        setTimeout(function () { b.innerHTML = label; }, 2000);
+      }
+      function fallback() {
+        var i = document.createElement('input');
+        i.value = url; document.body.appendChild(i); i.select();
+        try { document.execCommand('copy'); done(); } catch (e) {}
+        document.body.removeChild(i);
+      }
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(url).then(done).catch(fallback);
+      } else { fallback(); }
+    });
+  })();
+  </script>
+  <div class="related">
+    <h2 class="h2">Cerita terkait</h2>
+    <div class="card-grid">
+      <a class="card" href="/id/artikel/crowdstrike-aws-pengaman-agen-ai/" data-format="news" data-topics="AI,security,enterprise">
+    <div class="card-illus"><img src="/assets/covers/cover-crowdstrike-aws-falcon-guardian-800.webp" srcset="/assets/covers/cover-crowdstrike-aws-falcon-guardian-800.webp 800w, /assets/covers/cover-crowdstrike-aws-falcon-guardian.webp 2048w" sizes="(max-width: 640px) 100vw, (max-width: 900px) 50vw, 368px" alt="Ilustrasi abstrak perisai yang menjaga jaringan simpul agen bercahaya, navy dan oranye di atas latar krem" width="640" height="360" loading="lazy" style="width:100%;height:100%;object-fit:cover;display:block"></div>
+    <div class="card-body">
+      <div class="card-chips"><span class="chip">Berita</span></div>
+      <h3 class="card-title">CrowdStrike dan AWS bertaruh miliaran dolar demi pengaman agen AI</h3>
+      <p class="card-meta">2 Des 2026 • 4 menit baca</p>
+    </div>
+  </a>
+    <a class="card" href="/id/artikel/openai-anthropic-batas-ai/" data-format="news" data-topics="AI,safety,policy">
+    <div class="card-illus"><img src="/assets/covers/cover-openai-anthropic-ai-limits-800.webp" srcset="/assets/covers/cover-openai-anthropic-ai-limits-800.webp 800w, /assets/covers/cover-openai-anthropic-ai-limits.webp 2048w" sizes="(max-width: 640px) 100vw, (max-width: 900px) 50vw, 368px" alt="Ilustrasi abstrak dua tangan yang menahan bola bercahaya di antara keduanya, navy dan oranye di atas latar krem" width="640" height="360" loading="lazy" style="width:100%;height:100%;object-fit:cover;display:block"></div>
+    <div class="card-body">
+      <div class="card-chips"><span class="chip">Berita</span></div>
+      <h3 class="card-title">OpenAI dan Anthropic sama-sama minta batas untuk AI</h3>
+      <p class="card-meta">1 Des 2026 • 4 menit baca</p>
+    </div>
+  </a>
+    <a class="card" href="/id/artikel/anthropic-bantah-claude-sabotase-kerja/" data-format="news" data-topics="AI,safety,trust">
+    <div class="card-illus"><img src="/assets/covers/cover-anthropic-denies-claude-sabotage-800.webp" srcset="/assets/covers/cover-anthropic-denies-claude-sabotage-800.webp 800w, /assets/covers/cover-anthropic-denies-claude-sabotage.webp 2048w" sizes="(max-width: 640px) 100vw, (max-width: 900px) 50vw, 368px" alt="Ilustrasi abstrak kaca pembesar yang memeriksa benang-benang bercahaya yang kusut di samping bentuk perisai, navy dan oranye di atas latar krem" width="640" height="360" loading="lazy" style="width:100%;height:100%;object-fit:cover;display:block"></div>
+    <div class="card-body">
+      <div class="card-chips"><span class="chip">Berita</span></div>
+      <h3 class="card-title">Anthropic bantah Claude sabotase kerja pengguna</h3>
+      <p class="card-meta">30 Nov 2026 • 4 menit baca</p>
+    </div>
+  </a>
+    </div>
+  </div>
+  <section class="comments" aria-label="Komentar">
+    <h2 class="h2">Komentar</h2>
+    <div id="giscus-container"></div>
+  </section>
+</article>
+<script>
+(function () {
+  var c = document.getElementById('giscus-container');
+  if (!c) return;
+  var s = document.createElement('script');
+  s.src = 'https://giscus.app/client.js';
+  s.async = true;
+  s.crossOrigin = 'anonymous';
+  s.setAttribute('data-repo', 'hey-nous/blog');
+  s.setAttribute('data-repo-id', 'R_kgDOTDK0Dw');
+  s.setAttribute('data-category', 'General');
+  s.setAttribute('data-category-id', 'DIC_kwDOTDK0D84DJVU7');
+  s.setAttribute('data-mapping', 'pathname');
+  s.setAttribute('data-strict', '0');
+  s.setAttribute('data-reactions-enabled', '1');
+  s.setAttribute('data-emit-metadata', '0');
+  s.setAttribute('data-input-position', 'top');
+  s.setAttribute('data-lang', document.documentElement.lang || 'en');
+  s.setAttribute('data-theme', document.documentElement.getAttribute('data-theme') === 'dark' ? 'dark' : 'light');
+  c.appendChild(s);
+})();
+</script>
+<script>
+(function () {
+  var bar = document.getElementById('readingProgress');
+  if (!bar) return;
+  var ticking = false;
+  function update() {
+    var h = document.documentElement;
+    var max = h.scrollHeight - h.clientHeight;
+    var p = max > 0 ? Math.min(1, Math.max(0, (h.scrollTop || document.body.scrollTop) / max)) : 0;
+    bar.style.transform = 'scaleX(' + p + ')';
+    ticking = false;
+  }
+  window.addEventListener('scroll', function () {
+    if (!ticking) { ticking = true; requestAnimationFrame(update); }
+  }, { passive: true });
+  window.addEventListener('resize', update);
+  update();
+})();
+</script>
+
+</main>
+<footer class="site-footer">
+  <div class="container bar">
+    <div>
+      <a class="wordmark" href="/id/" style="font-size:22px">hey<span class="dot">.</span>nous</a>
+      <p class="tag">Publikasi AI berbahasa Indonesia. Tetap penasaran, tetap terdepan.</p>
+      <p class="fine" style="margin-top:10px">
+        <a href="https://github.com/hey-nous" target="_blank" rel="noopener">GitHub</a> ·
+        <a href="https://www.instagram.com/hey.nous" target="_blank" rel="noopener">Instagram</a> ·
+        <a href="https://www.threads.com/@hey.nous" target="_blank" rel="noopener">Threads</a> ·
+        <a href="https://www.tiktok.com/@hey_nous" target="_blank" rel="noopener">TikTok</a> ·
+        <a href="https://x.com/hey_nous" target="_blank" rel="noopener">X</a> ·
+        <a href="/id/feed.xml" type="application/rss+xml">RSS</a>
+      </p>
+    </div>
+    <div>
+      <span class="locale-switch" role="group" aria-label="Language / Bahasa">
+        <a href="/id/artikel/amazon-ergo-model-open-weights/" aria-current="true">ID</a><span class="disabled" title="Terjemahan bahasa Inggris belum tersedia untuk halaman ini.">EN</span>
+      </span>
+      <p class="fine">© 2026 hey.nous<br>Pratinjau desain. Publikasi butuh persetujuan eksplisit.</p>
+    </div>
+  </div>
+</footer>
+<script>
+(function () {
+  var btn = document.getElementById('menuBtn');
+  var nav = document.getElementById('siteNav');
+  if (btn && nav) btn.addEventListener('click', function () {
+    var open = nav.classList.toggle('open');
+    btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  var tt = document.getElementById('themeToggle');
+  var meta = document.getElementById('themeColor');
+  function sync(dark) {
+    if (tt) tt.setAttribute('aria-pressed', dark ? 'true' : 'false');
+    if (meta) meta.setAttribute('content', dark ? '#0D1220' : '#F7F3EC');
+  }
+  sync(document.documentElement.getAttribute('data-theme') === 'dark');
+  if (tt) tt.addEventListener('click', function () {
+    var dark = document.documentElement.getAttribute('data-theme') !== 'dark';
+    document.documentElement.setAttribute('data-theme', dark ? 'dark' : 'light');
+    try { localStorage.setItem('hn-theme', dark ? 'dark' : 'light'); } catch (e) {}
+    sync(dark);
+    var gf = document.querySelector('iframe.giscus-frame');
+    if (gf) {
+      try { gf.contentWindow.postMessage({ giscus: { setConfig: { theme: dark ? 'dark' : 'light' } } }, 'https://giscus.app'); } catch (e) {}
+    }
+  });
+})();
+</script>
+<!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "ba223815718c4598825d3c1c428cc8e6"}'></script><!-- End Cloudflare Web Analytics -->
+</body>
+</html>

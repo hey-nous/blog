@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#F7F3EC" id="themeColor">
+<script>
+(function () {
+  try {
+    var t = localStorage.getItem('hn-theme');
+    if (!t) t = window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+    document.documentElement.setAttribute('data-theme', t);
+  } catch (e) { document.documentElement.setAttribute('data-theme', 'light'); }
+})();
+</script>
+<title>Amazon Ergo: open-weights AI model for coding | hey.nous</title>
+<meta name="description" content="Amazon released Ergo, a 1.1T open-weights model for coding and agents, at re:Invent. The specs, the Bedrock price, and why it is not open source.">
+<link rel="canonical" href="https://nous.my.id/en/articles/amazon-ergo-open-weights-model/">
+<link rel="alternate" hreflang="en" href="https://nous.my.id/en/articles/amazon-ergo-open-weights-model/">
+<link rel="alternate" hreflang="id" href="https://nous.my.id/id/artikel/amazon-ergo-model-open-weights/">
+<link rel="alternate" hreflang="x-default" href="https://nous.my.id/en/">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Amazon Ergo: open-weights AI model for coding | hey.nous">
+<meta property="og:description" content="Amazon released Ergo, a 1.1T open-weights model for coding and agents, at re:Invent. The specs, the Bedrock price, and why it is not open source.">
+<meta property="og:url" content="https://nous.my.id/en/articles/amazon-ergo-open-weights-model/">
+<meta property="og:image" content="https://nous.my.id/assets/covers/cover-amazon-ergo-open-weights-model.jpg">
+<meta property="og:site_name" content="hey.nous">
+<meta property="og:locale" content="en_US">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Amazon Ergo: open-weights AI model for coding | hey.nous">
+<meta name="twitter:description" content="Amazon released Ergo, a 1.1T open-weights model for coding and agents, at re:Invent. The specs, the Bedrock price, and why it is not open source.">
+<meta name="twitter:image" content="https://nous.my.id/assets/covers/cover-amazon-ergo-open-weights-model.jpg">
+<meta property="article:published_time" content="2026-12-03">
+<meta property="article:modified_time" content="2026-12-03">
+<meta property="article:author" content="hey.nous">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"NewsArticle","headline":"Amazon releases Ergo, its first open-weights frontier model","description":"Amazon released Ergo, a 1.1T open-weights model for coding and agents, at re:Invent. The specs, the Bedrock price, and why it is not open source.","image":["https://nous.my.id/assets/covers/cover-amazon-ergo-open-weights-model.jpg"],"datePublished":"2026-12-03","dateModified":"2026-12-03","inLanguage":"en","author":{"@type":"Organization","name":"hey.nous","url":"https://nous.my.id/"},"publisher":{"@type":"Organization","name":"hey.nous","url":"https://nous.my.id/","logo":{"@type":"ImageObject","url":"https://nous.my.id/assets/nous-master.jpg"}},"mainEntityOfPage":{"@type":"WebPage","@id":"https://nous.my.id/en/articles/amazon-ergo-open-weights-model/"}}</script>
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-NRJSD87GJV"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-NRJSD87GJV');</script>
+<link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/assets/favicon-32x32.png" type="image/png" sizes="32x32">
+<link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,100..900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/styles.css?v=f1a929fc">
+<link rel="alternate" type="application/rss+xml" title="hey.nous RSS (EN)" href="/en/feed.xml">
+</head>
+<body>
+<div class="ticker ticker-top" aria-hidden="true">
+  <div class="ticker-track"><span>Stay curious <span class="sep">✦</span> Stay ahead <span class="sep">✦</span> AI, explained <span class="sep">✦</span> Verified news <span class="sep">✦</span></span><span>Stay curious <span class="sep">✦</span> Stay ahead <span class="sep">✦</span> AI, explained <span class="sep">✦</span> Verified news <span class="sep">✦</span></span></div>
+</div>
+<a class="skip" href="#main">Skip to main content</a>
+<header class="site-header">
+  <div class="container bar">
+    <a class="wordmark" href="/en/" aria-label="hey.nous — Home">hey<span class="dot">.</span>nous</a>
+    <nav class="site-nav" id="siteNav" aria-label="Main navigation">
+      <a href="/en/">Home</a>
+      <a href="/en/news/" aria-current="page">News</a>
+      <a href="/en/explainers/">Explainers</a>
+      <a href="/en/tools/">Tools</a>
+      <a href="/en/works/">Works</a>
+      <a href="/en/about/">About</a>
+    </nav>
+    <div class="header-right">
+      <a class="search-link" href="/en/search/">Search</a>
+      <button class="theme-toggle" id="themeToggle" type="button" aria-label="Toggle dark mode" aria-pressed="false">
+        <svg class="sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4.5" fill="currentColor" stroke="none"/><path d="M12 2.5v2.2M12 19.3v2.2M2.5 12h2.2M19.3 12h2.2M5 5l1.6 1.6M17.4 17.4L19 19M5 19l1.6-1.6M17.4 6.6L19 5"/></svg>
+        <svg class="moon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20 13.2A8.2 8.2 0 1 1 10.8 4 6.6 6.6 0 0 0 20 13.2z"/></svg>
+      </button>
+      <button class="menu-btn" id="menuBtn" aria-expanded="false" aria-controls="siteNav">Menu</button>
+    </div>
+  </div>
+</header>
+<main id="main">
+<div class="reading-progress" aria-hidden="true"><span id="readingProgress"></span></div>
+<article>
+  <div class="article-head">
+    <nav class="crumbs" aria-label="Breadcrumb">
+      <a href="/en/">Home</a> &nbsp;/&nbsp; News
+    </nav>
+    <div class="card-chips"><span class="chip">News</span></div>
+    <h1>Amazon releases Ergo, its first open-weights frontier model</h1>
+    <p class="dek">On December 1, 2026, Amazon introduced Ergo at AWS re:Invent, a 1.1-trillion-parameter model for coding and AI agents that anyone can download. It is fast, cheap on Bedrock, and deliberately not open source. Here is what was actually released, and what the fine print says.</p>
+    <p class="byline"><time datetime="2026-12-03">3 Dec 2026</time> &nbsp;•&nbsp; 4 min read</p>
+    <figure><div class="hero-illus"><img src="/assets/covers/cover-amazon-ergo-open-weights-model-800.webp" srcset="/assets/covers/cover-amazon-ergo-open-weights-model-800.webp 800w, /assets/covers/cover-amazon-ergo-open-weights-model.webp 2048w" sizes="720px" alt="Abstract illustration of a large open gate releasing glowing code blocks, navy and orange on a cream background" width="2048" height="1152"></div>
+       <figcaption class="caption">Editorial illustration. Credit: Hey Nous.</figcaption></figure>
+  </div>
+  <div class="prose">
+    <div class="takeaways"><h2>Key takeaways</h2><ul><li>On December 1, 2026, Amazon introduced Ergo at AWS re:Invent, a 1.1-trillion-parameter model built for software engineering and long-running agent work, and released its weights for anyone to download.</li><li>Ergo is a mixture-of-experts model with 55 billion parameters active per token, a 1-million-token context window, and up to 128,000 tokens of output.</li><li>On Amazon Bedrock it costs $1 per million input tokens and $3 per million output tokens, running at over 400 output tokens per second on Amazon&#39;s Trainium3 chips.</li><li>Amazon says Ergo ranks first among US open-weights models on all seven coding benchmarks it reports, but those are Amazon&#39;s own numbers and the model still trails the best closed models.</li><li>Open weights is not open source: Ergo ships under Amazon&#39;s own license, which permits commercial use and fine-tuning but carries its own conditions.</li></ul></div>
+    <h2>What happened</h2>
+<p>On December 1, 2026, Amazon introduced <span class="hl">Ergo</span> at AWS re:Invent in Las Vegas, its first frontier model built in-house by the Amazon Frontier Model Research team. It is an agentic reasoning model designed for software engineering and long, multi-step agent work, and the headline is not just what it can do. It is that you can download it and run it yourself.</p>
+<p>Ergo is a <span class="hl">mixture-of-experts</span> model with 1.1 trillion parameters in total, but only 55 billion of them switch on for any single token. That design is the point: most of the network stays idle on each step, which keeps inference fast and cheap. The model takes up to 1 million tokens of context and can produce up to 128,000 tokens of output in a single run. It is text-only in this release, so it cannot look at screenshots, diagrams, or photos.</p>
+<p>The weights are on Hugging Face under the Amazon-FMR/Ergo repository, in three precisions: a 626 GB MXFP4 build, a 1.17 TB MXFP8 build, and a 2.22 TB BF16 build. Amazon says the model works with vLLM and SGLang from day one, and it is also live on Amazon Bedrock and in Kiro, Amazon&#39;s developer workspace.</p>
+<h2>Speed and price on Bedrock</h2>
+<p>On Bedrock, Ergo runs on Amazon&#39;s own <span class="hl">Trainium3</span> chips at more than 400 output tokens per second, and costs $1 per million input tokens and $3 per million output tokens, with cached input at $0.03 per million tokens. Amazon says that is not introductory pricing. A faster Turbo mode, pairing Trainium3 with a specialized SRAM-based chip called Trainium3SR, can reach up to 2,200 output tokens per second, but it is in limited preview with pricing still to come.</p>
+<p>Amazon also says Ergo is fast and cheap per task, not just per token. On its internal AI software engineering benchmark, Ergo averaged 14.3 minutes and $1.41 per task, which Amazon describes as 50 percent faster than Kimi K3.1 Pro at about 10 percent lower cost. On Bedrock, Amazon promises zero data retention: prompts and outputs are not stored and are never used to train models.</p>
+<h2>Open weights, not open source</h2>
+<p>The distinction matters, and Amazon is careful about it. Ergo is <span class="hl">open-weights</span>, not open source. The weights are free to download, fine-tune, modify, and build into commercial products, but they ship under Amazon&#39;s own Ergo Open-Weights License, not Apache 2.0 or MIT. The license carries its own conditions, including terms for companies that want to offer the model as a hosted service, so read it before building a business on it.</p>
+<aside class="infobox infobox-info"><p class="infobox-label">Open weights vs open source</p><p>An open-weights model publishes its trained parameters, so anyone can download and run it. Open source, under the Open Source Initiative&#39;s definition, also requires the code used to train and run the model and enough data information to build a substantially equivalent system. Ergo ships the weights only, which is why Amazon calls it open-weights and not open source.</p>
+</aside><h2>The benchmarks, with the caveat attached</h2>
+<p>Amazon reports that Ergo ranks first among US open-weights models on all seven coding benchmarks it publishes, and first or second among all open-weights models it compares against. On DeepSWE, a software engineering benchmark, Ergo scored 74.2 percent, second among the models compared, behind Kimi K3.1 Pro. On FMR-Bench, Amazon&#39;s internal collection of held-out real-world tasks drawn from its own businesses, Ergo scored 65.4 on the AI software engineering evaluation and beat every open-weights model tested, as well as the previous generation of closed models, GPT-5.5 and Opus 4.8.</p>
+<p>Those are Amazon&#39;s own numbers, and no independent group has finished testing the model yet. Amazon&#39;s own framing is candid about the gap: its executives say Ergo is not quite as good as the latest generation of closed-weight models, but it is close. Amazon also says it built the infrastructure behind Ergo from scratch in 11 months, pretraining on large GPU clusters and post-training on a mix of accelerators including Trainium.</p>
+<aside class="infobox infobox-ringkasan"><p class="infobox-label">Summary</p><p>Amazon&#39;s first in-house frontier model is a download, not just an API. Ergo is a 1.1-trillion-parameter coding and agent model with open weights, a 1-million-token context window, and Bedrock pricing of $1 per million input tokens and $3 per million output tokens. It leads US open-weights models on Amazon&#39;s own benchmarks, trails the best closed models, and ships under Amazon&#39;s own license rather than an open-source one.</p>
+</aside><h2>What it means for you</h2>
+<p>If you run coding agents, Ergo gives you a new option at the cheap end of the frontier: a model you can call through Bedrock at $1 and $3 per million tokens, or take with you and self-host. The 626 GB smallest download means self-hosting is a server-room job, not a laptop one, so most teams will meet Ergo through Bedrock or Kiro first. The zero data retention promise on Bedrock is the other practical draw for companies that do not want their prompts leaving their cloud.</p>
+<p>For the open-model market, Ergo is a US answer to a race Chinese labs have led. Moonshot&#39;s Kimi K3.1 Pro still beats Ergo on several of Amazon&#39;s own charts, and the model arrives as Amazon consolidates its in-house efforts behind fewer frontier projects. The interesting test is not the launch week benchmarks. It is whether developers actually fine-tune and deploy a 626 GB model, or whether the weights mostly serve as a signal that Amazon is now a model builder, not just a model host.</p>
+<aside class="infobox infobox-peringatan"><p class="infobox-label">Warning</p><p>Benchmarks in the announcement are Amazon&#39;s own, measured on benchmarks Amazon chose, and Ergo still trails the latest closed models by Amazon&#39;s own admission. Also note the knowledge cutoff: the Hugging Face and Bedrock model cards give different dates, June and May 2026, so check the card for the version you use before trusting Ergo on anything recent.</p>
+</aside><h2>What is still unclear</h2>
+<p>Independent evaluations have not landed yet, so the real ranking of Ergo against GPT-6, Claude, and Kimi K3.1 Pro is still to be settled by third parties. Regional availability on Bedrock is not listed in the announcement, so check the console for your region. Turbo mode pricing is unannounced, and the full conditions of the Ergo Open-Weights License, especially for hosted services, will only become clear once lawyers and early adopters have read it in practice. The model is available now, so the answers to those questions will arrive quickly.</p>
+
+    <h2>Primary sources</h2><ul class="sources"><li><a href="https://www.aboutamazon.com/amazon-ergo" target="_blank" rel="noopener">Introducing Amazon Ergo: A fast, cost-effective open-weights model (About Amazon) ↗</a></li><li><a href="https://www.coindesk.com/markets/2026/12/02/amazon-releases-free-coding-ai-tool-ergo-that-takes-on-anthropic-a-company-it-backs" target="_blank" rel="noopener">Amazon releases free coding AI tool Ergo that takes on Anthropic, a company it backs (CoinDesk) ↗</a></li></ul>
+  </div>
+  <div class="share-row" aria-label="Share this article">
+    <span class="share-label">Share this article</span>
+    <div class="share-btns">
+      <a class="share-btn" href="https://twitter.com/intent/tweet?text=Amazon%20releases%20Ergo%2C%20its%20first%20open-weights%20frontier%20model&url=https%3A%2F%2Fnous.my.id%2Fen%2Farticles%2Famazon-ergo-open-weights-model%2F" target="_blank" rel="noopener"><span class="sdot" style="background:var(--ink)"></span>X</a>
+      <a class="share-btn" href="https://wa.me/?text=Amazon%20releases%20Ergo%2C%20its%20first%20open-weights%20frontier%20model%20https%3A%2F%2Fnous.my.id%2Fen%2Farticles%2Famazon-ergo-open-weights-model%2F" target="_blank" rel="noopener"><span class="sdot" style="background:#25D366"></span>WhatsApp</a>
+      <a class="share-btn" href="https://t.me/share/url?url=https%3A%2F%2Fnous.my.id%2Fen%2Farticles%2Famazon-ergo-open-weights-model%2F&text=Amazon%20releases%20Ergo%2C%20its%20first%20open-weights%20frontier%20model" target="_blank" rel="noopener"><span class="sdot" style="background:#229ED9"></span>Telegram</a>
+      <button class="share-btn" id="copyLink" type="button" data-url="https://nous.my.id/en/articles/amazon-ergo-open-weights-model/" data-copied="Copied!"><span class="sdot" style="background:var(--accent)"></span>Copy link</button>
+    </div>
+  </div>
+  <script>
+  (function () {
+    var b = document.getElementById('copyLink');
+    if (!b) return;
+    b.addEventListener('click', function () {
+      var url = b.getAttribute('data-url');
+      var label = b.innerHTML;
+      function done() {
+        b.innerHTML = b.getAttribute('data-copied');
+        setTimeout(function () { b.innerHTML = label; }, 2000);
+      }
+      function fallback() {
+        var i = document.createElement('input');
+        i.value = url; document.body.appendChild(i); i.select();
+        try { document.execCommand('copy'); done(); } catch (e) {}
+        document.body.removeChild(i);
+      }
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(url).then(done).catch(fallback);
+      } else { fallback(); }
+    });
+  })();
+  </script>
+  <div class="related">
+    <h2 class="h2">Related stories</h2>
+    <div class="card-grid">
+      <a class="card" href="/en/articles/crowdstrike-aws-falcon-guardian/" data-format="news" data-topics="AI,security,enterprise">
+    <div class="card-illus"><img src="/assets/covers/cover-crowdstrike-aws-falcon-guardian-800.webp" srcset="/assets/covers/cover-crowdstrike-aws-falcon-guardian-800.webp 800w, /assets/covers/cover-crowdstrike-aws-falcon-guardian.webp 2048w" sizes="(max-width: 640px) 100vw, (max-width: 900px) 50vw, 368px" alt="Abstract illustration of a shield guarding a network of glowing agent nodes, navy and orange on a cream background" width="640" height="360" loading="lazy" style="width:100%;height:100%;object-fit:cover;display:block"></div>
+    <div class="card-body">
+      <div class="card-chips"><span class="chip">News</span></div>
+      <h3 class="card-title">CrowdStrike and AWS bet billions on guarding AI agents</h3>
+      <p class="card-meta">2 Dec 2026 • 4 min read</p>
+    </div>
+  </a>
+    <a class="card" href="/en/articles/kimi-hosted-agents/" data-format="news" data-topics="AI,agents,Moonshot">
+    <div class="card-illus"><img src="/assets/covers/cover-kimi-hosted-agents-800.webp" srcset="/assets/covers/cover-kimi-hosted-agents-800.webp 800w, /assets/covers/cover-kimi-hosted-agents.webp 2048w" sizes="(max-width: 640px) 100vw, (max-width: 900px) 50vw, 368px" alt="Abstract soft-3D illustration of small robot agents collaborating around a glowing console with floating task cards" width="640" height="360" loading="lazy" style="width:100%;height:100%;object-fit:cover;display:block"></div>
+    <div class="card-body">
+      <div class="card-chips"><span class="chip">News</span></div>
+      <h3 class="card-title">Moonshot&#39;s Kimi will run your AI agents for you</h3>
+      <p class="card-meta">6 Nov 2026 • 4 min read</p>
+    </div>
+  </a>
+    <a class="card" href="/en/articles/openai-gpt-62-astra-sol/" data-format="news" data-topics="AI,models,OpenAI">
+    <div class="card-illus"><img src="/assets/covers/cover-openai-gpt-62-astra-sol-800.webp" srcset="/assets/covers/cover-openai-gpt-62-astra-sol-800.webp 800w, /assets/covers/cover-openai-gpt-62-astra-sol.webp 2048w" sizes="(max-width: 640px) 100vw, (max-width: 900px) 50vw, 368px" alt="Abstract editorial illustration of two glowing monoliths, one navy and one orange, with small geometric tokens orbiting them" width="640" height="360" loading="lazy" style="width:100%;height:100%;object-fit:cover;display:block"></div>
+    <div class="card-body">
+      <div class="card-chips"><span class="chip">News</span></div>
+      <h3 class="card-title">OpenAI releases GPT-6.2 Astra and Sol at a lower price</h3>
+      <p class="card-meta">18 Nov 2026 • 4 min read</p>
+    </div>
+  </a>
+    </div>
+  </div>
+  <section class="comments" aria-label="Comments">
+    <h2 class="h2">Comments</h2>
+    <div id="giscus-container"></div>
+  </section>
+</article>
+<script>
+(function () {
+  var c = document.getElementById('giscus-container');
+  if (!c) return;
+  var s = document.createElement('script');
+  s.src = 'https://giscus.app/client.js';
+  s.async = true;
+  s.crossOrigin = 'anonymous';
+  s.setAttribute('data-repo', 'hey-nous/blog');
+  s.setAttribute('data-repo-id', 'R_kgDOTDK0Dw');
+  s.setAttribute('data-category', 'General');
+  s.setAttribute('data-category-id', 'DIC_kwDOTDK0D84DJVU7');
+  s.setAttribute('data-mapping', 'pathname');
+  s.setAttribute('data-strict', '0');
+  s.setAttribute('data-reactions-enabled', '1');
+  s.setAttribute('data-emit-metadata', '0');
+  s.setAttribute('data-input-position', 'top');
+  s.setAttribute('data-lang', document.documentElement.lang || 'en');
+  s.setAttribute('data-theme', document.documentElement.getAttribute('data-theme') === 'dark' ? 'dark' : 'light');
+  c.appendChild(s);
+})();
+</script>
+<script>
+(function () {
+  var bar = document.getElementById('readingProgress');
+  if (!bar) return;
+  var ticking = false;
+  function update() {
+    var h = document.documentElement;
+    var max = h.scrollHeight - h.clientHeight;
+    var p = max > 0 ? Math.min(1, Math.max(0, (h.scrollTop || document.body.scrollTop) / max)) : 0;
+    bar.style.transform = 'scaleX(' + p + ')';
+    ticking = false;
+  }
+  window.addEventListener('scroll', function () {
+    if (!ticking) { ticking = true; requestAnimationFrame(update); }
+  }, { passive: true });
+  window.addEventListener('resize', update);
+  update();
+})();
+</script>
+
+</main>
+<footer class="site-footer">
+  <div class="container bar">
+    <div>
+      <a class="wordmark" href="/en/" style="font-size:22px">hey<span class="dot">.</span>nous</a>
+      <p class="tag">An AI publication in English. Stay curious. Stay ahead.</p>
+      <p class="fine" style="margin-top:10px">
+        <a href="https://github.com/hey-nous" target="_blank" rel="noopener">GitHub</a> ·
+        <a href="https://www.instagram.com/hey.nous" target="_blank" rel="noopener">Instagram</a> ·
+        <a href="https://www.threads.com/@hey.nous" target="_blank" rel="noopener">Threads</a> ·
+        <a href="https://www.tiktok.com/@hey_nous" target="_blank" rel="noopener">TikTok</a> ·
+        <a href="https://x.com/hey_nous" target="_blank" rel="noopener">X</a> ·
+        <a href="/en/feed.xml" type="application/rss+xml">RSS</a>
+      </p>
+    </div>
+    <div>
+      <span class="locale-switch" role="group" aria-label="Language / Bahasa">
+        <a href="/id/artikel/amazon-ergo-model-open-weights/" aria-current="false">ID</a><a href="/en/articles/amazon-ergo-open-weights-model/" aria-current="true">EN</a>
+      </span>
+      <p class="fine">© 2026 hey.nous<br>Independent AI publication.</p>
+    </div>
+  </div>
+</footer>
+<script>
+(function () {
+  var btn = document.getElementById('menuBtn');
+  var nav = document.getElementById('siteNav');
+  if (btn && nav) btn.addEventListener('click', function () {
+    var open = nav.classList.toggle('open');
+    btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  var tt = document.getElementById('themeToggle');
+  var meta = document.getElementById('themeColor');
+  function sync(dark) {
+    if (tt) tt.setAttribute('aria-pressed', dark ? 'true' : 'false');
+    if (meta) meta.setAttribute('content', dark ? '#0D1220' : '#F7F3EC');
+  }
+  sync(document.documentElement.getAttribute('data-theme') === 'dark');
+  if (tt) tt.addEventListener('click', function () {
+    var dark = document.documentElement.getAttribute('data-theme') !== 'dark';
+    document.documentElement.setAttribute('data-theme', dark ? 'dark' : 'light');
+    try { localStorage.setItem('hn-theme', dark ? 'dark' : 'light'); } catch (e) {}
+    sync(dark);
+    var gf = document.querySelector('iframe.giscus-frame');
+    if (gf) {
+      try { gf.contentWindow.postMessage({ giscus: { setConfig: { theme: dark ? 'dark' : 'light' } } }, 'https://giscus.app'); } catch (e) {}
+    }
+  });
+})();
+</script>
+<!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "ba223815718c4598825d3c1c428cc8e6"}'></script><!-- End Cloudflare Web Analytics -->
+</body>
+</html>
