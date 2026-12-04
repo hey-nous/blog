@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#F7F3EC" id="themeColor">
+<script>
+(function () {
+  try {
+    var t = localStorage.getItem('hn-theme');
+    if (!t) t = window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+    document.documentElement.setAttribute('data-theme', t);
+  } catch (e) { document.documentElement.setAttribute('data-theme', 'light'); }
+})();
+</script>
+<title>Gemini 4 Live: Google&#39;s fastest voice AI yet | hey.nous</title>
+<meta name="description" content="Google&#39;s Gemini 4 Live answers in 0.39 seconds and translates live speech in 70+ languages. The facts, the rollout, and what it means for you.">
+<link rel="canonical" href="https://nous.my.id/en/articles/google-gemini-4-live-translate/">
+<link rel="alternate" hreflang="en" href="https://nous.my.id/en/articles/google-gemini-4-live-translate/">
+<link rel="alternate" hreflang="id" href="https://nous.my.id/id/artikel/google-gemini-4-live-terjemahan-langsung/">
+<link rel="alternate" hreflang="x-default" href="https://nous.my.id/en/">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Gemini 4 Live: Google&#39;s fastest voice AI yet | hey.nous">
+<meta property="og:description" content="Google&#39;s Gemini 4 Live answers in 0.39 seconds and translates live speech in 70+ languages. The facts, the rollout, and what it means for you.">
+<meta property="og:url" content="https://nous.my.id/en/articles/google-gemini-4-live-translate/">
+<meta property="og:image" content="https://nous.my.id/assets/covers/cover-google-gemini-4-live-translate.jpg">
+<meta property="og:site_name" content="hey.nous">
+<meta property="og:locale" content="en_US">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Gemini 4 Live: Google&#39;s fastest voice AI yet | hey.nous">
+<meta name="twitter:description" content="Google&#39;s Gemini 4 Live answers in 0.39 seconds and translates live speech in 70+ languages. The facts, the rollout, and what it means for you.">
+<meta name="twitter:image" content="https://nous.my.id/assets/covers/cover-google-gemini-4-live-translate.jpg">
+<meta property="article:published_time" content="2026-12-04">
+<meta property="article:modified_time" content="2026-12-04">
+<meta property="article:author" content="hey.nous">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"NewsArticle","headline":"Google's Gemini 4 Live talks back in 0.39 seconds","description":"Google&#39;s Gemini 4 Live answers in 0.39 seconds and translates live speech in 70+ languages. The facts, the rollout, and what it means for you.","image":["https://nous.my.id/assets/covers/cover-google-gemini-4-live-translate.jpg"],"datePublished":"2026-12-04","dateModified":"2026-12-04","inLanguage":"en","author":{"@type":"Organization","name":"hey.nous","url":"https://nous.my.id/"},"publisher":{"@type":"Organization","name":"hey.nous","url":"https://nous.my.id/","logo":{"@type":"ImageObject","url":"https://nous.my.id/assets/nous-master.jpg"}},"mainEntityOfPage":{"@type":"WebPage","@id":"https://nous.my.id/en/articles/google-gemini-4-live-translate/"}}</script>
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-NRJSD87GJV"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-NRJSD87GJV');</script>
+<link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/assets/favicon-32x32.png" type="image/png" sizes="32x32">
+<link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,100..900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/styles.css?v=f1a929fc">
+<link rel="alternate" type="application/rss+xml" title="hey.nous RSS (EN)" href="/en/feed.xml">
+</head>
+<body>
+<div class="ticker ticker-top" aria-hidden="true">
+  <div class="ticker-track"><span>Stay curious <span class="sep">✦</span> Stay ahead <span class="sep">✦</span> AI, explained <span class="sep">✦</span> Verified news <span class="sep">✦</span></span><span>Stay curious <span class="sep">✦</span> Stay ahead <span class="sep">✦</span> AI, explained <span class="sep">✦</span> Verified news <span class="sep">✦</span></span></div>
+</div>
+<a class="skip" href="#main">Skip to main content</a>
+<header class="site-header">
+  <div class="container bar">
+    <a class="wordmark" href="/en/" aria-label="hey.nous — Home">hey<span class="dot">.</span>nous</a>
+    <nav class="site-nav" id="siteNav" aria-label="Main navigation">
+      <a href="/en/">Home</a>
+      <a href="/en/news/" aria-current="page">News</a>
+      <a href="/en/explainers/">Explainers</a>
+      <a href="/en/tools/">Tools</a>
+      <a href="/en/works/">Works</a>
+      <a href="/en/about/">About</a>
+    </nav>
+    <div class="header-right">
+      <a class="search-link" href="/en/search/">Search</a>
+      <button class="theme-toggle" id="themeToggle" type="button" aria-label="Toggle dark mode" aria-pressed="false">
+        <svg class="sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4.5" fill="currentColor" stroke="none"/><path d="M12 2.5v2.2M12 19.3v2.2M2.5 12h2.2M19.3 12h2.2M5 5l1.6 1.6M17.4 17.4L19 19M5 19l1.6-1.6M17.4 6.6L19 5"/></svg>
+        <svg class="moon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20 13.2A8.2 8.2 0 1 1 10.8 4 6.6 6.6 0 0 0 20 13.2z"/></svg>
+      </button>
+      <button class="menu-btn" id="menuBtn" aria-expanded="false" aria-controls="siteNav">Menu</button>
+    </div>
+  </div>
+</header>
+<main id="main">
+<div class="reading-progress" aria-hidden="true"><span id="readingProgress"></span></div>
+<article>
+  <div class="article-head">
+    <nav class="crumbs" aria-label="Breadcrumb">
+      <a href="/en/">Home</a> &nbsp;/&nbsp; News
+    </nav>
+    <div class="card-chips"><span class="chip">News</span></div>
+    <h1>Google&#39;s Gemini 4 Live talks back in 0.39 seconds</h1>
+    <p class="dek">Google&#39;s new real-time audio models answer more than three times faster than the last generation, translate live speech across 70+ languages, and can speak up unprompted when the camera sees something change.</p>
+    <p class="byline"><time datetime="2026-12-04">4 Dec 2026</time> &nbsp;•&nbsp; 4 min read</p>
+    <figure><div class="hero-illus"><img src="/assets/covers/cover-google-gemini-4-live-translate-800.webp" srcset="/assets/covers/cover-google-gemini-4-live-translate-800.webp 800w, /assets/covers/cover-google-gemini-4-live-translate.webp 2048w" sizes="720px" alt="Abstract illustration of sound waves turning into speech bubbles in navy and orange on a cream background" width="2048" height="1152"></div>
+       <figcaption class="caption">Editorial illustration. Credit: Hey Nous.</figcaption></figure>
+  </div>
+  <div class="prose">
+    <div class="takeaways"><h2>Key takeaways</h2><ul><li>Google announced Gemini 4 Live and Gemini 4 Live Translate on December 2, 2026, successors to Gemini 3.8 Live and Gemini 3.5 Live Translate.</li><li>Gemini 4 Live cuts time to first audio to 0.39 seconds, more than three times faster than its predecessor, and scores 79.6% on the Tau Voice v2 benchmark at high thinking, up from 65.1%.</li><li>Gemini 4 Live Translate nearly halves the wait before live translation starts, from over three seconds to under two, across more than 70 languages.</li><li>Both models are rolling out in the Gemini app, Google Translate, Google Meet, Google AI Studio, and the Gemini Live API, and will power Google&#39;s intelligent eyewear launching December 10.</li><li>Every audio stream carries an imperceptible SynthID watermark so AI-generated speech stays detectable.</li></ul></div>
+    <h2>What happened</h2>
+<p>Google announced Gemini 4 Live and Gemini 4 Live Translate on December 2, 2026, a pair of real-time audio models that replace Gemini 3.8 Live and Gemini 3.5 Live Translate. The headline number is speed: <span class="hl">Gemini 4 Live</span> starts speaking 0.39 seconds after you finish talking, more than three times faster than the previous generation, which took over a second.</p>
+<p>The speed comes with a thinking dial. Developers can set a low thinking level for quick turns and turn it up for harder tasks. At high thinking, Google reports a 79.6% score on the Tau Voice v2 benchmark, up from 65.1% for Gemini 3.8 Live. When a request needs multi-step tool calls behind the scenes, the model acknowledges you right away and keeps the conversation moving while it works, instead of leaving you in silence.</p>
+<h2>A translator that keeps up</h2>
+<p><span class="hl">Gemini 4 Live Translate</span> is the interpreter of the pair. Google says it cuts the initial wait before live translation starts nearly in half, from over three seconds to under two seconds, across more than 70 languages, with higher accuracy overall, including on language pairs with very different word order such as English and Hindi. On Google&#39;s own S2S AutoMQM benchmark it scored 0.64, up from 0.54 for the previous model. Improved echo handling keeps it from picking up and re-translating its own audio through speakers, which matters for hands-free use.</p>
+<aside class="infobox infobox-ringkasan"><p class="infobox-label">Summary</p><p>Two models, two jobs: Gemini 4 Live is the conversationalist, answering in 0.39 seconds with adjustable thinking. Gemini 4 Live Translate is the interpreter, starting live translation in under two seconds across 70+ languages. Both are rolling out now.</p>
+</aside><h2>It can speak first now</h2>
+<p>The more unusual addition is <span class="hl">proactive video</span>. Gemini 4 Live can watch a live camera or screen feed and speak up when the scene changes, without waiting to be asked. It is available as a toggle in Google AI Studio and in preview through the Gemini Live API. Google says the model leads on two public benchmarks that test when a streaming model should speak, OmniInteract and ProactiveVideoQA.</p>
+<p>The first real-world test Google names is Aira, whose app connects blind and low-vision people with trained visual interpreters over live video. Aira is testing a prototype that calls out new details as they enter the frame, alongside its human team.</p>
+<h2>Where you will find it</h2>
+<p>Gemini 4 Live is already live in the Gemini app and in Antigravity, Google&#39;s developer tool, where it powers a hands-free voice mode for brainstorming, multi-file tasks, and debugging. In Search Live it is rolling out globally over the coming weeks, adding glanceable visual responses alongside the audio. Developers get both models through Google AI Studio and the Gemini Live API, with more than 2,000 preset voices to choose from, plus custom voice replication for Tier 3 API projects, backed by verbal consent verification. The Gemini app also gains new voices with local accents from the U.S., U.K., India, Indonesia, South Korea, and Brazil.</p>
+<p>Gemini 4 Live Translate reaches the Google Translate app on Android and iOS worldwide, where it works with any headphones, and Google Meet, where eligible Google AI subscribers and Workspace customers get lower-latency speech translation inside multilingual calls. The Meet rollout is gradual and can take up to 15 days to reach every domain. Both models also ship inside Google&#39;s intelligent eyewear, which launches on December 10.</p>
+<aside class="infobox infobox-info"><p class="infobox-label">SynthID watermark</p><p>Every audio stream from both models carries an imperceptible SynthID watermark, Google&#39;s marker for AI-generated media, so the speech stays detectable as synthetic even when it sounds human. Custom voice replication also requires verbal consent verification.</p>
+</aside><h2>What it means for you</h2>
+<p>For most people the change lands in three familiar places: talking to Gemini in the app gets noticeably snappier, Translate becomes usable for real conversation rather than turn-taking, and multilingual Meet calls get translation that starts in under two seconds instead of over three. Developers get the same models through AI Studio and the Live API, with 2,000 voices to pick from and a voice-cloning option for brand voices.</p>
+<p>The eyewear angle is the one to watch: both models ship inside Google&#39;s intelligent eyewear on December 10, where live translation and on-demand visual help are the point of the device, not a demo feature.</p>
+<p>What is still unclear: Google has not published API pricing for the new models, so the cost of building on them is unconfirmed. The speed and accuracy figures are Google&#39;s own benchmarks, with no independent testing published yet, and the Meet rollout is gradual, so your workspace may not see it for up to 15 days.</p>
+
+    <h2>Primary sources</h2><ul class="sources"><li><a href="https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/" target="_blank" rel="noopener">Gemini 4 Live &amp; Gemini 4 Live Translate: Real-time AI (Google Blog) ↗</a></li><li><a href="https://siliconangle.com/2026/12/02/googles-gemini-4-live-and-gemini-4-live-translate-models-are-much-faster-and-smarter/" target="_blank" rel="noopener">Google&#39;s Gemini 4 Live and Gemini 4 Live Translate models are much faster and smarter (SiliconANGLE) ↗</a></li></ul>
+  </div>
+  <div class="share-row" aria-label="Share this article">
+    <span class="share-label">Share this article</span>
+    <div class="share-btns">
+      <a class="share-btn" href="https://twitter.com/intent/tweet?text=Google's%20Gemini%204%20Live%20talks%20back%20in%200.39%20seconds&url=https%3A%2F%2Fnous.my.id%2Fen%2Farticles%2Fgoogle-gemini-4-live-translate%2F" target="_blank" rel="noopener"><span class="sdot" style="background:var(--ink)"></span>X</a>
+      <a class="share-btn" href="https://wa.me/?text=Google's%20Gemini%204%20Live%20talks%20back%20in%200.39%20seconds%20https%3A%2F%2Fnous.my.id%2Fen%2Farticles%2Fgoogle-gemini-4-live-translate%2F" target="_blank" rel="noopener"><span class="sdot" style="background:#25D366"></span>WhatsApp</a>
+      <a class="share-btn" href="https://t.me/share/url?url=https%3A%2F%2Fnous.my.id%2Fen%2Farticles%2Fgoogle-gemini-4-live-translate%2F&text=Google's%20Gemini%204%20Live%20talks%20back%20in%200.39%20seconds" target="_blank" rel="noopener"><span class="sdot" style="background:#229ED9"></span>Telegram</a>
+      <button class="share-btn" id="copyLink" type="button" data-url="https://nous.my.id/en/articles/google-gemini-4-live-translate/" data-copied="Copied!"><span class="sdot" style="background:var(--accent)"></span>Copy link</button>
+    </div>
+  </div>
+  <script>
+  (function () {
+    var b = document.getElementById('copyLink');
+    if (!b) return;
+    b.addEventListener('click', function () {
+      var url = b.getAttribute('data-url');
+      var label = b.innerHTML;
+      function done() {
+        b.innerHTML = b.getAttribute('data-copied');
+        setTimeout(function () { b.innerHTML = label; }, 2000);
+      }
+      function fallback() {
+        var i = document.createElement('input');
+        i.value = url; document.body.appendChild(i); i.select();
+        try { document.execCommand('copy'); done(); } catch (e) {}
+        document.body.removeChild(i);
+      }
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(url).then(done).catch(fallback);
+      } else { fallback(); }
+    });
+  })();
+  </script>
+  <div class="related">
+    <h2 class="h2">Related stories</h2>
+    <div class="card-grid">
+      <a class="card" href="/en/articles/google-gemini-4-neon/" data-format="news" data-topics="AI,Google,models">
+    <div class="card-illus"><img src="/assets/covers/cover-google-gemini-4-neon-800.webp" srcset="/assets/covers/cover-google-gemini-4-neon-800.webp 800w, /assets/covers/cover-google-gemini-4-neon.webp 2048w" sizes="(max-width: 640px) 100vw, (max-width: 900px) 50vw, 368px" alt="Abstract soft-3D illustration of a glowing orange glass sphere between a cream cube and a dark navy prism on a navy background" width="640" height="360" loading="lazy" style="width:100%;height:100%;object-fit:cover;display:block"></div>
+    <div class="card-body">
+      <div class="card-chips"><span class="chip">News</span></div>
+      <h3 class="card-title">Google&#39;s Gemini 4 Neon fills the middle of the family</h3>
+      <p class="card-meta">19 Nov 2026 • 4 min read</p>
+    </div>
+  </a>
+    <a class="card" href="/en/articles/gemini-computer-use-mac/" data-format="news" data-topics="AI,Google,agents">
+    <div class="card-illus"><img src="/assets/covers/cover-gemini-computer-use-mac-800.webp" srcset="/assets/covers/cover-gemini-computer-use-mac-800.webp 800w, /assets/covers/cover-gemini-computer-use-mac.webp 2048w" sizes="(max-width: 640px) 100vw, (max-width: 900px) 50vw, 368px" alt="Abstract 3D illustration of a friendly orange assistant hand guiding floating app windows above a navy laptop on a cream background" width="640" height="360" loading="lazy" style="width:100%;height:100%;object-fit:cover;display:block"></div>
+    <div class="card-body">
+      <div class="card-chips"><span class="chip">News</span></div>
+      <h3 class="card-title">Gemini can now run your Mac apps for you</h3>
+      <p class="card-meta">21 Nov 2026 • 4 min read</p>
+    </div>
+  </a>
+    <a class="card" href="/en/articles/google-gemini-4-hydrogen/" data-format="news" data-topics="AI,Google,models">
+    <div class="card-illus"><img src="/assets/covers/cover-google-gemini-4-hydrogen-800.webp" srcset="/assets/covers/cover-google-gemini-4-hydrogen-800.webp 800w, /assets/covers/cover-google-gemini-4-hydrogen.webp 2048w" sizes="(max-width: 640px) 100vw, (max-width: 900px) 50vw, 368px" alt="Abstract soft-3D illustration of a glowing orange sphere with motion trails racing across a deep navy background, surrounded by floating cream and orange geometric fragments" width="640" height="360" loading="lazy" style="width:100%;height:100%;object-fit:cover;display:block"></div>
+    <div class="card-body">
+      <div class="card-chips"><span class="chip">News</span></div>
+      <h3 class="card-title">Google&#39;s Gemini 4 Hydrogen is the fast model for everyone</h3>
+      <p class="card-meta">13 Nov 2026 • 4 min read</p>
+    </div>
+  </a>
+    </div>
+  </div>
+  <section class="comments" aria-label="Comments">
+    <h2 class="h2">Comments</h2>
+    <div id="giscus-container"></div>
+  </section>
+</article>
+<script>
+(function () {
+  var c = document.getElementById('giscus-container');
+  if (!c) return;
+  var s = document.createElement('script');
+  s.src = 'https://giscus.app/client.js';
+  s.async = true;
+  s.crossOrigin = 'anonymous';
+  s.setAttribute('data-repo', 'hey-nous/blog');
+  s.setAttribute('data-repo-id', 'R_kgDOTDK0Dw');
+  s.setAttribute('data-category', 'General');
+  s.setAttribute('data-category-id', 'DIC_kwDOTDK0D84DJVU7');
+  s.setAttribute('data-mapping', 'pathname');
+  s.setAttribute('data-strict', '0');
+  s.setAttribute('data-reactions-enabled', '1');
+  s.setAttribute('data-emit-metadata', '0');
+  s.setAttribute('data-input-position', 'top');
+  s.setAttribute('data-lang', document.documentElement.lang || 'en');
+  s.setAttribute('data-theme', document.documentElement.getAttribute('data-theme') === 'dark' ? 'dark' : 'light');
+  c.appendChild(s);
+})();
+</script>
+<script>
+(function () {
+  var bar = document.getElementById('readingProgress');
+  if (!bar) return;
+  var ticking = false;
+  function update() {
+    var h = document.documentElement;
+    var max = h.scrollHeight - h.clientHeight;
+    var p = max > 0 ? Math.min(1, Math.max(0, (h.scrollTop || document.body.scrollTop) / max)) : 0;
+    bar.style.transform = 'scaleX(' + p + ')';
+    ticking = false;
+  }
+  window.addEventListener('scroll', function () {
+    if (!ticking) { ticking = true; requestAnimationFrame(update); }
+  }, { passive: true });
+  window.addEventListener('resize', update);
+  update();
+})();
+</script>
+
+</main>
+<footer class="site-footer">
+  <div class="container bar">
+    <div>
+      <a class="wordmark" href="/en/" style="font-size:22px">hey<span class="dot">.</span>nous</a>
+      <p class="tag">An AI publication in English. Stay curious. Stay ahead.</p>
+      <p class="fine" style="margin-top:10px">
+        <a href="https://github.com/hey-nous" target="_blank" rel="noopener">GitHub</a> ·
+        <a href="https://www.instagram.com/hey.nous" target="_blank" rel="noopener">Instagram</a> ·
+        <a href="https://www.threads.com/@hey.nous" target="_blank" rel="noopener">Threads</a> ·
+        <a href="https://www.tiktok.com/@hey_nous" target="_blank" rel="noopener">TikTok</a> ·
+        <a href="https://x.com/hey_nous" target="_blank" rel="noopener">X</a> ·
+        <a href="/en/feed.xml" type="application/rss+xml">RSS</a>
+      </p>
+    </div>
+    <div>
+      <span class="locale-switch" role="group" aria-label="Language / Bahasa">
+        <a href="/id/artikel/google-gemini-4-live-terjemahan-langsung/" aria-current="false">ID</a><a href="/en/articles/google-gemini-4-live-translate/" aria-current="true">EN</a>
+      </span>
+      <p class="fine">© 2026 hey.nous<br>Independent AI publication.</p>
+    </div>
+  </div>
+</footer>
+<script>
+(function () {
+  var btn = document.getElementById('menuBtn');
+  var nav = document.getElementById('siteNav');
+  if (btn && nav) btn.addEventListener('click', function () {
+    var open = nav.classList.toggle('open');
+    btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  var tt = document.getElementById('themeToggle');
+  var meta = document.getElementById('themeColor');
+  function sync(dark) {
+    if (tt) tt.setAttribute('aria-pressed', dark ? 'true' : 'false');
+    if (meta) meta.setAttribute('content', dark ? '#0D1220' : '#F7F3EC');
+  }
+  sync(document.documentElement.getAttribute('data-theme') === 'dark');
+  if (tt) tt.addEventListener('click', function () {
+    var dark = document.documentElement.getAttribute('data-theme') !== 'dark';
+    document.documentElement.setAttribute('data-theme', dark ? 'dark' : 'light');
+    try { localStorage.setItem('hn-theme', dark ? 'dark' : 'light'); } catch (e) {}
+    sync(dark);
+    var gf = document.querySelector('iframe.giscus-frame');
+    if (gf) {
+      try { gf.contentWindow.postMessage({ giscus: { setConfig: { theme: dark ? 'dark' : 'light' } } }, 'https://giscus.app'); } catch (e) {}
+    }
+  });
+})();
+</script>
+<!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "ba223815718c4598825d3c1c428cc8e6"}'></script><!-- End Cloudflare Web Analytics -->
+</body>
+</html>
