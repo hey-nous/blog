@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#F7F3EC" id="themeColor">
+<script>
+(function () {
+  try {
+    var t = localStorage.getItem('hn-theme');
+    if (!t) t = window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+    document.documentElement.setAttribute('data-theme', t);
+  } catch (e) { document.documentElement.setAttribute('data-theme', 'light'); }
+})();
+</script>
+<title>MiniMax M4: 2.74T model built for chip limits | hey.nous</title>
+<meta name="description" content="MiniMax launched M4, a 2.74T model built to run on domestic Chinese chips. The specs, the API price, and why the open weights are not out yet.">
+<link rel="canonical" href="https://nous.my.id/en/articles/minimax-m4-flagship-model/">
+<link rel="alternate" hreflang="en" href="https://nous.my.id/en/articles/minimax-m4-flagship-model/">
+<link rel="alternate" hreflang="id" href="https://nous.my.id/id/artikel/minimax-m4-model-flagship/">
+<link rel="alternate" hreflang="x-default" href="https://nous.my.id/en/">
+<meta property="og:type" content="article">
+<meta property="og:title" content="MiniMax M4: 2.74T model built for chip limits | hey.nous">
+<meta property="og:description" content="MiniMax launched M4, a 2.74T model built to run on domestic Chinese chips. The specs, the API price, and why the open weights are not out yet.">
+<meta property="og:url" content="https://nous.my.id/en/articles/minimax-m4-flagship-model/">
+<meta property="og:image" content="https://nous.my.id/assets/covers/cover-minimax-m4-flagship-model.jpg">
+<meta property="og:site_name" content="hey.nous">
+<meta property="og:locale" content="en_US">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="MiniMax M4: 2.74T model built for chip limits | hey.nous">
+<meta name="twitter:description" content="MiniMax launched M4, a 2.74T model built to run on domestic Chinese chips. The specs, the API price, and why the open weights are not out yet.">
+<meta name="twitter:image" content="https://nous.my.id/assets/covers/cover-minimax-m4-flagship-model.jpg">
+<meta property="article:published_time" content="2026-12-06">
+<meta property="article:modified_time" content="2026-12-06">
+<meta property="article:author" content="hey.nous">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"NewsArticle","headline":"MiniMax M4 is a 2.74T model built for China's chip limits","description":"MiniMax launched M4, a 2.74T model built to run on domestic Chinese chips. The specs, the API price, and why the open weights are not out yet.","image":["https://nous.my.id/assets/covers/cover-minimax-m4-flagship-model.jpg"],"datePublished":"2026-12-06","dateModified":"2026-12-06","inLanguage":"en","author":{"@type":"Organization","name":"hey.nous","url":"https://nous.my.id/"},"publisher":{"@type":"Organization","name":"hey.nous","url":"https://nous.my.id/","logo":{"@type":"ImageObject","url":"https://nous.my.id/assets/nous-master.jpg"}},"mainEntityOfPage":{"@type":"WebPage","@id":"https://nous.my.id/en/articles/minimax-m4-flagship-model/"}}</script>
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-NRJSD87GJV"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-NRJSD87GJV');</script>
+<link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/assets/favicon-32x32.png" type="image/png" sizes="32x32">
+<link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,100..900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/styles.css?v=f1a929fc">
+<link rel="alternate" type="application/rss+xml" title="hey.nous RSS (EN)" href="/en/feed.xml">
+</head>
+<body>
+<div class="ticker ticker-top" aria-hidden="true">
+  <div class="ticker-track"><span>Stay curious <span class="sep">✦</span> Stay ahead <span class="sep">✦</span> AI, explained <span class="sep">✦</span> Verified news <span class="sep">✦</span></span><span>Stay curious <span class="sep">✦</span> Stay ahead <span class="sep">✦</span> AI, explained <span class="sep">✦</span> Verified news <span class="sep">✦</span></span></div>
+</div>
+<a class="skip" href="#main">Skip to main content</a>
+<header class="site-header">
+  <div class="container bar">
+    <a class="wordmark" href="/en/" aria-label="hey.nous — Home">hey<span class="dot">.</span>nous</a>
+    <nav class="site-nav" id="siteNav" aria-label="Main navigation">
+      <a href="/en/">Home</a>
+      <a href="/en/news/" aria-current="page">News</a>
+      <a href="/en/explainers/">Explainers</a>
+      <a href="/en/tools/">Tools</a>
+      <a href="/en/works/">Works</a>
+      <a href="/en/about/">About</a>
+    </nav>
+    <div class="header-right">
+      <a class="search-link" href="/en/search/">Search</a>
+      <button class="theme-toggle" id="themeToggle" type="button" aria-label="Toggle dark mode" aria-pressed="false">
+        <svg class="sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4.5" fill="currentColor" stroke="none"/><path d="M12 2.5v2.2M12 19.3v2.2M2.5 12h2.2M19.3 12h2.2M5 5l1.6 1.6M17.4 17.4L19 19M5 19l1.6-1.6M17.4 6.6L19 5"/></svg>
+        <svg class="moon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20 13.2A8.2 8.2 0 1 1 10.8 4 6.6 6.6 0 0 0 20 13.2z"/></svg>
+      </button>
+      <button class="menu-btn" id="menuBtn" aria-expanded="false" aria-controls="siteNav">Menu</button>
+    </div>
+  </div>
+</header>
+<main id="main">
+<div class="reading-progress" aria-hidden="true"><span id="readingProgress"></span></div>
+<article>
+  <div class="article-head">
+    <nav class="crumbs" aria-label="Breadcrumb">
+      <a href="/en/">Home</a> &nbsp;/&nbsp; News
+    </nav>
+    <div class="card-chips"><span class="chip">News</span></div>
+    <h1>MiniMax M4 is a 2.74T model built for China&#39;s chip limits</h1>
+    <p class="dek">On December 3, 2026, MiniMax launched M4, a 2.74-trillion-parameter model designed to run on China&#39;s domestic chips instead of Nvidia&#39;s. It is fast, cheap to call, and its open weights are still a promise, not a download.</p>
+    <p class="byline"><time datetime="2026-12-06">6 Dec 2026</time> &nbsp;•&nbsp; 4 min read</p>
+    <figure><div class="hero-illus"><img src="/assets/covers/cover-minimax-m4-flagship-model-800.webp" srcset="/assets/covers/cover-minimax-m4-flagship-model-800.webp 800w, /assets/covers/cover-minimax-m4-flagship-model.webp 2048w" sizes="720px" alt="Abstract illustration of a towering stack of glowing model layers rising from a computer chip, navy and orange on a cream background" width="2048" height="1152"></div>
+       <figcaption class="caption">Editorial illustration. Credit: Hey Nous.</figcaption></figure>
+  </div>
+  <div class="prose">
+    <div class="takeaways"><h2>Key takeaways</h2><ul><li>On December 3, 2026, MiniMax launched M4, a natively multimodal mixture-of-experts model with 2.74 trillion total parameters, 66 billion active per token, and a 1-million-token context window.</li><li>M4 is built to run on domestic Chinese chips, including Huawei&#39;s Ascend 950DT, using a new sparse attention design called MSA2 that cuts per-token memory needs.</li><li>The model is live on MiniMax&#39;s API at $0.80 per million input tokens and $3.10 per million output tokens, but the open weights are not out yet.</li><li>MiniMax says it will release the weights after internal and third-party safety evaluations, which it hopes to finish within the next few weeks.</li><li>MiniMax also says M4 broke cryptographic schemes and found unknown vulnerabilities during development, and that the public version has had some cybersecurity capabilities reduced. Those claims are MiniMax&#39;s own and have not been independently verified.</li></ul></div>
+    <h2>What happened</h2>
+<p>On December 3, 2026, MiniMax introduced <span class="hl">MiniMax M4</span>, its new flagship model, and called it &quot;the most intelligent model we have ever trained.&quot; It is a natively multimodal mixture-of-experts model with 2.74 trillion parameters in total, 66 billion of them active for any single token, and a context window of 1 million tokens. The model is aimed at long software engineering work, research, computer use, and creative production, and MiniMax says it stands &quot;at the intelligence frontier of both Chinese and open-source models.&quot;</p>
+<p>M4 is available now through MiniMax&#39;s API, the M Plan subscription, and MiniMax Code, its coding agent. It also appeared the same day on Vercel&#39;s AI Gateway. What is not available is the model itself: the weights are not downloadable yet, and MiniMax says they will follow after internal and third-party safety evaluations, which it hopes to complete &quot;within the next few weeks.&quot;</p>
+<h2>Built for domestic chips</h2>
+<p>The engineering story is the point of this launch. MiniMax says it designed M4 to run efficiently across different chip families, and names Huawei&#39;s Ascend 950DT and T-Head&#39;s Zhenwu M890 SuperNode among the chips it used. The reason is plain: high-bandwidth memory is scarce for Chinese labs, so the model had to be shaped around that constraint rather than around Nvidia hardware.</p>
+<p>The centerpiece is a new attention mechanism, <span class="hl">MSA2</span> (MiniMax Sparse Attention 2), used in all 68 of M4&#39;s attention layers. MiniMax says it cuts per-token KV cache requirements by four times compared with the previous version, while prefill throughput rises 4.48 times and decoding throughput 8 times. A companion system, MFlashKV, offloads most of the KV cache to SSDs during decoding, keeping only hot blocks and indices in memory.</p>
+<p>The company translates that into a striking comparison: at 100 tokens per second per user, M4 on Huawei&#39;s 950DT delivers three times the throughput of Kimi K3.1 running on Nvidia&#39;s most advanced GB300, even though the 950DT has only half the GB300&#39;s memory capacity and 13 percent of its compute. That is MiniMax&#39;s own comparison, using Kimi benchmark data it cites from SemiAnalysis, not an independent test.</p>
+<p>MiniMax also says early versions of M4 helped build M4 itself, taking part in reinforcement learning data construction, infrastructure work, and monitoring, accounting for roughly 15 percent of total research compute. On Posttrain Bench v1.2, a test of post-training capability, M4 scores 38.2, which MiniMax describes as steadily approaching proprietary frontier models.</p>
+<h2>API now, weights later</h2>
+<p>Calling M4 costs $0.80 per million input tokens and $3.10 per million output tokens, with cached input at $0.05 per million tokens. MiniMax calls that the most competitive pricing among flagship models. Reasoning is always on, with lower-effort settings that trade some reasoning for lower latency.</p>
+<p>The open-weights question is where the announcement gets careful. MiniMax&#39;s release notes call M4 a &quot;New Open-Weight Flagship,&quot; and partner pages describe it as an open-weight model, but the GitHub repository published with the launch holds only a 78-page technical report and the line &quot;We will release the weights soon.&quot; Until the files and a license actually appear, &quot;open-weight&quot; describes an intention, not a download. No license terms have been published for the coming weights, and MiniMax has not said whether any country will be excluded, as happened with an earlier model&#39;s license.</p>
+<aside class="infobox infobox-info"><p class="infobox-label">Mixture-of-experts, in one paragraph</p><p>A mixture-of-experts model splits its network into many specialist sub-networks and activates only a few of them for each token. M4 has 2.74 trillion parameters in total but switches on 66 billion per token, so most of the model sits idle on every step. That is how a very large model can stay fast and cheap to serve, and why the active-parameter number matters more than the total when you compare running costs.</p>
+</aside><h2>The benchmarks, with the caveat attached</h2>
+<p>On benchmarks, MiniMax&#39;s own report puts M4 at the top of the open-weight field, and the independent Artificial Analysis index&#39;s December 4 edition scored M4 at 47, level with Kimi K3.1 Pro as the top open-weight model. MiniMax itself is candid about the gap to the closed frontier, writing that &quot;a substantial gap remains compared with the very best overseas models.&quot; Treat M4 as the strongest open-weight-track option on these tests, not as a match for the best proprietary models.</p>
+<p>The launch also came with a showcase: MiniMax gave M4 a 24-hour window and an empty directory and asked it to build a graphical desktop browser from scratch, without Chromium, WebKit, or any existing engine. Over more than 4,000 tool calls it wrote 120,000 lines of Rust, including a JavaScript engine of 32,000 lines, and the resulting browser scored 100 out of 100 on the Acid3 compatibility test. It is a demonstration, not a benchmark, but it is the kind of long-horizon agent work MiniMax is positioning M4 for.</p>
+<aside class="infobox infobox-ringkasan"><p class="infobox-label">Summary</p><p>MiniMax M4 is a 2.74-trillion-parameter model built to run on domestic Chinese chips, using a new sparse attention design to work around scarce high-bandwidth memory. It is live on MiniMax&#39;s API at $0.80 per million input tokens and $3.10 per million output tokens, and it leads the open-weight field on the benchmarks reported so far. The weights themselves are not out yet, and MiniMax hopes to release them within weeks after safety evaluations.</p>
+</aside><h2>What it means for you</h2>
+<p>If you build with models, M4 is a new cheap flagship to call: $0.80 and $3.10 per million tokens undercuts most frontier pricing, and the 1-million-token context window suits long coding sessions and agent work. The model is also on Vercel&#39;s AI Gateway, so you can try it without a MiniMax account. But if you were waiting to download and self-host it, nothing changes today. The weights are a promise with a weeks-long horizon, and the license is unknown.</p>
+<p>For the open-model race, M4 is the second big open-weights story in a week, after Amazon&#39;s Ergo on December 1, and it shows the center of gravity shifting: the most interesting engineering in this launch is not the parameter count but the work to make a frontier model run well on non-Nvidia hardware. MiniMax&#39;s Hong Kong-listed shares rose about 17 percent the day after the announcement, which says the market read it the same way.</p>
+<aside class="infobox infobox-peringatan"><p class="infobox-label">Warning</p><p>Do not treat M4 as an open-weight model yet. The weights are not published, the license is not published, and the &quot;open-weight&quot; labels on release notes and partner pages run ahead of the repository. Also, the cybersecurity claims in MiniMax&#39;s post are the company&#39;s own account, not verified findings, and the public version of M4 has deliberately reduced cybersecurity capabilities, so do not test offensive security work against the public API and expect the full model.</p>
+</aside><h2>What is still unclear</h2>
+<p>The open questions are narrow and concrete: when the weights actually appear, on what license, and whether any country is carved out. MiniMax has also said it will offer a separate Cyber edition of M4 to compliant security research institutions, with no date and no access process published. Independent evaluations beyond the first index scores have not landed yet, so M4&#39;s real ranking against GPT-6, Claude, and Kimi K3.1 Pro is still to be settled by third parties. The model is available now through the API, so those answers will arrive quickly.</p>
+
+    <h2>Primary sources</h2><ul class="sources"><li><a href="https://www.minimax.io/blog/m4" target="_blank" rel="noopener">MiniMax M4: The Intelligence Frontier Under Compute Constraints (MiniMax) ↗</a></li><li><a href="https://technode.com/2026/12/04/minimax-launches-m4-flagship-model-with-million-token-context-and-domestic-chip-support/" target="_blank" rel="noopener">MiniMax launches M4 flagship model with million-token context and domestic chip support (TechNode) ↗</a></li><li><a href="https://github.com/MiniMax-AI/MiniMax-M4" target="_blank" rel="noopener">MiniMax-AI/MiniMax-M4 technical-report repository (GitHub) ↗</a></li></ul>
+  </div>
+  <div class="share-row" aria-label="Share this article">
+    <span class="share-label">Share this article</span>
+    <div class="share-btns">
+      <a class="share-btn" href="https://twitter.com/intent/tweet?text=MiniMax%20M4%20is%20a%202.74T%20model%20built%20for%20China's%20chip%20limits&url=https%3A%2F%2Fnous.my.id%2Fen%2Farticles%2Fminimax-m4-flagship-model%2F" target="_blank" rel="noopener"><span class="sdot" style="background:var(--ink)"></span>X</a>
+      <a class="share-btn" href="https://wa.me/?text=MiniMax%20M4%20is%20a%202.74T%20model%20built%20for%20China's%20chip%20limits%20https%3A%2F%2Fnous.my.id%2Fen%2Farticles%2Fminimax-m4-flagship-model%2F" target="_blank" rel="noopener"><span class="sdot" style="background:#25D366"></span>WhatsApp</a>
+      <a class="share-btn" href="https://t.me/share/url?url=https%3A%2F%2Fnous.my.id%2Fen%2Farticles%2Fminimax-m4-flagship-model%2F&text=MiniMax%20M4%20is%20a%202.74T%20model%20built%20for%20China's%20chip%20limits" target="_blank" rel="noopener"><span class="sdot" style="background:#229ED9"></span>Telegram</a>
+      <button class="share-btn" id="copyLink" type="button" data-url="https://nous.my.id/en/articles/minimax-m4-flagship-model/" data-copied="Copied!"><span class="sdot" style="background:var(--accent)"></span>Copy link</button>
+    </div>
+  </div>
+  <script>
+  (function () {
+    var b = document.getElementById('copyLink');
+    if (!b) return;
+    b.addEventListener('click', function () {
+      var url = b.getAttribute('data-url');
+      var label = b.innerHTML;
+      function done() {
+        b.innerHTML = b.getAttribute('data-copied');
+        setTimeout(function () { b.innerHTML = label; }, 2000);
+      }
+      function fallback() {
+        var i = document.createElement('input');
+        i.value = url; document.body.appendChild(i); i.select();
+        try { document.execCommand('copy'); done(); } catch (e) {}
+        document.body.removeChild(i);
+      }
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(url).then(done).catch(fallback);
+      } else { fallback(); }
+    });
+  })();
+  </script>
+  <div class="related">
+    <h2 class="h2">Related stories</h2>
+    <div class="card-grid">
+      <a class="card" href="/en/articles/amazon-ergo-open-weights-model/" data-format="news" data-topics="AI,models,open weights">
+    <div class="card-illus"><img src="/assets/covers/cover-amazon-ergo-open-weights-model-800.webp" srcset="/assets/covers/cover-amazon-ergo-open-weights-model-800.webp 800w, /assets/covers/cover-amazon-ergo-open-weights-model.webp 2048w" sizes="(max-width: 640px) 100vw, (max-width: 900px) 50vw, 368px" alt="Abstract illustration of a large open gate releasing glowing code blocks, navy and orange on a cream background" width="640" height="360" loading="lazy" style="width:100%;height:100%;object-fit:cover;display:block"></div>
+    <div class="card-body">
+      <div class="card-chips"><span class="chip">News</span></div>
+      <h3 class="card-title">Amazon releases Ergo, its first open-weights frontier model</h3>
+      <p class="card-meta">3 Dec 2026 • 4 min read</p>
+    </div>
+  </a>
+    <a class="card" href="/en/articles/glm-5-4-loop-transformer/" data-format="news" data-topics="AI,models,research">
+    <div class="card-illus"><img src="/assets/covers/cover-glm-5-4-loop-transformer-800.webp" srcset="/assets/covers/cover-glm-5-4-loop-transformer-800.webp 800w, /assets/covers/cover-glm-5-4-loop-transformer.webp 2048w" sizes="(max-width: 640px) 100vw, (max-width: 900px) 50vw, 368px" alt="Abstract soft-3D illustration of a looping ribbon of navy and orange layers folding back on itself over a cream background" width="640" height="360" loading="lazy" style="width:100%;height:100%;object-fit:cover;display:block"></div>
+    <div class="card-body">
+      <div class="card-chips"><span class="chip">News</span></div>
+      <h3 class="card-title">Z.ai&#39;s GLM-5.4 runs its layers twice to think deeper</h3>
+      <p class="card-meta">24 Nov 2026 • 4 min read</p>
+    </div>
+  </a>
+    <a class="card" href="/en/articles/kimi-hosted-agents/" data-format="news" data-topics="AI,agents,Moonshot">
+    <div class="card-illus"><img src="/assets/covers/cover-kimi-hosted-agents-800.webp" srcset="/assets/covers/cover-kimi-hosted-agents-800.webp 800w, /assets/covers/cover-kimi-hosted-agents.webp 2048w" sizes="(max-width: 640px) 100vw, (max-width: 900px) 50vw, 368px" alt="Abstract soft-3D illustration of small robot agents collaborating around a glowing console with floating task cards" width="640" height="360" loading="lazy" style="width:100%;height:100%;object-fit:cover;display:block"></div>
+    <div class="card-body">
+      <div class="card-chips"><span class="chip">News</span></div>
+      <h3 class="card-title">Moonshot&#39;s Kimi will run your AI agents for you</h3>
+      <p class="card-meta">6 Nov 2026 • 4 min read</p>
+    </div>
+  </a>
+    </div>
+  </div>
+  <section class="comments" aria-label="Comments">
+    <h2 class="h2">Comments</h2>
+    <div id="giscus-container"></div>
+  </section>
+</article>
+<script>
+(function () {
+  var c = document.getElementById('giscus-container');
+  if (!c) return;
+  var s = document.createElement('script');
+  s.src = 'https://giscus.app/client.js';
+  s.async = true;
+  s.crossOrigin = 'anonymous';
+  s.setAttribute('data-repo', 'hey-nous/blog');
+  s.setAttribute('data-repo-id', 'R_kgDOTDK0Dw');
+  s.setAttribute('data-category', 'General');
+  s.setAttribute('data-category-id', 'DIC_kwDOTDK0D84DJVU7');
+  s.setAttribute('data-mapping', 'pathname');
+  s.setAttribute('data-strict', '0');
+  s.setAttribute('data-reactions-enabled', '1');
+  s.setAttribute('data-emit-metadata', '0');
+  s.setAttribute('data-input-position', 'top');
+  s.setAttribute('data-lang', document.documentElement.lang || 'en');
+  s.setAttribute('data-theme', document.documentElement.getAttribute('data-theme') === 'dark' ? 'dark' : 'light');
+  c.appendChild(s);
+})();
+</script>
+<script>
+(function () {
+  var bar = document.getElementById('readingProgress');
+  if (!bar) return;
+  var ticking = false;
+  function update() {
+    var h = document.documentElement;
+    var max = h.scrollHeight - h.clientHeight;
+    var p = max > 0 ? Math.min(1, Math.max(0, (h.scrollTop || document.body.scrollTop) / max)) : 0;
+    bar.style.transform = 'scaleX(' + p + ')';
+    ticking = false;
+  }
+  window.addEventListener('scroll', function () {
+    if (!ticking) { ticking = true; requestAnimationFrame(update); }
+  }, { passive: true });
+  window.addEventListener('resize', update);
+  update();
+})();
+</script>
+
+</main>
+<footer class="site-footer">
+  <div class="container bar">
+    <div>
+      <a class="wordmark" href="/en/" style="font-size:22px">hey<span class="dot">.</span>nous</a>
+      <p class="tag">An AI publication in English. Stay curious. Stay ahead.</p>
+      <p class="fine" style="margin-top:10px">
+        <a href="https://github.com/hey-nous" target="_blank" rel="noopener">GitHub</a> ·
+        <a href="https://www.instagram.com/hey.nous" target="_blank" rel="noopener">Instagram</a> ·
+        <a href="https://www.threads.com/@hey.nous" target="_blank" rel="noopener">Threads</a> ·
+        <a href="https://www.tiktok.com/@hey_nous" target="_blank" rel="noopener">TikTok</a> ·
+        <a href="https://x.com/hey_nous" target="_blank" rel="noopener">X</a> ·
+        <a href="/en/feed.xml" type="application/rss+xml">RSS</a>
+      </p>
+    </div>
+    <div>
+      <span class="locale-switch" role="group" aria-label="Language / Bahasa">
+        <a href="/id/artikel/minimax-m4-model-flagship/" aria-current="false">ID</a><a href="/en/articles/minimax-m4-flagship-model/" aria-current="true">EN</a>
+      </span>
+      <p class="fine">© 2026 hey.nous<br>Independent AI publication.</p>
+    </div>
+  </div>
+</footer>
+<script>
+(function () {
+  var btn = document.getElementById('menuBtn');
+  var nav = document.getElementById('siteNav');
+  if (btn && nav) btn.addEventListener('click', function () {
+    var open = nav.classList.toggle('open');
+    btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  var tt = document.getElementById('themeToggle');
+  var meta = document.getElementById('themeColor');
+  function sync(dark) {
+    if (tt) tt.setAttribute('aria-pressed', dark ? 'true' : 'false');
+    if (meta) meta.setAttribute('content', dark ? '#0D1220' : '#F7F3EC');
+  }
+  sync(document.documentElement.getAttribute('data-theme') === 'dark');
+  if (tt) tt.addEventListener('click', function () {
+    var dark = document.documentElement.getAttribute('data-theme') !== 'dark';
+    document.documentElement.setAttribute('data-theme', dark ? 'dark' : 'light');
+    try { localStorage.setItem('hn-theme', dark ? 'dark' : 'light'); } catch (e) {}
+    sync(dark);
+    var gf = document.querySelector('iframe.giscus-frame');
+    if (gf) {
+      try { gf.contentWindow.postMessage({ giscus: { setConfig: { theme: dark ? 'dark' : 'light' } } }, 'https://giscus.app'); } catch (e) {}
+    }
+  });
+})();
+</script>
+<!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "ba223815718c4598825d3c1c428cc8e6"}'></script><!-- End Cloudflare Web Analytics -->
+</body>
+</html>
