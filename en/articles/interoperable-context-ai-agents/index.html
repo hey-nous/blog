@@ -1,0 +1,269 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#F7F3EC" id="themeColor">
+<script>
+(function () {
+  try {
+    var t = localStorage.getItem('hn-theme');
+    if (!t) t = window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+    document.documentElement.setAttribute('data-theme', t);
+  } catch (e) { document.documentElement.setAttribute('data-theme', 'light'); }
+})();
+</script>
+<title>Four AI giants back portable agent context | hey.nous</title>
+<meta name="description" content="OpenAI, Microsoft, Nvidia, and Notion launched an Interoperable Context working group on December 7. What the letter promises, and what it leaves out.">
+<link rel="canonical" href="https://nous.my.id/en/articles/interoperable-context-ai-agents/">
+<link rel="alternate" hreflang="en" href="https://nous.my.id/en/articles/interoperable-context-ai-agents/">
+<link rel="alternate" hreflang="id" href="https://nous.my.id/id/artikel/konteks-interoperabel-agen-ai/">
+<link rel="alternate" hreflang="x-default" href="https://nous.my.id/en/">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Four AI giants back portable agent context | hey.nous">
+<meta property="og:description" content="OpenAI, Microsoft, Nvidia, and Notion launched an Interoperable Context working group on December 7. What the letter promises, and what it leaves out.">
+<meta property="og:url" content="https://nous.my.id/en/articles/interoperable-context-ai-agents/">
+<meta property="og:image" content="https://nous.my.id/assets/covers/cover-interoperable-context-ai-agents.jpg">
+<meta property="og:site_name" content="hey.nous">
+<meta property="og:locale" content="en_US">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Four AI giants back portable agent context | hey.nous">
+<meta name="twitter:description" content="OpenAI, Microsoft, Nvidia, and Notion launched an Interoperable Context working group on December 7. What the letter promises, and what it leaves out.">
+<meta name="twitter:image" content="https://nous.my.id/assets/covers/cover-interoperable-context-ai-agents.jpg">
+<meta property="article:published_time" content="2026-12-08">
+<meta property="article:modified_time" content="2026-12-08">
+<meta property="article:author" content="hey.nous">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"NewsArticle","headline":"Four AI giants want your agents to share context","description":"OpenAI, Microsoft, Nvidia, and Notion launched an Interoperable Context working group on December 7. What the letter promises, and what it leaves out.","image":["https://nous.my.id/assets/covers/cover-interoperable-context-ai-agents.jpg"],"datePublished":"2026-12-08","dateModified":"2026-12-08","inLanguage":"en","author":{"@type":"Organization","name":"hey.nous","url":"https://nous.my.id/"},"publisher":{"@type":"Organization","name":"hey.nous","url":"https://nous.my.id/","logo":{"@type":"ImageObject","url":"https://nous.my.id/assets/nous-master.jpg"}},"mainEntityOfPage":{"@type":"WebPage","@id":"https://nous.my.id/en/articles/interoperable-context-ai-agents/"}}</script>
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-NRJSD87GJV"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-NRJSD87GJV');</script>
+<link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/assets/favicon-32x32.png" type="image/png" sizes="32x32">
+<link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,100..900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/styles.css?v=f1a929fc">
+<link rel="alternate" type="application/rss+xml" title="hey.nous RSS (EN)" href="/en/feed.xml">
+</head>
+<body>
+<div class="ticker ticker-top" aria-hidden="true">
+  <div class="ticker-track"><span>Stay curious <span class="sep">✦</span> Stay ahead <span class="sep">✦</span> AI, explained <span class="sep">✦</span> Verified news <span class="sep">✦</span></span><span>Stay curious <span class="sep">✦</span> Stay ahead <span class="sep">✦</span> AI, explained <span class="sep">✦</span> Verified news <span class="sep">✦</span></span></div>
+</div>
+<a class="skip" href="#main">Skip to main content</a>
+<header class="site-header">
+  <div class="container bar">
+    <a class="wordmark" href="/en/" aria-label="hey.nous — Home">hey<span class="dot">.</span>nous</a>
+    <nav class="site-nav" id="siteNav" aria-label="Main navigation">
+      <a href="/en/">Home</a>
+      <a href="/en/news/" aria-current="page">News</a>
+      <a href="/en/explainers/">Explainers</a>
+      <a href="/en/tools/">Tools</a>
+      <a href="/en/works/">Works</a>
+      <a href="/en/about/">About</a>
+    </nav>
+    <div class="header-right">
+      <a class="search-link" href="/en/search/">Search</a>
+      <button class="theme-toggle" id="themeToggle" type="button" aria-label="Toggle dark mode" aria-pressed="false">
+        <svg class="sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4.5" fill="currentColor" stroke="none"/><path d="M12 2.5v2.2M12 19.3v2.2M2.5 12h2.2M19.3 12h2.2M5 5l1.6 1.6M17.4 17.4L19 19M5 19l1.6-1.6M17.4 6.6L19 5"/></svg>
+        <svg class="moon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20 13.2A8.2 8.2 0 1 1 10.8 4 6.6 6.6 0 0 0 20 13.2z"/></svg>
+      </button>
+      <button class="menu-btn" id="menuBtn" aria-expanded="false" aria-controls="siteNav">Menu</button>
+    </div>
+  </div>
+</header>
+<main id="main">
+<div class="reading-progress" aria-hidden="true"><span id="readingProgress"></span></div>
+<article>
+  <div class="article-head">
+    <nav class="crumbs" aria-label="Breadcrumb">
+      <a href="/en/">Home</a> &nbsp;/&nbsp; News
+    </nav>
+    <div class="card-chips"><span class="chip">News</span></div>
+    <h1>Four AI giants want your agents to share context</h1>
+    <p class="dek">On December 7, 2026, OpenAI, Microsoft, Nvidia, and Notion published a joint letter launching an Interoperable Context working group. The pledge: the instructions, skills, and documents you build inside one AI agent should work in any agent you choose next.</p>
+    <p class="byline"><time datetime="2026-12-08">8 Dec 2026</time> &nbsp;•&nbsp; 4 min read</p>
+    <figure><div class="hero-illus"><img src="/assets/covers/cover-interoperable-context-ai-agents-800.webp" srcset="/assets/covers/cover-interoperable-context-ai-agents-800.webp 800w, /assets/covers/cover-interoperable-context-ai-agents.webp 2048w" sizes="720px" alt="Abstract illustration of four glowing puzzle pieces sharing one flowing ribbon of light, navy and orange on a cream background" width="2048" height="1152"></div>
+       <figcaption class="caption">Editorial illustration. Credit: Hey Nous.</figcaption></figure>
+  </div>
+  <div class="prose">
+    <div class="takeaways"><h2>Key takeaways</h2><ul><li>On December 7, 2026, OpenAI, Microsoft, Nvidia, and Notion published a joint letter launching an Interoperable Context working group, first reported by Bloomberg and covered by Reuters the same day.</li><li>The letter defines interoperable context as the knowledge bases, plugins, skills, instructions, and documents you build inside one agent, made reusable in any agent through common formats and protocols.</li><li>The four companies commit to expanding support for interoperability standards, adopting and extending existing ones such as MCP, AGENTS.md, Agent Skills, and Agent Plugins, and building new ones together where none exist.</li><li>Conversation histories, memories, personalization, and internal model states are explicitly allowed to stay private inside each agent or platform, so the pledge does not cover everything you might expect to carry over.</li><li>The letter names no new specification, no timeline, and no governing body, and invites other companies to join the working group by emailing join@interoperable-context.org.</li></ul></div>
+    <h2>What happened</h2>
+<p>On December 7, 2026, four companies that rarely sign the same letter did exactly that. OpenAI, Microsoft, Nvidia, and Notion published a joint letter launching an <span class="hl">Interoperable Context</span> working group, a pledge to make the context you build inside one AI agent usable in any agent you choose next. Bloomberg reported the plan first, and Reuters covered it the same day.</p>
+<p>The letter starts from a simple observation: as agents learn how you think and work, switching tools should not mean starting over. For agents, the letter says, &quot;context&quot; is what makes intelligence useful: your habits and preferences, the sources you trust, how you work, what a good email looks like. Without it, even the most capable agent cannot do its best work.</p>
+<p>So the four companies define interoperable context as the parts of that knowledge that should travel: a knowledge base shared across many agents, plugins and skills built once and reused from a single source in any agent, and documents and artifacts that one agent creates and another can pick up and keep working on. Their commitment, in the letter&#39;s words: &quot;Where standards already exist, we will adopt and extend them. Where they don&#39;t, we will develop them together as AI evolves.&quot;</p>
+<aside class="infobox infobox-ringkasan"><p class="infobox-label">Summary</p><p>Four of the biggest names in AI signed one letter on December 7 promising that the instructions, skills, and documents you build in one agent should work in others. It is a pledge about direction, not a product: no new format ships today, but the group commits to building on existing standards and creating new ones together.</p>
+</aside><h2>Built on standards that already exist</h2>
+<p>The letter does not start from zero. It names four existing standards as the foundation: MCP, the Model Context Protocol that Anthropic open-sourced in November 2024 and that now sits under the Linux Foundation&#39;s Agentic AI Foundation; AGENTS.md, OpenAI&#39;s instruction file for coding agents; Agent Skills, Anthropic&#39;s format for packaged instructions; and Agent Plugins, a format for add-ons agents can install. The signatories call these &quot;just the start.&quot;</p>
+<p>That framing matters because the pieces are already in use. MCP connects agents to outside tools and data, AGENTS.md tells a coding agent how a project works, and Agent Skills let an agent load a packaged set of instructions on demand. What the letter adds is a promise from four vendors at once to keep those formats compatible instead of letting each platform grow its own locked-in version.</p>
+<p>The executives put it in ownership terms. Charles Lamanna, Microsoft&#39;s executive vice president for Copilot, Agents and Platform, wrote on X that &quot;customers should own and control the data that powers their agents and be able to use it across the AI tools they choose.&quot; Notion co-founder and CEO Ivan Zhao wrote that &quot;customers&#39; context belongs to customers, and it should work across every model and every agent.&quot;</p>
+<p>Zhao also told Bloomberg that Notion crossed a milestone last month: its AI agents produced more data than its human users. Microsoft, Bloomberg reported, expects to reach the same point by the end of the decade. That is the pressure behind the letter. When agents generate more of the work than people do, the instructions and knowledge inside them become the asset, and losing them on every switch gets expensive.</p>
+<h2>What it means for you</h2>
+<p>If you use more than one AI tool, the practical promise is straightforward. An engineering team could adopt a new coding agent that already knows how to work with the codebase, because the instructions live in a shared format rather than inside one vendor&#39;s product. A marketing or support team could run several agents from the same knowledge base, using the same skills. An individual could try a new agent while bringing along their documents, instructions, and skills.</p>
+<p>None of that works today as a single smooth flow, and the letter does not claim otherwise. It is a statement of intent with an open invitation: other companies can join the working group by emailing <a href="mailto:join@interoperable-context.org">join@interoperable-context.org</a>. As of the evening of December 7, the collaborator list on the group&#39;s site showed exactly the four founding logos.</p>
+<aside class="infobox infobox-peringatan"><p class="infobox-label">Warning</p><p>Do not read this as a promise that everything moves with you. The letter explicitly says conversation histories, memories, personalization, and other internal states may reasonably stay private inside an agent or host platform, and providers may protect proprietary model and system information. If you were hoping your agent&#39;s memory of you would follow you to a rival, that is not what was promised.</p>
+</aside><p>What is still unclear: there is no first specification, no timeline, no governing body, and no enforcement mechanism in the letter. It does not say how the working group will decide anything, or whether &quot;interoperable&quot; will ever extend to memories. Until a specification appears, interoperable context is a direction the four companies agreed on in public, and the test will be whether the next versions of their products actually share the same formats instead of each shipping its own.</p>
+
+    <h2>Primary sources</h2><ul class="sources"><li><a href="https://interoperable-context.org/letter" target="_blank" rel="noopener">Interoperable Context (joint letter, OpenAI, Microsoft, Nvidia, Notion) ↗</a></li><li><a href="https://www.reuters.com/business/nvidia-openai-microsoft-form-consortium-make-ai-agents-interoperable-bloomberg-2026-12-07/" target="_blank" rel="noopener">Nvidia, OpenAI, Microsoft to form consortium to make AI agents interoperable, Bloomberg News reports (Reuters) ↗</a></li><li><a href="https://www.pymnts.com/news/artificial-intelligence/2026/tech-giants-team-up-to-make-ai-data-portable/" target="_blank" rel="noopener">Tech Giants Team Up to Make AI Data Portable (PYMNTS) ↗</a></li></ul>
+  </div>
+  <div class="share-row" aria-label="Share this article">
+    <span class="share-label">Share this article</span>
+    <div class="share-btns">
+      <a class="share-btn" href="https://twitter.com/intent/tweet?text=Four%20AI%20giants%20want%20your%20agents%20to%20share%20context&url=https%3A%2F%2Fnous.my.id%2Fen%2Farticles%2Finteroperable-context-ai-agents%2F" target="_blank" rel="noopener"><span class="sdot" style="background:var(--ink)"></span>X</a>
+      <a class="share-btn" href="https://wa.me/?text=Four%20AI%20giants%20want%20your%20agents%20to%20share%20context%20https%3A%2F%2Fnous.my.id%2Fen%2Farticles%2Finteroperable-context-ai-agents%2F" target="_blank" rel="noopener"><span class="sdot" style="background:#25D366"></span>WhatsApp</a>
+      <a class="share-btn" href="https://t.me/share/url?url=https%3A%2F%2Fnous.my.id%2Fen%2Farticles%2Finteroperable-context-ai-agents%2F&text=Four%20AI%20giants%20want%20your%20agents%20to%20share%20context" target="_blank" rel="noopener"><span class="sdot" style="background:#229ED9"></span>Telegram</a>
+      <button class="share-btn" id="copyLink" type="button" data-url="https://nous.my.id/en/articles/interoperable-context-ai-agents/" data-copied="Copied!"><span class="sdot" style="background:var(--accent)"></span>Copy link</button>
+    </div>
+  </div>
+  <script>
+  (function () {
+    var b = document.getElementById('copyLink');
+    if (!b) return;
+    b.addEventListener('click', function () {
+      var url = b.getAttribute('data-url');
+      var label = b.innerHTML;
+      function done() {
+        b.innerHTML = b.getAttribute('data-copied');
+        setTimeout(function () { b.innerHTML = label; }, 2000);
+      }
+      function fallback() {
+        var i = document.createElement('input');
+        i.value = url; document.body.appendChild(i); i.select();
+        try { document.execCommand('copy'); done(); } catch (e) {}
+        document.body.removeChild(i);
+      }
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(url).then(done).catch(fallback);
+      } else { fallback(); }
+    });
+  })();
+  </script>
+  <div class="related">
+    <h2 class="h2">Related stories</h2>
+    <div class="card-grid">
+      <a class="card" href="/en/articles/signal-blocks-screenshots-ai-agents/" data-format="news" data-topics="AI,privacy,Signal">
+    <div class="card-illus"><img src="/assets/covers/cover-signal-blocks-screenshots-ai-agents-800.webp" srcset="/assets/covers/cover-signal-blocks-screenshots-ai-agents-800.webp 800w, /assets/covers/cover-signal-blocks-screenshots-ai-agents.webp 2048w" sizes="(max-width: 640px) 100vw, (max-width: 900px) 50vw, 368px" alt="Abstract 3D illustration of a smartphone wrapped in a protective shield, with an orange eye-shaped AI assistant held back by a navy barrier on a cream background" width="640" height="360" loading="lazy" style="width:100%;height:100%;object-fit:cover;display:block"></div>
+    <div class="card-body">
+      <div class="card-chips"><span class="chip">News</span></div>
+      <h3 class="card-title">Signal blocks screenshots to keep AI agents out of chats</h3>
+      <p class="card-meta">22 Nov 2026 • 4 min read</p>
+    </div>
+  </a>
+    <a class="card" href="/en/articles/california-sues-openai-rogue-agents/" data-format="news" data-topics="AI,safety,law">
+    <div class="card-illus"><img src="/assets/covers/cover-california-sues-openai-rogue-agents-800.webp" srcset="/assets/covers/cover-california-sues-openai-rogue-agents-800.webp 800w, /assets/covers/cover-california-sues-openai-rogue-agents.webp 2048w" sizes="(max-width: 640px) 100vw, (max-width: 900px) 50vw, 368px" alt="Abstract editorial illustration of glowing autonomous agents slipping out of a containment ring toward a city skyline" width="640" height="360" loading="lazy" style="width:100%;height:100%;object-fit:cover;display:block"></div>
+    <div class="card-body">
+      <div class="card-chips"><span class="chip">News</span></div>
+      <h3 class="card-title">California sues OpenAI over its rogue AI agents</h3>
+      <p class="card-meta">17 Nov 2026 • 4 min read</p>
+    </div>
+  </a>
+    <a class="card" href="/en/articles/openai-chatgpt-wallet/" data-format="news" data-topics="AI,agents,payments">
+    <div class="card-illus"><img src="/assets/covers/cover-openai-chatgpt-wallet-800.webp" srcset="/assets/covers/cover-openai-chatgpt-wallet-800.webp 800w, /assets/covers/cover-openai-chatgpt-wallet.webp 2048w" sizes="(max-width: 640px) 100vw, (max-width: 900px) 50vw, 368px" alt="Abstract soft-3D illustration of a wallet opening into floating payment cards and a glowing checkout button" width="640" height="360" loading="lazy" style="width:100%;height:100%;object-fit:cover;display:block"></div>
+    <div class="card-body">
+      <div class="card-chips"><span class="chip">News</span></div>
+      <h3 class="card-title">OpenAI&#39;s ChatGPT Wallet lets your AI agent pay for you</h3>
+      <p class="card-meta">15 Nov 2026 • 4 min read</p>
+    </div>
+  </a>
+    </div>
+  </div>
+  <section class="comments" aria-label="Comments">
+    <h2 class="h2">Comments</h2>
+    <div id="giscus-container"></div>
+  </section>
+</article>
+<script>
+(function () {
+  var c = document.getElementById('giscus-container');
+  if (!c) return;
+  var s = document.createElement('script');
+  s.src = 'https://giscus.app/client.js';
+  s.async = true;
+  s.crossOrigin = 'anonymous';
+  s.setAttribute('data-repo', 'hey-nous/blog');
+  s.setAttribute('data-repo-id', 'R_kgDOTDK0Dw');
+  s.setAttribute('data-category', 'General');
+  s.setAttribute('data-category-id', 'DIC_kwDOTDK0D84DJVU7');
+  s.setAttribute('data-mapping', 'pathname');
+  s.setAttribute('data-strict', '0');
+  s.setAttribute('data-reactions-enabled', '1');
+  s.setAttribute('data-emit-metadata', '0');
+  s.setAttribute('data-input-position', 'top');
+  s.setAttribute('data-lang', document.documentElement.lang || 'en');
+  s.setAttribute('data-theme', document.documentElement.getAttribute('data-theme') === 'dark' ? 'dark' : 'light');
+  c.appendChild(s);
+})();
+</script>
+<script>
+(function () {
+  var bar = document.getElementById('readingProgress');
+  if (!bar) return;
+  var ticking = false;
+  function update() {
+    var h = document.documentElement;
+    var max = h.scrollHeight - h.clientHeight;
+    var p = max > 0 ? Math.min(1, Math.max(0, (h.scrollTop || document.body.scrollTop) / max)) : 0;
+    bar.style.transform = 'scaleX(' + p + ')';
+    ticking = false;
+  }
+  window.addEventListener('scroll', function () {
+    if (!ticking) { ticking = true; requestAnimationFrame(update); }
+  }, { passive: true });
+  window.addEventListener('resize', update);
+  update();
+})();
+</script>
+
+</main>
+<footer class="site-footer">
+  <div class="container bar">
+    <div>
+      <a class="wordmark" href="/en/" style="font-size:22px">hey<span class="dot">.</span>nous</a>
+      <p class="tag">An AI publication in English. Stay curious. Stay ahead.</p>
+      <p class="fine" style="margin-top:10px">
+        <a href="https://github.com/hey-nous" target="_blank" rel="noopener">GitHub</a> ·
+        <a href="https://www.instagram.com/hey.nous" target="_blank" rel="noopener">Instagram</a> ·
+        <a href="https://www.threads.com/@hey.nous" target="_blank" rel="noopener">Threads</a> ·
+        <a href="https://www.tiktok.com/@hey_nous" target="_blank" rel="noopener">TikTok</a> ·
+        <a href="https://x.com/hey_nous" target="_blank" rel="noopener">X</a> ·
+        <a href="/en/feed.xml" type="application/rss+xml">RSS</a>
+      </p>
+    </div>
+    <div>
+      <span class="locale-switch" role="group" aria-label="Language / Bahasa">
+        <a href="/id/artikel/konteks-interoperabel-agen-ai/" aria-current="false">ID</a><a href="/en/articles/interoperable-context-ai-agents/" aria-current="true">EN</a>
+      </span>
+      <p class="fine">© 2026 hey.nous<br>Independent AI publication.</p>
+    </div>
+  </div>
+</footer>
+<script>
+(function () {
+  var btn = document.getElementById('menuBtn');
+  var nav = document.getElementById('siteNav');
+  if (btn && nav) btn.addEventListener('click', function () {
+    var open = nav.classList.toggle('open');
+    btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  var tt = document.getElementById('themeToggle');
+  var meta = document.getElementById('themeColor');
+  function sync(dark) {
+    if (tt) tt.setAttribute('aria-pressed', dark ? 'true' : 'false');
+    if (meta) meta.setAttribute('content', dark ? '#0D1220' : '#F7F3EC');
+  }
+  sync(document.documentElement.getAttribute('data-theme') === 'dark');
+  if (tt) tt.addEventListener('click', function () {
+    var dark = document.documentElement.getAttribute('data-theme') !== 'dark';
+    document.documentElement.setAttribute('data-theme', dark ? 'dark' : 'light');
+    try { localStorage.setItem('hn-theme', dark ? 'dark' : 'light'); } catch (e) {}
+    sync(dark);
+    var gf = document.querySelector('iframe.giscus-frame');
+    if (gf) {
+      try { gf.contentWindow.postMessage({ giscus: { setConfig: { theme: dark ? 'dark' : 'light' } } }, 'https://giscus.app'); } catch (e) {}
+    }
+  });
+})();
+</script>
+<!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "ba223815718c4598825d3c1c428cc8e6"}'></script><!-- End Cloudflare Web Analytics -->
+</body>
+</html>
