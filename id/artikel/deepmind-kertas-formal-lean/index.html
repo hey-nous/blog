@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#F7F3EC" id="themeColor">
+<script>
+(function () {
+  try {
+    var t = localStorage.getItem('hn-theme');
+    if (!t) t = window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+    document.documentElement.setAttribute('data-theme', t);
+  } catch (e) { document.documentElement.setAttribute('data-theme', 'light'); }
+})();
+</script>
+<title>Gemini 4 ubah 28.000 makalah jadi kode Lean | hey.nous</title>
+<meta name="description" content="Gemini 4 menulis ulang sekitar 28.000 makalah matematika dan ilmu komputer jadi kode Lean yang dicek mesin. Buktinya terkompilasi, terjemahannya belum ditinjau, dan 1.109 makalah ditandai.">
+<link rel="canonical" href="https://nous.my.id/id/artikel/deepmind-kertas-formal-lean/">
+<link rel="alternate" hreflang="id" href="https://nous.my.id/id/artikel/deepmind-kertas-formal-lean/">
+<link rel="alternate" hreflang="x-default" href="https://nous.my.id/en/">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Gemini 4 ubah 28.000 makalah jadi kode Lean | hey.nous">
+<meta property="og:description" content="Gemini 4 menulis ulang sekitar 28.000 makalah matematika dan ilmu komputer jadi kode Lean yang dicek mesin. Buktinya terkompilasi, terjemahannya belum ditinjau, dan 1.109 makalah ditandai.">
+<meta property="og:url" content="https://nous.my.id/id/artikel/deepmind-kertas-formal-lean/">
+<meta property="og:image" content="https://nous.my.id/assets/covers/cover-deepmind-formal-papers-lean.jpg">
+<meta property="og:site_name" content="hey.nous">
+<meta property="og:locale" content="id_ID">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Gemini 4 ubah 28.000 makalah jadi kode Lean | hey.nous">
+<meta name="twitter:description" content="Gemini 4 menulis ulang sekitar 28.000 makalah matematika dan ilmu komputer jadi kode Lean yang dicek mesin. Buktinya terkompilasi, terjemahannya belum ditinjau, dan 1.109 makalah ditandai.">
+<meta name="twitter:image" content="https://nous.my.id/assets/covers/cover-deepmind-formal-papers-lean.jpg">
+<meta property="article:published_time" content="2026-12-09">
+<meta property="article:modified_time" content="2026-12-09">
+<meta property="article:author" content="hey.nous">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"NewsArticle","headline":"Gemini 4 DeepMind ubah 28.000 makalah jadi kode Lean","description":"Gemini 4 menulis ulang sekitar 28.000 makalah matematika dan ilmu komputer jadi kode Lean yang dicek mesin. Buktinya terkompilasi, terjemahannya belum ditinjau, dan 1.109 makalah ditandai.","image":["https://nous.my.id/assets/covers/cover-deepmind-formal-papers-lean.jpg"],"datePublished":"2026-12-09","dateModified":"2026-12-09","inLanguage":"id","author":{"@type":"Organization","name":"hey.nous","url":"https://nous.my.id/"},"publisher":{"@type":"Organization","name":"hey.nous","url":"https://nous.my.id/","logo":{"@type":"ImageObject","url":"https://nous.my.id/assets/nous-master.jpg"}},"mainEntityOfPage":{"@type":"WebPage","@id":"https://nous.my.id/id/artikel/deepmind-kertas-formal-lean/"}}</script>
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-NRJSD87GJV"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-NRJSD87GJV');</script>
+<link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/assets/favicon-32x32.png" type="image/png" sizes="32x32">
+<link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,100..900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/styles.css?v=f1a929fc">
+<link rel="alternate" type="application/rss+xml" title="hey.nous RSS (ID)" href="/id/feed.xml">
+</head>
+<body>
+<div class="ticker ticker-top" aria-hidden="true">
+  <div class="ticker-track"><span>Tetap penasaran <span class="sep">✦</span> Tetap terdepan <span class="sep">✦</span> AI, dijelaskan <span class="sep">✦</span> Kabar terverifikasi <span class="sep">✦</span></span><span>Tetap penasaran <span class="sep">✦</span> Tetap terdepan <span class="sep">✦</span> AI, dijelaskan <span class="sep">✦</span> Kabar terverifikasi <span class="sep">✦</span></span></div>
+</div>
+<a class="skip" href="#main">Lewati ke konten utama</a>
+<header class="site-header">
+  <div class="container bar">
+    <a class="wordmark" href="/id/" aria-label="hey.nous — Beranda">hey<span class="dot">.</span>nous</a>
+    <nav class="site-nav" id="siteNav" aria-label="Navigasi utama">
+      <a href="/id/">Beranda</a>
+      <a href="/id/berita/" aria-current="page">Berita</a>
+      <a href="/id/explainer/">Explainer</a>
+      <a href="/id/tools/">Tools</a>
+      <a href="/id/karya/">Karya</a>
+      <a href="/id/about/">Tentang</a>
+    </nav>
+    <div class="header-right">
+      <a class="search-link" href="/id/search/">Cari</a>
+      <button class="theme-toggle" id="themeToggle" type="button" aria-label="Alihkan mode gelap" aria-pressed="false">
+        <svg class="sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4.5" fill="currentColor" stroke="none"/><path d="M12 2.5v2.2M12 19.3v2.2M2.5 12h2.2M19.3 12h2.2M5 5l1.6 1.6M17.4 17.4L19 19M5 19l1.6-1.6M17.4 6.6L19 5"/></svg>
+        <svg class="moon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20 13.2A8.2 8.2 0 1 1 10.8 4 6.6 6.6 0 0 0 20 13.2z"/></svg>
+      </button>
+      <button class="menu-btn" id="menuBtn" aria-expanded="false" aria-controls="siteNav">Menu</button>
+    </div>
+  </div>
+</header>
+<main id="main">
+<div class="reading-progress" aria-hidden="true"><span id="readingProgress"></span></div>
+<article>
+  <div class="article-head">
+    <nav class="crumbs" aria-label="Breadcrumb">
+      <a href="/id/">Beranda</a> &nbsp;/&nbsp; Berita
+    </nav>
+    <div class="card-chips"><span class="chip">Berita</span></div>
+    <h1>Gemini 4 DeepMind ubah 28.000 makalah jadi kode Lean</h1>
+    <p class="dek">Google DeepMind diam-diam menerbitkan Formal Papers di GitHub: formalisasi Lean 4 dari sekitar 28.000 makalah matematika dan ilmu komputer, dibuat secara otonom oleh Gemini 4. Setiap bukti dicek mesin, tapi DeepMind memperingatkan terjemahan dari makalah ke kode masih bisa salah.</p>
+    <p class="byline"><time datetime="2026-12-09">9 Des 2026</time> &nbsp;•&nbsp; 4 menit baca</p>
+    <figure><div class="hero-illus"><img src="/assets/covers/cover-deepmind-formal-papers-lean-800.webp" srcset="/assets/covers/cover-deepmind-formal-papers-lean-800.webp 800w, /assets/covers/cover-deepmind-formal-papers-lean.webp 2048w" sizes="720px" alt="Ilustrasi editorial 3D lembut berupa tumpukan lembar makalah yang terlipat menjadi blok-blok geometris navy bercahaya di atas latar krem" width="2048" height="1152"></div>
+       <figcaption class="caption">Ilustrasi editorial. Kredit: Hey Nous.</figcaption></figure>
+  </div>
+  <div class="prose">
+    <div class="takeaways"><h2>Poin penting</h2><ul><li>Google DeepMind diam-diam menerbitkan Formal Papers di GitHub antara 2 dan 4 Desember 2026: formalisasi Lean 4 dari sekitar 25.000 sampai 28.000 makalah matematika dan ilmu komputer, dibuat secara otonom oleh AI, tanpa posting blog atau pengumuman.</li><li>Hampir semua entri menyebut Gemini 4 sebagai model yang mengerjakannya, dan setiap bukti dicek oleh kernel Lean 4 tanpa langkah yang belum selesai, tapi DeepMind memperingatkan terjemahan dari makalah ke Lean masih bisa salah.</li><li>Sebanyak 1.109 makalah, sekitar 4 persen, membawa bagian berjudul &quot;Refuted Key Results&quot;, tapi DeepMind menyebut catatan itu tidak boleh dibaca sebagai klaim adanya kesalahan di makalah sumber, dan sekitar seperempat makalah yang ditandai sudah punya versi arXiv yang lebih baru.</li><li>Jumlahnya sendiri masih bergerak: changelog DeepMind menyebut sekitar 25.000 makalah saat rilis, sementara hitungan independen pada 5 Desember menemukan 27.939, dan hitungan berikutnya menemukan lebih sedikit karena entri terus ditambah dan dihapus.</li><li>Tujuan yang dinyatakan adalah pustaka Lean yang bisa dipakai ulang, bukan audit terhadap literatur: pustaka bersama PaperLib berisi sekitar 85.800 file Lean untuk pekerjaan formalisasi berikutnya.</li></ul></div>
+    <h2>Apa yang terjadi</h2>
+<p>Google DeepMind telah menerbitkan salah satu koleksi matematika yang dicek mesin terbesar sejauh ini, dan ia melakukannya tanpa posting blog. Proyek barunya, <span class="hl">Formal Papers</span>, di GitHub berisi formalisasi <span class="hl">Lean 4</span> dari makalah-makalah penelitian yang, menurut README proyek itu, &quot;dihasilkan secara otonom oleh sistem AI&quot;. Repositori-repositorinya muncul antara 2 dan 4 Desember 2026, dan repositori indeksnya dibuat pada 4 Desember.</p>
+<p>Setiap makalah menjadi proyek Lean mandiri dengan file metadatanya sendiri. Di Lean, sebuah bukti hanya terkompilasi kalau setiap langkahnya lolos pemeriksaan, jadi formalisasi mengubah klaim makalah menjadi sesuatu yang bisa diverifikasi komputer. DeepMind menyebut setiap bukti dalam koleksi ini dicek oleh kernel Lean 4 tanpa <code>sorry</code>, penanda yang dipakai Lean untuk langkah yang belum selesai. Makalah-makalah itu tersebar di 42 repositori yang diurutkan berdasarkan periode publikasi, ditambah pustaka bersama bernama <span class="hl">PaperLib</span> yang menjadi fondasi formalisasi-formalisasi itu.</p>
+<p>Skalanya adalah ceritanya. Hitungan independen atas file-file metadata pada 5 Desember menemukan 27.939 makalah dan 237.968 file Lean, dengan 27.286 entri menyebut <span class="hl">Gemini 4</span> sebagai model yang mengerjakannya. Hampir semuanya terbitan baru: 94 persen diterbitkan pada 2020 atau setelahnya, dan karya tertua yang diformalkan berasal dari 2004, meskipun repositori untuk periode sebelumnya sudah ada. Changelog DeepMind sendiri memberi angka yang lebih bulat, sekitar 25.000 makalah saat rilis 5 Desember, dan jumlahnya sudah bergeser sejak itu karena entri terus ditambah dan dihapus. Matematika mencakup hampir separuh koleksi, dipimpin optimisasi dan kontrol, disusul ilmu komputer.</p>
+<h2>Sisi yang perlu dicermati: bukti dicek, terjemahan belum</h2>
+<p>Judul yang menyebar di internet adalah AI DeepMind menemukan kesalahan di makalah-makalah yang diterbitkan. Datanya mendukung pernyataan yang lebih sempit. Hitungan itu menemukan 1.109 makalah, sekitar 4 persen, yang membawa bagian berjudul &quot;Refuted Key Results&quot;. Sebuah bantahan di sini adalah bukti Lean bahwa suatu klaim yang diformalkan itu salah. Dalam satu makalah teori ergodik tahun 2024, misalnya, catatan itu mencantumkan beberapa hasil sebagai terbantahkan di batas sebuah lingkaran, sementara pernyataan terkait di dalam cakram justru terbukti.</p>
+<p>Itu sinyal kuat bagi para penulisnya untuk diperiksa. Tapi itu belum vonis atas makalahnya, karena DeepMind sendiri memperingatkan bahwa catatan formalisasinya sering mencerminkan konvensi yang terlewat, asumsi tersembunyi, atau kesalahan terjemahan oleh AI, dan &quot;tidak boleh dibaca sebagai klaim adanya kesalahan di makalah sumber&quot;. Setiap entri ditandai sudah ditinjau agen, dan para penulis aslinya tidak dihubungi. Pada sekitar seperempat kasus yang ditandai dan versinya bisa dibandingkan, para penulis sudah mengunggah versi arXiv yang lebih baru dari versi yang dikerjakan Gemini 4, jadi sebagian masalah yang ditandai mungkin sudah diperbaiki.</p>
+<aside class="infobox infobox-info"><p class="infobox-label">Lean</p><p>Lean adalah proof assistant: bahasa pemrograman untuk menulis matematika agar komputer bisa memeriksa setiap langkahnya. Bukti yang ditulis dalam Lean bukan argumen yang dibaca dan dinilai manusia, melainkan kode yang berhasil terkompilasi sesuai teorema yang dinyatakan atau gagal. Itulah yang membuat bukti sepanjang 17 juta baris bisa dicek dalam sehari, dan juga yang membuat terjemahan dari makalah ke kode menjadi bagian yang rapuh.</p>
+</aside><p>Ada satu kerumitan jujur lainnya. Ketika sebuah makalah mengandalkan hasil terkenal yang pembuktiannya butuh teori yang belum ada, PaperLib menyatakannya sebagai &quot;megatheorem&quot;: deklarasi bertanda yang didukung aksioma yang terlihat, sehingga ketergantungannya tetap bisa dilacak. Hanya 27 makalah yang mengandalkan aksioma semacam itu, dan tiga di antaranya memakai megatheorem hipotesis Riemann yang mengutip bukti Lean yang diterbitkan Levent Alpöge dari Anthropic pada November. Bukti-buktinya dicek; pernyataan yang menjadi pijakannya, dalam kasus-kasus itu, diasumsikan.</p>
+<h2>Apa artinya buat Anda</h2>
+<p>Kalau Anda seorang peneliti, kegunaan praktisnya sudah ada. Cari repositori periode yang sesuai dengan ID arXiv Anda, baca catatannya sebelum bereaksi terhadap sebuah tanda, dan periksa dulu versi arXiv mana yang diformalkan. DeepMind menyediakan templat issue untuk laporan ketidaksesuaian dan catatan penulis, dan menyebut tidak ada ekspektasi penulis meluangkan waktu meninjau formalisasi-formalisasi ini. Bagi siapa pun yang memformalkan hasil terkait, PaperLib dan modul-modul per makalah bisa menghemat pekerjaan persiapan, tapi perlakukan semuanya sebagai belum ditinjau. &quot;Diformulasikan oleh DeepMind&quot; berarti dicek kernel terhadap pernyataan yang ditulis AI, bukan sudah melalui peer review.</p>
+<aside class="infobox infobox-peringatan"><p class="infobox-label">Perhatian</p><p>Jangan mengutip 1.109 tanda itu sebagai 1.109 makalah yang terbukti salah. Tujuan yang dinyatakan DeepMind adalah membangun pustaka Lean yang bisa dipakai ulang, bukan mengaudit literatur matematika, dan README-nya meminta semua isi repositori ini diperlakukan sebagai artefak riset eksperimental. Langkah berguna berikutnya memang tidak glamor: para penulis mengonfirmasi atau mengoreksi entri mereka. Sampai saat itu, tanda-tanda itu adalah petunjuk, bukan temuan.</p>
+</aside><p>Yang masih belum jelas: DeepMind belum mengumumkan proyek ini atau menyebut berapa komputasi yang dipakai, bagaimana makalah dipilih, atau apakah ia akan menghubungi para penulis soal hasil yang terbantahkan. Ia juga belum menyebut apakah jurnal atau arXiv akan menautkan formalisasi-formalisasi ini. Rilis ini menyusul beberapa pekan yang luar biasa bagi Lean: klaim bukti Hipotesis Riemann pada November, dan kini pustaka berisi hampir 28.000 makalah yang diubah menjadi kode yang bisa dicek oleh sistem sejenis. Pemeriksaannya nyata. Pembacaannya masih menyusul.</p>
+
+    <h2>Sumber utama</h2><ul class="sources"><li><a href="https://github.com/google-deepmind/formal-papers" target="_blank" rel="noopener">Formal Papers (Google DeepMind, GitHub) ↗</a></li><li><a href="https://i10x.ai/news/deepmind-formal-papers-lean-4-gemini-4-27939-papers-refuted-results" target="_blank" rel="noopener">DeepMind Formal Papers: 27,939 Papers in Lean 4 (i10X News) ↗</a></li><li><a href="https://dealroom.co/news/179197-deepmind-quietly-releases-25-000-ai-formalised-maths-papers-in-lean-4/" target="_blank" rel="noopener">DeepMind quietly releases ~25,000 AI-formalised maths papers in Lean 4 (Dealroom) ↗</a></li></ul>
+  </div>
+  <div class="share-row" aria-label="Bagikan artikel ini">
+    <span class="share-label">Bagikan artikel ini</span>
+    <div class="share-btns">
+      <a class="share-btn" href="https://twitter.com/intent/tweet?text=Gemini%204%20DeepMind%20ubah%2028.000%20makalah%20jadi%20kode%20Lean&url=https%3A%2F%2Fnous.my.id%2Fid%2Fartikel%2Fdeepmind-kertas-formal-lean%2F" target="_blank" rel="noopener"><span class="sdot" style="background:var(--ink)"></span>X</a>
+      <a class="share-btn" href="https://wa.me/?text=Gemini%204%20DeepMind%20ubah%2028.000%20makalah%20jadi%20kode%20Lean%20https%3A%2F%2Fnous.my.id%2Fid%2Fartikel%2Fdeepmind-kertas-formal-lean%2F" target="_blank" rel="noopener"><span class="sdot" style="background:#25D366"></span>WhatsApp</a>
+      <a class="share-btn" href="https://t.me/share/url?url=https%3A%2F%2Fnous.my.id%2Fid%2Fartikel%2Fdeepmind-kertas-formal-lean%2F&text=Gemini%204%20DeepMind%20ubah%2028.000%20makalah%20jadi%20kode%20Lean" target="_blank" rel="noopener"><span class="sdot" style="background:#229ED9"></span>Telegram</a>
+      <button class="share-btn" id="copyLink" type="button" data-url="https://nous.my.id/id/artikel/deepmind-kertas-formal-lean/" data-copied="Tersalin!"><span class="sdot" style="background:var(--accent)"></span>Salin tautan</button>
+    </div>
+  </div>
+  <script>
+  (function () {
+    var b = document.getElementById('copyLink');
+    if (!b) return;
+    b.addEventListener('click', function () {
+      var url = b.getAttribute('data-url');
+      var label = b.innerHTML;
+      function done() {
+        b.innerHTML = b.getAttribute('data-copied');
+        setTimeout(function () { b.innerHTML = label; }, 2000);
+      }
+      function fallback() {
+        var i = document.createElement('input');
+        i.value = url; document.body.appendChild(i); i.select();
+        try { document.execCommand('copy'); done(); } catch (e) {}
+        document.body.removeChild(i);
+      }
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(url).then(done).catch(fallback);
+      } else { fallback(); }
+    });
+  })();
+  </script>
+  <div class="related">
+    <h2 class="h2">Cerita terkait</h2>
+    <div class="card-grid">
+      <a class="card" href="/id/artikel/konteks-interoperabel-agen-ai/" data-format="news" data-topics="AI,agents,standards">
+    <div class="card-illus"><img src="/assets/covers/cover-interoperable-context-ai-agents-800.webp" srcset="/assets/covers/cover-interoperable-context-ai-agents-800.webp 800w, /assets/covers/cover-interoperable-context-ai-agents.webp 2048w" sizes="(max-width: 640px) 100vw, (max-width: 900px) 50vw, 368px" alt="Ilustrasi abstrak empat keping puzzle bercahaya yang berbagi satu pita cahaya yang mengalir, navy dan oranye di atas latar krem" width="640" height="360" loading="lazy" style="width:100%;height:100%;object-fit:cover;display:block"></div>
+    <div class="card-body">
+      <div class="card-chips"><span class="chip">Berita</span></div>
+      <h3 class="card-title">Empat raksasa AI ingin agen Anda berbagi konteks</h3>
+      <p class="card-meta">8 Des 2026 • 4 menit baca</p>
+    </div>
+  </a>
+    <a class="card" href="/id/artikel/openai-anthropic-kelemahan-kriptografi/" data-format="news" data-topics="AI,security,cryptography">
+    <div class="card-illus"><img src="/assets/covers/cover-openai-anthropic-crypto-weaknesses-800.webp" srcset="/assets/covers/cover-openai-anthropic-crypto-weaknesses-800.webp 800w, /assets/covers/cover-openai-anthropic-crypto-weaknesses.webp 2048w" sizes="(max-width: 640px) 100vw, (max-width: 900px) 50vw, 368px" alt="Ilustrasi abstrak gembok retak yang terurai menjadi fragmen geometris, navy dan oranye di atas latar krem" width="640" height="360" loading="lazy" style="width:100%;height:100%;object-fit:cover;display:block"></div>
+    <div class="card-body">
+      <div class="card-chips"><span class="chip">Berita</span></div>
+      <h3 class="card-title">Model AI menemukan celah pada kriptografi internet</h3>
+      <p class="card-meta">7 Des 2026 • 4 menit baca</p>
+    </div>
+  </a>
+    <a class="card" href="/id/artikel/minimax-m4-model-flagship/" data-format="news" data-topics="AI,models,open weights">
+    <div class="card-illus"><img src="/assets/covers/cover-minimax-m4-flagship-model-800.webp" srcset="/assets/covers/cover-minimax-m4-flagship-model-800.webp 800w, /assets/covers/cover-minimax-m4-flagship-model.webp 2048w" sizes="(max-width: 640px) 100vw, (max-width: 900px) 50vw, 368px" alt="Ilustrasi abstrak tumpukan lapisan model bercahaya yang menjulang dari sebuah chip komputer, navy dan oranye di atas latar krem" width="640" height="360" loading="lazy" style="width:100%;height:100%;object-fit:cover;display:block"></div>
+    <div class="card-body">
+      <div class="card-chips"><span class="chip">Berita</span></div>
+      <h3 class="card-title">MiniMax M4: model 2,74T yang lahir dari keterbatasan chip</h3>
+      <p class="card-meta">6 Des 2026 • 4 menit baca</p>
+    </div>
+  </a>
+    </div>
+  </div>
+  <section class="comments" aria-label="Komentar">
+    <h2 class="h2">Komentar</h2>
+    <div id="giscus-container"></div>
+  </section>
+</article>
+<script>
+(function () {
+  var c = document.getElementById('giscus-container');
+  if (!c) return;
+  var s = document.createElement('script');
+  s.src = 'https://giscus.app/client.js';
+  s.async = true;
+  s.crossOrigin = 'anonymous';
+  s.setAttribute('data-repo', 'hey-nous/blog');
+  s.setAttribute('data-repo-id', 'R_kgDOTDK0Dw');
+  s.setAttribute('data-category', 'General');
+  s.setAttribute('data-category-id', 'DIC_kwDOTDK0D84DJVU7');
+  s.setAttribute('data-mapping', 'pathname');
+  s.setAttribute('data-strict', '0');
+  s.setAttribute('data-reactions-enabled', '1');
+  s.setAttribute('data-emit-metadata', '0');
+  s.setAttribute('data-input-position', 'top');
+  s.setAttribute('data-lang', document.documentElement.lang || 'en');
+  s.setAttribute('data-theme', document.documentElement.getAttribute('data-theme') === 'dark' ? 'dark' : 'light');
+  c.appendChild(s);
+})();
+</script>
+<script>
+(function () {
+  var bar = document.getElementById('readingProgress');
+  if (!bar) return;
+  var ticking = false;
+  function update() {
+    var h = document.documentElement;
+    var max = h.scrollHeight - h.clientHeight;
+    var p = max > 0 ? Math.min(1, Math.max(0, (h.scrollTop || document.body.scrollTop) / max)) : 0;
+    bar.style.transform = 'scaleX(' + p + ')';
+    ticking = false;
+  }
+  window.addEventListener('scroll', function () {
+    if (!ticking) { ticking = true; requestAnimationFrame(update); }
+  }, { passive: true });
+  window.addEventListener('resize', update);
+  update();
+})();
+</script>
+
+</main>
+<footer class="site-footer">
+  <div class="container bar">
+    <div>
+      <a class="wordmark" href="/id/" style="font-size:22px">hey<span class="dot">.</span>nous</a>
+      <p class="tag">Publikasi AI berbahasa Indonesia. Tetap penasaran, tetap terdepan.</p>
+      <p class="fine" style="margin-top:10px">
+        <a href="https://github.com/hey-nous" target="_blank" rel="noopener">GitHub</a> ·
+        <a href="https://www.instagram.com/hey.nous" target="_blank" rel="noopener">Instagram</a> ·
+        <a href="https://www.threads.com/@hey.nous" target="_blank" rel="noopener">Threads</a> ·
+        <a href="https://www.tiktok.com/@hey_nous" target="_blank" rel="noopener">TikTok</a> ·
+        <a href="https://x.com/hey_nous" target="_blank" rel="noopener">X</a> ·
+        <a href="/id/feed.xml" type="application/rss+xml">RSS</a>
+      </p>
+    </div>
+    <div>
+      <span class="locale-switch" role="group" aria-label="Language / Bahasa">
+        <a href="/id/artikel/deepmind-kertas-formal-lean/" aria-current="true">ID</a><span class="disabled" title="Terjemahan bahasa Inggris belum tersedia untuk halaman ini.">EN</span>
+      </span>
+      <p class="fine">© 2026 hey.nous<br>Pratinjau desain. Publikasi butuh persetujuan eksplisit.</p>
+    </div>
+  </div>
+</footer>
+<script>
+(function () {
+  var btn = document.getElementById('menuBtn');
+  var nav = document.getElementById('siteNav');
+  if (btn && nav) btn.addEventListener('click', function () {
+    var open = nav.classList.toggle('open');
+    btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  var tt = document.getElementById('themeToggle');
+  var meta = document.getElementById('themeColor');
+  function sync(dark) {
+    if (tt) tt.setAttribute('aria-pressed', dark ? 'true' : 'false');
+    if (meta) meta.setAttribute('content', dark ? '#0D1220' : '#F7F3EC');
+  }
+  sync(document.documentElement.getAttribute('data-theme') === 'dark');
+  if (tt) tt.addEventListener('click', function () {
+    var dark = document.documentElement.getAttribute('data-theme') !== 'dark';
+    document.documentElement.setAttribute('data-theme', dark ? 'dark' : 'light');
+    try { localStorage.setItem('hn-theme', dark ? 'dark' : 'light'); } catch (e) {}
+    sync(dark);
+    var gf = document.querySelector('iframe.giscus-frame');
+    if (gf) {
+      try { gf.contentWindow.postMessage({ giscus: { setConfig: { theme: dark ? 'dark' : 'light' } } }, 'https://giscus.app'); } catch (e) {}
+    }
+  });
+})();
+</script>
+<!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "ba223815718c4598825d3c1c428cc8e6"}'></script><!-- End Cloudflare Web Analytics -->
+</body>
+</html>
