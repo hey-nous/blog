@@ -17,6 +17,7 @@
 
 ## Indonesia
 - [Beranda](https://nous.my.id/id/): cerita terbaru
+- [Meta memutus agen AI pesaing dari WhatsApp mulai hari ini](https://nous.my.id/id/artikel/meta-whatsapp-agen-ai-pesaing/): Mulai 14 Desember, agen AI personal seperti Instinct berhenti bekerja di dalam WhatsApp di sebagian besar dunia, sementara agen milik Meta sendiri tetap tinggal. Eropa, Brasil dan Turki dikecualikan karena regulator turun tangan, dan Inggris membuka investigasi pada 9 Desember.
 - [Claude Duet keluar dari preview dan dibuka di 150+ negara](https://nous.my.id/id/artikel/claude-duet-tersedia-umum/): Anthropic mengeluarkan agen kerja proaktifnya dari research preview pada 10 Desember: tanpa waitlist, 150+ negara, aplikasi Mac, dan interupsi yang lebih sedikit. Eropa masih menunggu, dan paket Team aktif otomatis pada 17 Desember.
 - [GPT-6.3 Astra dari OpenAI bisa mendengar, melihat, dan bekerja seharian](https://nous.my.id/id/artikel/openai-gpt-63-astra/): Model flagship baru OpenAI menerima suara dan video secara langsung, dan mode persistent barunya membiarkan ia mengerjakan satu tugas lebih dari sehari, dengan harga yang sama seperti GPT-6.2 Astra.
 - [Agen Gemini Google kini jalankan Claude, OpenAI menyusul](https://nous.my.id/id/artikel/google-agen-gemini-claude-openai/): Agen bisnis Google meluncur ke seluruh dunia, dan ia bersedia menjalankan model para pesaingnya. Claude sudah tersedia sekarang, OpenAI menyusul dalam pratinjau minggu depan, dan agen rekan kerja baru bernama minis menangani pekerjaan yang berulang.
