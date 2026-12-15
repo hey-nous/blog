@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#F7F3EC" id="themeColor">
+<script>
+(function () {
+  try {
+    var t = localStorage.getItem('hn-theme');
+    if (!t) t = window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+    document.documentElement.setAttribute('data-theme', t);
+  } catch (e) { document.documentElement.setAttribute('data-theme', 'light'); }
+})();
+</script>
+<title>OpenAI Skydive runs your Mac by voice | hey.nous</title>
+<meta name="description" content="Skydive lets ChatGPT click and type on your Mac as you speak, 17x faster by OpenAI&#39;s measure. Who gets it, what it costs in usage, and the privacy terms.">
+<link rel="canonical" href="https://nous.my.id/en/articles/openai-skydive-chatgpt-mac/">
+<link rel="alternate" hreflang="en" href="https://nous.my.id/en/articles/openai-skydive-chatgpt-mac/">
+<link rel="alternate" hreflang="id" href="https://nous.my.id/id/artikel/openai-skydive-kendalikan-mac/">
+<link rel="alternate" hreflang="x-default" href="https://nous.my.id/en/">
+<meta property="og:type" content="article">
+<meta property="og:title" content="OpenAI Skydive runs your Mac by voice | hey.nous">
+<meta property="og:description" content="Skydive lets ChatGPT click and type on your Mac as you speak, 17x faster by OpenAI&#39;s measure. Who gets it, what it costs in usage, and the privacy terms.">
+<meta property="og:url" content="https://nous.my.id/en/articles/openai-skydive-chatgpt-mac/">
+<meta property="og:image" content="https://nous.my.id/assets/covers/cover-openai-skydive-chatgpt-mac.jpg">
+<meta property="og:site_name" content="hey.nous">
+<meta property="og:locale" content="en_US">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="OpenAI Skydive runs your Mac by voice | hey.nous">
+<meta name="twitter:description" content="Skydive lets ChatGPT click and type on your Mac as you speak, 17x faster by OpenAI&#39;s measure. Who gets it, what it costs in usage, and the privacy terms.">
+<meta name="twitter:image" content="https://nous.my.id/assets/covers/cover-openai-skydive-chatgpt-mac.jpg">
+<meta property="article:published_time" content="2026-12-15">
+<meta property="article:modified_time" content="2026-12-15">
+<meta property="article:author" content="hey.nous">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"NewsArticle","headline":"OpenAI's Skydive lets ChatGPT run your Mac by voice","description":"Skydive lets ChatGPT click and type on your Mac as you speak, 17x faster by OpenAI&#39;s measure. Who gets it, what it costs in usage, and the privacy terms.","image":["https://nous.my.id/assets/covers/cover-openai-skydive-chatgpt-mac.jpg"],"datePublished":"2026-12-15","dateModified":"2026-12-15","inLanguage":"en","author":{"@type":"Organization","name":"hey.nous","url":"https://nous.my.id/"},"publisher":{"@type":"Organization","name":"hey.nous","url":"https://nous.my.id/","logo":{"@type":"ImageObject","url":"https://nous.my.id/assets/nous-master.jpg"}},"mainEntityOfPage":{"@type":"WebPage","@id":"https://nous.my.id/en/articles/openai-skydive-chatgpt-mac/"}}</script>
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-NRJSD87GJV"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-NRJSD87GJV');</script>
+<link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/assets/favicon-32x32.png" type="image/png" sizes="32x32">
+<link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,100..900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/styles.css?v=f1a929fc">
+<link rel="alternate" type="application/rss+xml" title="hey.nous RSS (EN)" href="/en/feed.xml">
+</head>
+<body>
+<div class="ticker ticker-top" aria-hidden="true">
+  <div class="ticker-track"><span>Stay curious <span class="sep">✦</span> Stay ahead <span class="sep">✦</span> AI, explained <span class="sep">✦</span> Verified news <span class="sep">✦</span></span><span>Stay curious <span class="sep">✦</span> Stay ahead <span class="sep">✦</span> AI, explained <span class="sep">✦</span> Verified news <span class="sep">✦</span></span></div>
+</div>
+<a class="skip" href="#main">Skip to main content</a>
+<header class="site-header">
+  <div class="container bar">
+    <a class="wordmark" href="/en/" aria-label="hey.nous — Home">hey<span class="dot">.</span>nous</a>
+    <nav class="site-nav" id="siteNav" aria-label="Main navigation">
+      <a href="/en/">Home</a>
+      <a href="/en/news/" aria-current="page">News</a>
+      <a href="/en/explainers/">Explainers</a>
+      <a href="/en/tools/">Tools</a>
+      <a href="/en/works/">Works</a>
+      <a href="/en/about/">About</a>
+    </nav>
+    <div class="header-right">
+      <a class="search-link" href="/en/search/">Search</a>
+      <button class="theme-toggle" id="themeToggle" type="button" aria-label="Toggle dark mode" aria-pressed="false">
+        <svg class="sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4.5" fill="currentColor" stroke="none"/><path d="M12 2.5v2.2M12 19.3v2.2M2.5 12h2.2M19.3 12h2.2M5 5l1.6 1.6M17.4 17.4L19 19M5 19l1.6-1.6M17.4 6.6L19 5"/></svg>
+        <svg class="moon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20 13.2A8.2 8.2 0 1 1 10.8 4 6.6 6.6 0 0 0 20 13.2z"/></svg>
+      </button>
+      <button class="menu-btn" id="menuBtn" aria-expanded="false" aria-controls="siteNav">Menu</button>
+    </div>
+  </div>
+</header>
+<main id="main">
+<div class="reading-progress" aria-hidden="true"><span id="readingProgress"></span></div>
+<article>
+  <div class="article-head">
+    <nav class="crumbs" aria-label="Breadcrumb">
+      <a href="/en/">Home</a> &nbsp;/&nbsp; News
+    </nav>
+    <div class="card-chips"><span class="chip">News</span></div>
+    <h1>OpenAI&#39;s Skydive lets ChatGPT run your Mac by voice</h1>
+    <p class="dek">Skydive, launched December 14 in the ChatGPT app for macOS, watches a live feed of your desktop and clicks and types as you speak. OpenAI says it reacts 17 times faster than its existing computer use, but it is limited to Pro and Business Premium plans and burns through usage allowances in hours.</p>
+    <p class="byline"><time datetime="2026-12-15">15 Dec 2026</time> &nbsp;•&nbsp; 4 min read</p>
+    <figure><div class="hero-illus"><img src="/assets/covers/cover-openai-skydive-chatgpt-mac-800.webp" srcset="/assets/covers/cover-openai-skydive-chatgpt-mac-800.webp 800w, /assets/covers/cover-openai-skydive-chatgpt-mac.webp 2048w" sizes="720px" alt="Illustration of a laptop with a glowing cursor trail and voice waves guiding clicks across app windows" width="2048" height="1152"></div>
+       <figcaption class="caption">Editorial illustration. Credit: Hey Nous.</figcaption></figure>
+  </div>
+  <div class="prose">
+    <div class="takeaways"><h2>Key takeaways</h2><ul><li>OpenAI launched Skydive on December 14, 2026 in the ChatGPT desktop app for macOS, letting users direct clicks and typing by voice or text while watching it work.</li><li>OpenAI says response time is 17 times faster on the Default tier and 26 times faster on Fastest than the same GPT-6.1 Terra model in existing ChatGPT computer use, and OSWorld 2.1 tasks took about 2 minutes instead of 11 at similar accuracy. These are OpenAI&#39;s own measurements.</li><li>Skydive replaces the old screenshot loop with a ==live video feed== of the whole desktop, and voice goes into the model as a stream of audio tokens.</li><li>It is rolling out to Pro users outside the European Economic Area, the UK and Switzerland, and to Business Premium users globally. Windows and the excluded regions are promised soon, with no dates.</li><li>There is no separate price, but Skydive draws on existing ChatGPT and Codex usage limits even while listening, so a full weekly allowance buys about 5 hours on Pro 100 and 25 hours on Pro 500 at Default speed.</li></ul></div>
+    <p>OpenAI&#39;s Skydive turns talking into clicking: tell ChatGPT what to do on your Mac, by voice or text, and watch it operate your apps in real time.</p>
+<h2>What happened</h2>
+<p>OpenAI launched Skydive on December 14, 2026 inside the ChatGPT desktop app for macOS. You start it from a new icon next to your profile, then speak or type instructions while it clicks, types and moves through your desktop apps. It can start on the first step of a task while you are still describing the rest, switch between voice and text mid-session, and draw on your screen, for example circling the button you should click in a photo editor if you ask it to teach you instead of doing it.</p>
+<p>The speed claim is the headline. OpenAI says Skydive&#39;s response time, how quickly the model sees something new and clicks based on it, is 17 times faster on the Default tier and 26 times faster on the Fastest tier than the same model, <span class="hl">GPT-6.1 Terra</span>, running in ChatGPT&#39;s existing computer use feature. On the OSWorld 2.1 desktop benchmark, OpenAI reports similar accuracy with tasks taking about 2 minutes instead of 11, against a reported median human time of 1.6 hours per task. All of these numbers are OpenAI&#39;s own; no independent testing had been published at launch.</p>
+<aside class="infobox infobox-info"><p class="infobox-label">Why it is faster</p><p>Older computer use worked in a loop: take a screenshot, send it to the model, act, take another screenshot. Skydive instead streams a continuous <span class="hl">live video feed</span> of the desktop, so the model sees the screen while its own actions are running, and your voice enters as a stream of audio tokens rather than a finished recording.</p>
+</aside><p>Access is narrow. Skydive is rolling out to Pro users outside the European Economic Area, the United Kingdom and Switzerland, and to Business Premium users worldwide. OpenAI says Windows and the excluded Pro regions are coming soon, without dates. Indonesia is not on the excluded list, so Indonesian Pro users are on the eligible side, on a Mac.</p>
+<h2>What it means for you</h2>
+<p>The catch is the meter. Skydive has no separate price, but it pulls from your existing ChatGPT and Codex usage limits both while acting and while listening. OpenAI&#39;s own table: spending your whole weekly allowance on Skydive buys about 5 hours on Pro 100, 10 hours on Pro 200, 25 hours on Pro 500 at Default speed, just 2.7 hours on Pro 500 at Fastest, and 5 hours on Business Premium. That makes it a tool for bursts of tedious clicking, form filling, file sorting and app hopping, not an all-day pair of hands, unless you are on the top plan.</p>
+<p>Control stays with you in a literal sense. Moving your mouse takes over immediately, pressing escape twice exits, and Skydive pauses for your review before actions like sending a message or permanently deleting files. OpenAI says it rebuilt its safeguards to check what Skydive is about to say or do in real time and block it before it happens.</p>
+<aside class="infobox infobox-peringatan"><p class="infobox-label">Warning</p><p>On privacy, read the exact wording. OpenAI says images, video and audio captured by Skydive are never stored or retained, and screen and microphone data is not saved for any reason. It may still retain a transcript of what you said, a text summary of what was on screen, and a record of Skydive&#39;s actions if its safety checks flag a concern. A live feed of your whole desktop is still a live feed of your whole desktop, even an unrecorded one.</p>
+</aside><aside class="infobox infobox-ringkasan"><p class="infobox-label">Summary</p><p>Skydive is ChatGPT computer use rebuilt for speed: live video instead of screenshots, voice as a stream, 17 times faster reactions by OpenAI&#39;s measure, on Mac for Pro and Business Premium users. The limits are the plan gate, the usage meter, and the fact that slow apps and websites still set the real pace.</p>
+</aside><p>What is still unclear: how Skydive holds up outside OpenAI&#39;s benchmarks and demos, when Windows and the excluded regions actually get it, and whether the usage allowances loosen once the novelty wears off. OpenAI itself notes Skydive still waits for apps and pages to respond just like you do. The race it joins is real, though: Google shipped computer use in Gemini for Mac in November, and the contest is shifting from who has the smartest model to whose agent can keep up with you talking.</p>
+
+    <h2>Primary sources</h2><ul class="sources"><li><a href="https://openai.com/index/meet-skydive" target="_blank" rel="noopener">Meet Skydive (OpenAI) ↗</a></li><li><a href="https://9to5mac.com/2026/12/14/openai-launches-skydive-a-new-way-to-control-your-mac-by-voice-with-chatgpt/" target="_blank" rel="noopener">OpenAI launches Skydive, a new way to control your Mac by voice with ChatGPT (9to5Mac) ↗</a></li><li><a href="https://www.inc.com/aaron-mok/openai-skydive-chatgpt-voice-command-how-it-works/91451051" target="_blank" rel="noopener">OpenAI Skydive: How to Use the New Voice-Controlled ChatGPT (Inc.) ↗</a></li></ul>
+  </div>
+  <div class="share-row" aria-label="Share this article">
+    <span class="share-label">Share this article</span>
+    <div class="share-btns">
+      <a class="share-btn" href="https://twitter.com/intent/tweet?text=OpenAI's%20Skydive%20lets%20ChatGPT%20run%20your%20Mac%20by%20voice&url=https%3A%2F%2Fnous.my.id%2Fen%2Farticles%2Fopenai-skydive-chatgpt-mac%2F" target="_blank" rel="noopener"><span class="sdot" style="background:var(--ink)"></span>X</a>
+      <a class="share-btn" href="https://wa.me/?text=OpenAI's%20Skydive%20lets%20ChatGPT%20run%20your%20Mac%20by%20voice%20https%3A%2F%2Fnous.my.id%2Fen%2Farticles%2Fopenai-skydive-chatgpt-mac%2F" target="_blank" rel="noopener"><span class="sdot" style="background:#25D366"></span>WhatsApp</a>
+      <a class="share-btn" href="https://t.me/share/url?url=https%3A%2F%2Fnous.my.id%2Fen%2Farticles%2Fopenai-skydive-chatgpt-mac%2F&text=OpenAI's%20Skydive%20lets%20ChatGPT%20run%20your%20Mac%20by%20voice" target="_blank" rel="noopener"><span class="sdot" style="background:#229ED9"></span>Telegram</a>
+      <button class="share-btn" id="copyLink" type="button" data-url="https://nous.my.id/en/articles/openai-skydive-chatgpt-mac/" data-copied="Copied!"><span class="sdot" style="background:var(--accent)"></span>Copy link</button>
+    </div>
+  </div>
+  <script>
+  (function () {
+    var b = document.getElementById('copyLink');
+    if (!b) return;
+    b.addEventListener('click', function () {
+      var url = b.getAttribute('data-url');
+      var label = b.innerHTML;
+      function done() {
+        b.innerHTML = b.getAttribute('data-copied');
+        setTimeout(function () { b.innerHTML = label; }, 2000);
+      }
+      function fallback() {
+        var i = document.createElement('input');
+        i.value = url; document.body.appendChild(i); i.select();
+        try { document.execCommand('copy'); done(); } catch (e) {}
+        document.body.removeChild(i);
+      }
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(url).then(done).catch(fallback);
+      } else { fallback(); }
+    });
+  })();
+  </script>
+  <div class="related">
+    <h2 class="h2">Related stories</h2>
+    <div class="card-grid">
+      <a class="card" href="/en/articles/gemini-computer-use-mac/" data-format="news" data-topics="AI,Google,agents">
+    <div class="card-illus"><img src="/assets/covers/cover-gemini-computer-use-mac-800.webp" srcset="/assets/covers/cover-gemini-computer-use-mac-800.webp 800w, /assets/covers/cover-gemini-computer-use-mac.webp 2048w" sizes="(max-width: 640px) 100vw, (max-width: 900px) 50vw, 368px" alt="Abstract 3D illustration of a friendly orange assistant hand guiding floating app windows above a navy laptop on a cream background" width="640" height="360" loading="lazy" style="width:100%;height:100%;object-fit:cover;display:block"></div>
+    <div class="card-body">
+      <div class="card-chips"><span class="chip">News</span></div>
+      <h3 class="card-title">Gemini can now run your Mac apps for you</h3>
+      <p class="card-meta">21 Nov 2026 • 4 min read</p>
+    </div>
+  </a>
+    <a class="card" href="/en/articles/openai-gpt-63-astra/" data-format="news" data-topics="AI,models,OpenAI">
+    <div class="card-illus"><img src="/assets/covers/cover-openai-gpt-63-astra-800.webp" srcset="/assets/covers/cover-openai-gpt-63-astra-800.webp 800w, /assets/covers/cover-openai-gpt-63-astra.webp 2048w" sizes="(max-width: 640px) 100vw, (max-width: 900px) 50vw, 368px" alt="Abstract soft-3D editorial illustration of a glowing model orb listening to sound waves and watching video frames on a cream background" width="640" height="360" loading="lazy" style="width:100%;height:100%;object-fit:cover;display:block"></div>
+    <div class="card-body">
+      <div class="card-chips"><span class="chip">News</span></div>
+      <h3 class="card-title">OpenAI&#39;s GPT-6.3 Astra can hear, see, and work for a day</h3>
+      <p class="card-meta">12 Dec 2026 • 4 min read</p>
+    </div>
+  </a>
+    <a class="card" href="/en/articles/meta-whatsapp-rival-ai-agents/" data-format="news" data-topics="AI,agents,WhatsApp,Meta">
+    <div class="card-illus"><img src="/assets/covers/cover-meta-whatsapp-rival-ai-agents-800.webp" srcset="/assets/covers/cover-meta-whatsapp-rival-ai-agents-800.webp 800w, /assets/covers/cover-meta-whatsapp-rival-ai-agents.webp 2048w" sizes="(max-width: 640px) 100vw, (max-width: 900px) 50vw, 368px" alt="Illustration of a large chat bubble gate closing while small glowing agent robots wait outside" width="640" height="360" loading="lazy" style="width:100%;height:100%;object-fit:cover;display:block"></div>
+    <div class="card-body">
+      <div class="card-chips"><span class="chip">News</span></div>
+      <h3 class="card-title">Meta cuts rival AI agents off WhatsApp from today</h3>
+      <p class="card-meta">14 Dec 2026 • 4 min read</p>
+    </div>
+  </a>
+    </div>
+  </div>
+  <section class="comments" aria-label="Comments">
+    <h2 class="h2">Comments</h2>
+    <div id="giscus-container"></div>
+  </section>
+</article>
+<script>
+(function () {
+  var c = document.getElementById('giscus-container');
+  if (!c) return;
+  var s = document.createElement('script');
+  s.src = 'https://giscus.app/client.js';
+  s.async = true;
+  s.crossOrigin = 'anonymous';
+  s.setAttribute('data-repo', 'hey-nous/blog');
+  s.setAttribute('data-repo-id', 'R_kgDOTDK0Dw');
+  s.setAttribute('data-category', 'General');
+  s.setAttribute('data-category-id', 'DIC_kwDOTDK0D84DJVU7');
+  s.setAttribute('data-mapping', 'pathname');
+  s.setAttribute('data-strict', '0');
+  s.setAttribute('data-reactions-enabled', '1');
+  s.setAttribute('data-emit-metadata', '0');
+  s.setAttribute('data-input-position', 'top');
+  s.setAttribute('data-lang', document.documentElement.lang || 'en');
+  s.setAttribute('data-theme', document.documentElement.getAttribute('data-theme') === 'dark' ? 'dark' : 'light');
+  c.appendChild(s);
+})();
+</script>
+<script>
+(function () {
+  var bar = document.getElementById('readingProgress');
+  if (!bar) return;
+  var ticking = false;
+  function update() {
+    var h = document.documentElement;
+    var max = h.scrollHeight - h.clientHeight;
+    var p = max > 0 ? Math.min(1, Math.max(0, (h.scrollTop || document.body.scrollTop) / max)) : 0;
+    bar.style.transform = 'scaleX(' + p + ')';
+    ticking = false;
+  }
+  window.addEventListener('scroll', function () {
+    if (!ticking) { ticking = true; requestAnimationFrame(update); }
+  }, { passive: true });
+  window.addEventListener('resize', update);
+  update();
+})();
+</script>
+
+</main>
+<footer class="site-footer">
+  <div class="container bar">
+    <div>
+      <a class="wordmark" href="/en/" style="font-size:22px">hey<span class="dot">.</span>nous</a>
+      <p class="tag">An AI publication in English. Stay curious. Stay ahead.</p>
+      <p class="fine" style="margin-top:10px">
+        <a href="https://github.com/hey-nous" target="_blank" rel="noopener">GitHub</a> ·
+        <a href="https://www.instagram.com/hey.nous" target="_blank" rel="noopener">Instagram</a> ·
+        <a href="https://www.threads.com/@hey.nous" target="_blank" rel="noopener">Threads</a> ·
+        <a href="https://www.tiktok.com/@hey_nous" target="_blank" rel="noopener">TikTok</a> ·
+        <a href="https://x.com/hey_nous" target="_blank" rel="noopener">X</a> ·
+        <a href="/en/feed.xml" type="application/rss+xml">RSS</a>
+      </p>
+    </div>
+    <div>
+      <span class="locale-switch" role="group" aria-label="Language / Bahasa">
+        <a href="/id/artikel/openai-skydive-kendalikan-mac/" aria-current="false">ID</a><a href="/en/articles/openai-skydive-chatgpt-mac/" aria-current="true">EN</a>
+      </span>
+      <p class="fine">© 2026 hey.nous<br>Independent AI publication.</p>
+    </div>
+  </div>
+</footer>
+<script>
+(function () {
+  var btn = document.getElementById('menuBtn');
+  var nav = document.getElementById('siteNav');
+  if (btn && nav) btn.addEventListener('click', function () {
+    var open = nav.classList.toggle('open');
+    btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  var tt = document.getElementById('themeToggle');
+  var meta = document.getElementById('themeColor');
+  function sync(dark) {
+    if (tt) tt.setAttribute('aria-pressed', dark ? 'true' : 'false');
+    if (meta) meta.setAttribute('content', dark ? '#0D1220' : '#F7F3EC');
+  }
+  sync(document.documentElement.getAttribute('data-theme') === 'dark');
+  if (tt) tt.addEventListener('click', function () {
+    var dark = document.documentElement.getAttribute('data-theme') !== 'dark';
+    document.documentElement.setAttribute('data-theme', dark ? 'dark' : 'light');
+    try { localStorage.setItem('hn-theme', dark ? 'dark' : 'light'); } catch (e) {}
+    sync(dark);
+    var gf = document.querySelector('iframe.giscus-frame');
+    if (gf) {
+      try { gf.contentWindow.postMessage({ giscus: { setConfig: { theme: dark ? 'dark' : 'light' } } }, 'https://giscus.app'); } catch (e) {}
+    }
+  });
+})();
+</script>
+<!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "ba223815718c4598825d3c1c428cc8e6"}'></script><!-- End Cloudflare Web Analytics -->
+</body>
+</html>
