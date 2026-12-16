@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#F7F3EC" id="themeColor">
+<script>
+(function () {
+  try {
+    var t = localStorage.getItem('hn-theme');
+    if (!t) t = window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+    document.documentElement.setAttribute('data-theme', t);
+  } catch (e) { document.documentElement.setAttribute('data-theme', 'light'); }
+})();
+</script>
+<title>DeepSeek Flash learns computer use | hey.nous</title>
+<meta name="description" content="DeepSeek V4.1-Flash-1214 adds parallel tool calls and computer use at the same price. What changed, what the scores mean, and what is unverified.">
+<link rel="canonical" href="https://nous.my.id/en/articles/deepseek-v41-flash-1214/">
+<link rel="alternate" hreflang="en" href="https://nous.my.id/en/articles/deepseek-v41-flash-1214/">
+<link rel="alternate" hreflang="id" href="https://nous.my.id/id/artikel/deepseek-v41-flash-1214-agen-komputer/">
+<link rel="alternate" hreflang="x-default" href="https://nous.my.id/en/">
+<meta property="og:type" content="article">
+<meta property="og:title" content="DeepSeek Flash learns computer use | hey.nous">
+<meta property="og:description" content="DeepSeek V4.1-Flash-1214 adds parallel tool calls and computer use at the same price. What changed, what the scores mean, and what is unverified.">
+<meta property="og:url" content="https://nous.my.id/en/articles/deepseek-v41-flash-1214/">
+<meta property="og:image" content="https://nous.my.id/assets/covers/cover-deepseek-v41-flash-1214.jpg">
+<meta property="og:site_name" content="hey.nous">
+<meta property="og:locale" content="en_US">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="DeepSeek Flash learns computer use | hey.nous">
+<meta name="twitter:description" content="DeepSeek V4.1-Flash-1214 adds parallel tool calls and computer use at the same price. What changed, what the scores mean, and what is unverified.">
+<meta name="twitter:image" content="https://nous.my.id/assets/covers/cover-deepseek-v41-flash-1214.jpg">
+<meta property="article:published_time" content="2026-12-16">
+<meta property="article:modified_time" content="2026-12-16">
+<meta property="article:author" content="hey.nous">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"NewsArticle","headline":"DeepSeek's cheapest model learned to use your computer","description":"DeepSeek V4.1-Flash-1214 adds parallel tool calls and computer use at the same price. What changed, what the scores mean, and what is unverified.","image":["https://nous.my.id/assets/covers/cover-deepseek-v41-flash-1214.jpg"],"datePublished":"2026-12-16","dateModified":"2026-12-16","inLanguage":"en","author":{"@type":"Organization","name":"hey.nous","url":"https://nous.my.id/"},"publisher":{"@type":"Organization","name":"hey.nous","url":"https://nous.my.id/","logo":{"@type":"ImageObject","url":"https://nous.my.id/assets/nous-master.jpg"}},"mainEntityOfPage":{"@type":"WebPage","@id":"https://nous.my.id/en/articles/deepseek-v41-flash-1214/"}}</script>
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-NRJSD87GJV"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-NRJSD87GJV');</script>
+<link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/assets/favicon-32x32.png" type="image/png" sizes="32x32">
+<link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,100..900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/styles.css?v=f1a929fc">
+<link rel="alternate" type="application/rss+xml" title="hey.nous RSS (EN)" href="/en/feed.xml">
+</head>
+<body>
+<div class="ticker ticker-top" aria-hidden="true">
+  <div class="ticker-track"><span>Stay curious <span class="sep">✦</span> Stay ahead <span class="sep">✦</span> AI, explained <span class="sep">✦</span> Verified news <span class="sep">✦</span></span><span>Stay curious <span class="sep">✦</span> Stay ahead <span class="sep">✦</span> AI, explained <span class="sep">✦</span> Verified news <span class="sep">✦</span></span></div>
+</div>
+<a class="skip" href="#main">Skip to main content</a>
+<header class="site-header">
+  <div class="container bar">
+    <a class="wordmark" href="/en/" aria-label="hey.nous — Home">hey<span class="dot">.</span>nous</a>
+    <nav class="site-nav" id="siteNav" aria-label="Main navigation">
+      <a href="/en/">Home</a>
+      <a href="/en/news/" aria-current="page">News</a>
+      <a href="/en/explainers/">Explainers</a>
+      <a href="/en/tools/">Tools</a>
+      <a href="/en/works/">Works</a>
+      <a href="/en/about/">About</a>
+    </nav>
+    <div class="header-right">
+      <a class="search-link" href="/en/search/">Search</a>
+      <button class="theme-toggle" id="themeToggle" type="button" aria-label="Toggle dark mode" aria-pressed="false">
+        <svg class="sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4.5" fill="currentColor" stroke="none"/><path d="M12 2.5v2.2M12 19.3v2.2M2.5 12h2.2M19.3 12h2.2M5 5l1.6 1.6M17.4 17.4L19 19M5 19l1.6-1.6M17.4 6.6L19 5"/></svg>
+        <svg class="moon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20 13.2A8.2 8.2 0 1 1 10.8 4 6.6 6.6 0 0 0 20 13.2z"/></svg>
+      </button>
+      <button class="menu-btn" id="menuBtn" aria-expanded="false" aria-controls="siteNav">Menu</button>
+    </div>
+  </div>
+</header>
+<main id="main">
+<div class="reading-progress" aria-hidden="true"><span id="readingProgress"></span></div>
+<article>
+  <div class="article-head">
+    <nav class="crumbs" aria-label="Breadcrumb">
+      <a href="/en/">Home</a> &nbsp;/&nbsp; News
+    </nav>
+    <div class="card-chips"><span class="chip">News</span></div>
+    <h1>DeepSeek&#39;s cheapest model learned to use your computer</h1>
+    <p class="dek">DeepSeek-V4.1-Flash-1214 replaced the old Flash model on December 14 with no price change, adding parallel tool calls and computer use. The benchmark jumps are DeepSeek&#39;s own numbers, and the old version is gone from the API.</p>
+    <p class="byline"><time datetime="2026-12-16">16 Dec 2026</time> &nbsp;•&nbsp; 4 min read</p>
+    <figure><div class="hero-illus"><img src="/assets/covers/cover-deepseek-v41-flash-1214-800.webp" srcset="/assets/covers/cover-deepseek-v41-flash-1214-800.webp 800w, /assets/covers/cover-deepseek-v41-flash-1214.webp 2048w" sizes="720px" alt="Illustration of a small glowing whale-like orb operating a desktop with parallel tool trails" width="2048" height="1152"></div>
+       <figcaption class="caption">Editorial illustration. Credit: Hey Nous.</figcaption></figure>
+  </div>
+  <div class="prose">
+    <div class="takeaways"><h2>Key takeaways</h2><ul><li>DeepSeek released V4.1-Flash-1214 on December 14, 2026 across web, app, and API. The API name stays deepseek-flash and pricing is unchanged, so existing apps switched models automatically.</li><li>The headline changes are ==parallel tool calls==, which DeepSeek says cut task time, and much stronger ==computer use== for long tasks in harnesses like DeepSeek Harness, Codex, Claude Code, and OpenCode.</li><li>DeepSeek&#39;s own table puts Terminal-Bench 4.1 at 61.1, up from 39.2 for the October build, and OSWorld V2.1 at 83.3 on an offline subset. These are vendor-reported, not independently verified.</li><li>The weights are published on Hugging Face and ModelScope under the MIT license, and DeepSeek says the model was jointly trained on NVIDIA and Ascend 950DT GPUs.</li><li>There is no API rollback to the October build. If your prompts behaved better before, the old weights remain downloadable, but the hosted name now serves 1214.</li></ul></div>
+    <p>DeepSeek quietly swapped the model behind its cheapest API on December 14, and the new build can operate your computer.</p>
+<h2>What happened</h2>
+<p>DeepSeek&#39;s changelog says V4.1 Flash has been updated to <span class="hl">DeepSeek-V4.1-Flash-1214</span> and is now live across web, app, and API. The calling method and pricing remain unchanged. You still call <code>deepseek-flash</code>, and that name now serves the new weights.</p>
+<p>This is the third V4.1 Flash build in three months, after the September release and the October 1017 update. It is not a new generation. The architecture stays the same, with new trained weights on top.</p>
+<p>Two changes lead the announcement. First, <span class="hl">parallel tool calls</span>: instead of requesting one tool, waiting, then requesting the next, the model can request several independent actions in one turn. DeepSeek says total output length is similar to before, but fewer waits sharply shorten end-to-end task time. It publishes no clean timing table, so treat the speed claim as directional, not measured for your workload.</p>
+<p>Second, <span class="hl">computer use</span>. With an agent harness, permission, and clear instructions, DeepSeek says the model can work in the background, read the screen, and carry out a series of operations. It is supported in DeepSeek Harness, Codex, Claude Code, and OpenCode, with backends such as DSH CUA, Trycua, and Codex CUA. Coverage of DeepSeek&#39;s guide notes the limits: macOS 14 or later and Windows 11 x64, no WSL, off by default in DeepSeek Harness, and only apps you approve.</p>
+<aside class="infobox infobox-peringatan"><p class="infobox-label">Warning</p><p>Benchmark scores here are DeepSeek&#39;s own. Terminal-Bench 4.1 jumps from 39.2 to 61.1 and OSWorld V2.1 reaches 83.3 on an 82-task offline subset, but independent reproduction was still thin as of December 15.</p>
+</aside><p>DeepSeek also says project building improved, including 3D modeling and reconstructing dynamic scenes from video, plus skills needed for model self-training like kernel authoring. That last part is a direction statement, not proof the model improves its own successor. The evidence offered is internal benchmarks and demo videos.</p>
+<p>One line matters beyond the scores. DeepSeek says the model was jointly trained on NVIDIA and Ascend 950DT GPUs, naming American and Huawei hardware in the same sentence. The weights are also published on Hugging Face and ModelScope under the MIT license.</p>
+<h2>What it means for you</h2>
+<p>If you use the DeepSeek app or website, there is nothing to do. You already have 1214.</p>
+<p>If you build on the API, you also already have it, whether you planned the upgrade or not. That is the trade. No migration, no price change, and no polite rollback button. The old October weights remain downloadable, but no hosted API name stays on 1017. Test your agent prompts again, especially anything that depended on careful one-step-at-a-time tool use. Parallel calls are faster when actions are truly independent, and messier when they are not.</p>
+<p>For computer use, approve only the apps a task needs. While it runs, the model receives images of the window it operates, including everything visible in it. Start with a low-stakes desktop task you can watch, not your main work account.</p>
+<p>What is still unclear: how 1214 performs outside DeepSeek&#39;s harness choices, how much faster parallel calls are on real tasks, and whether the computer-use gains hold on messy, logged-in software. DeepSeek itself says the model still trails leading closed models on benchmarks. The interesting bet is different: a cheap, open-weight model that finishes agent work faster, at the same price as yesterday.</p>
+
+    <h2>Primary sources</h2><ul class="sources"><li><a href="https://api-docs.deepseek.com/updates/" target="_blank" rel="noopener">DeepSeek API Change Log: DeepSeek-V4.1-Flash-1214 Update (DeepSeek) ↗</a></li><li><a href="http://faradot.com/en/news/deepseek-v4-1-flash-1214-update/" target="_blank" rel="noopener">DeepSeek V4.1-Flash-1214: what&#39;s new in the December update (Faradot) ↗</a></li></ul>
+  </div>
+  <div class="share-row" aria-label="Share this article">
+    <span class="share-label">Share this article</span>
+    <div class="share-btns">
+      <a class="share-btn" href="https://twitter.com/intent/tweet?text=DeepSeek's%20cheapest%20model%20learned%20to%20use%20your%20computer&url=https%3A%2F%2Fnous.my.id%2Fen%2Farticles%2Fdeepseek-v41-flash-1214%2F" target="_blank" rel="noopener"><span class="sdot" style="background:var(--ink)"></span>X</a>
+      <a class="share-btn" href="https://wa.me/?text=DeepSeek's%20cheapest%20model%20learned%20to%20use%20your%20computer%20https%3A%2F%2Fnous.my.id%2Fen%2Farticles%2Fdeepseek-v41-flash-1214%2F" target="_blank" rel="noopener"><span class="sdot" style="background:#25D366"></span>WhatsApp</a>
+      <a class="share-btn" href="https://t.me/share/url?url=https%3A%2F%2Fnous.my.id%2Fen%2Farticles%2Fdeepseek-v41-flash-1214%2F&text=DeepSeek's%20cheapest%20model%20learned%20to%20use%20your%20computer" target="_blank" rel="noopener"><span class="sdot" style="background:#229ED9"></span>Telegram</a>
+      <button class="share-btn" id="copyLink" type="button" data-url="https://nous.my.id/en/articles/deepseek-v41-flash-1214/" data-copied="Copied!"><span class="sdot" style="background:var(--accent)"></span>Copy link</button>
+    </div>
+  </div>
+  <script>
+  (function () {
+    var b = document.getElementById('copyLink');
+    if (!b) return;
+    b.addEventListener('click', function () {
+      var url = b.getAttribute('data-url');
+      var label = b.innerHTML;
+      function done() {
+        b.innerHTML = b.getAttribute('data-copied');
+        setTimeout(function () { b.innerHTML = label; }, 2000);
+      }
+      function fallback() {
+        var i = document.createElement('input');
+        i.value = url; document.body.appendChild(i); i.select();
+        try { document.execCommand('copy'); done(); } catch (e) {}
+        document.body.removeChild(i);
+      }
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(url).then(done).catch(fallback);
+      } else { fallback(); }
+    });
+  })();
+  </script>
+  <div class="related">
+    <h2 class="h2">Related stories</h2>
+    <div class="card-grid">
+      <a class="card" href="/en/articles/openai-skydive-chatgpt-mac/" data-format="news" data-topics="AI,agents,OpenAI,ChatGPT">
+    <div class="card-illus"><img src="/assets/covers/cover-openai-skydive-chatgpt-mac-800.webp" srcset="/assets/covers/cover-openai-skydive-chatgpt-mac-800.webp 800w, /assets/covers/cover-openai-skydive-chatgpt-mac.webp 2048w" sizes="(max-width: 640px) 100vw, (max-width: 900px) 50vw, 368px" alt="Illustration of a laptop with a glowing cursor trail and voice waves guiding clicks across app windows" width="640" height="360" loading="lazy" style="width:100%;height:100%;object-fit:cover;display:block"></div>
+    <div class="card-body">
+      <div class="card-chips"><span class="chip">News</span></div>
+      <h3 class="card-title">OpenAI&#39;s Skydive lets ChatGPT run your Mac by voice</h3>
+      <p class="card-meta">15 Dec 2026 • 4 min read</p>
+    </div>
+  </a>
+    <a class="card" href="/en/articles/gemini-computer-use-mac/" data-format="news" data-topics="AI,Google,agents">
+    <div class="card-illus"><img src="/assets/covers/cover-gemini-computer-use-mac-800.webp" srcset="/assets/covers/cover-gemini-computer-use-mac-800.webp 800w, /assets/covers/cover-gemini-computer-use-mac.webp 2048w" sizes="(max-width: 640px) 100vw, (max-width: 900px) 50vw, 368px" alt="Abstract 3D illustration of a friendly orange assistant hand guiding floating app windows above a navy laptop on a cream background" width="640" height="360" loading="lazy" style="width:100%;height:100%;object-fit:cover;display:block"></div>
+    <div class="card-body">
+      <div class="card-chips"><span class="chip">News</span></div>
+      <h3 class="card-title">Gemini can now run your Mac apps for you</h3>
+      <p class="card-meta">21 Nov 2026 • 4 min read</p>
+    </div>
+  </a>
+    <a class="card" href="/en/articles/meta-whatsapp-rival-ai-agents/" data-format="news" data-topics="AI,agents,WhatsApp,Meta">
+    <div class="card-illus"><img src="/assets/covers/cover-meta-whatsapp-rival-ai-agents-800.webp" srcset="/assets/covers/cover-meta-whatsapp-rival-ai-agents-800.webp 800w, /assets/covers/cover-meta-whatsapp-rival-ai-agents.webp 2048w" sizes="(max-width: 640px) 100vw, (max-width: 900px) 50vw, 368px" alt="Illustration of a large chat bubble gate closing while small glowing agent robots wait outside" width="640" height="360" loading="lazy" style="width:100%;height:100%;object-fit:cover;display:block"></div>
+    <div class="card-body">
+      <div class="card-chips"><span class="chip">News</span></div>
+      <h3 class="card-title">Meta cuts rival AI agents off WhatsApp from today</h3>
+      <p class="card-meta">14 Dec 2026 • 4 min read</p>
+    </div>
+  </a>
+    </div>
+  </div>
+  <section class="comments" aria-label="Comments">
+    <h2 class="h2">Comments</h2>
+    <div id="giscus-container"></div>
+  </section>
+</article>
+<script>
+(function () {
+  var c = document.getElementById('giscus-container');
+  if (!c) return;
+  var s = document.createElement('script');
+  s.src = 'https://giscus.app/client.js';
+  s.async = true;
+  s.crossOrigin = 'anonymous';
+  s.setAttribute('data-repo', 'hey-nous/blog');
+  s.setAttribute('data-repo-id', 'R_kgDOTDK0Dw');
+  s.setAttribute('data-category', 'General');
+  s.setAttribute('data-category-id', 'DIC_kwDOTDK0D84DJVU7');
+  s.setAttribute('data-mapping', 'pathname');
+  s.setAttribute('data-strict', '0');
+  s.setAttribute('data-reactions-enabled', '1');
+  s.setAttribute('data-emit-metadata', '0');
+  s.setAttribute('data-input-position', 'top');
+  s.setAttribute('data-lang', document.documentElement.lang || 'en');
+  s.setAttribute('data-theme', document.documentElement.getAttribute('data-theme') === 'dark' ? 'dark' : 'light');
+  c.appendChild(s);
+})();
+</script>
+<script>
+(function () {
+  var bar = document.getElementById('readingProgress');
+  if (!bar) return;
+  var ticking = false;
+  function update() {
+    var h = document.documentElement;
+    var max = h.scrollHeight - h.clientHeight;
+    var p = max > 0 ? Math.min(1, Math.max(0, (h.scrollTop || document.body.scrollTop) / max)) : 0;
+    bar.style.transform = 'scaleX(' + p + ')';
+    ticking = false;
+  }
+  window.addEventListener('scroll', function () {
+    if (!ticking) { ticking = true; requestAnimationFrame(update); }
+  }, { passive: true });
+  window.addEventListener('resize', update);
+  update();
+})();
+</script>
+
+</main>
+<footer class="site-footer">
+  <div class="container bar">
+    <div>
+      <a class="wordmark" href="/en/" style="font-size:22px">hey<span class="dot">.</span>nous</a>
+      <p class="tag">An AI publication in English. Stay curious. Stay ahead.</p>
+      <p class="fine" style="margin-top:10px">
+        <a href="https://github.com/hey-nous" target="_blank" rel="noopener">GitHub</a> ·
+        <a href="https://www.instagram.com/hey.nous" target="_blank" rel="noopener">Instagram</a> ·
+        <a href="https://www.threads.com/@hey.nous" target="_blank" rel="noopener">Threads</a> ·
+        <a href="https://www.tiktok.com/@hey_nous" target="_blank" rel="noopener">TikTok</a> ·
+        <a href="https://x.com/hey_nous" target="_blank" rel="noopener">X</a> ·
+        <a href="/en/feed.xml" type="application/rss+xml">RSS</a>
+      </p>
+    </div>
+    <div>
+      <span class="locale-switch" role="group" aria-label="Language / Bahasa">
+        <a href="/id/artikel/deepseek-v41-flash-1214-agen-komputer/" aria-current="false">ID</a><a href="/en/articles/deepseek-v41-flash-1214/" aria-current="true">EN</a>
+      </span>
+      <p class="fine">© 2026 hey.nous<br>Independent AI publication.</p>
+    </div>
+  </div>
+</footer>
+<script>
+(function () {
+  var btn = document.getElementById('menuBtn');
+  var nav = document.getElementById('siteNav');
+  if (btn && nav) btn.addEventListener('click', function () {
+    var open = nav.classList.toggle('open');
+    btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  var tt = document.getElementById('themeToggle');
+  var meta = document.getElementById('themeColor');
+  function sync(dark) {
+    if (tt) tt.setAttribute('aria-pressed', dark ? 'true' : 'false');
+    if (meta) meta.setAttribute('content', dark ? '#0D1220' : '#F7F3EC');
+  }
+  sync(document.documentElement.getAttribute('data-theme') === 'dark');
+  if (tt) tt.addEventListener('click', function () {
+    var dark = document.documentElement.getAttribute('data-theme') !== 'dark';
+    document.documentElement.setAttribute('data-theme', dark ? 'dark' : 'light');
+    try { localStorage.setItem('hn-theme', dark ? 'dark' : 'light'); } catch (e) {}
+    sync(dark);
+    var gf = document.querySelector('iframe.giscus-frame');
+    if (gf) {
+      try { gf.contentWindow.postMessage({ giscus: { setConfig: { theme: dark ? 'dark' : 'light' } } }, 'https://giscus.app'); } catch (e) {}
+    }
+  });
+})();
+</script>
+<!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "ba223815718c4598825d3c1c428cc8e6"}'></script><!-- End Cloudflare Web Analytics -->
+</body>
+</html>
