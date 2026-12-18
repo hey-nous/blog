@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#F7F3EC" id="themeColor">
+<script>
+(function () {
+  try {
+    var t = localStorage.getItem('hn-theme');
+    if (!t) t = window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+    document.documentElement.setAttribute('data-theme', t);
+  } catch (e) { document.documentElement.setAttribute('data-theme', 'light'); }
+})();
+</script>
+<title>Mistral 5 Nano and Flash open weights | hey.nous</title>
+<meta name="description" content="Mistral 5 Nano fits a frontier-class model on one GPU and Flash targets DeepSeek. Specs, prices, licence fine print, and what is still preview.">
+<link rel="canonical" href="https://nous.my.id/en/articles/mistral-5-nano-flash-open-weights/">
+<link rel="alternate" hreflang="en" href="https://nous.my.id/en/articles/mistral-5-nano-flash-open-weights/">
+<link rel="alternate" hreflang="id" href="https://nous.my.id/id/artikel/mistral-5-nano-flash-model-terbuka/">
+<link rel="alternate" hreflang="x-default" href="https://nous.my.id/en/">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Mistral 5 Nano and Flash open weights | hey.nous">
+<meta property="og:description" content="Mistral 5 Nano fits a frontier-class model on one GPU and Flash targets DeepSeek. Specs, prices, licence fine print, and what is still preview.">
+<meta property="og:url" content="https://nous.my.id/en/articles/mistral-5-nano-flash-open-weights/">
+<meta property="og:image" content="https://nous.my.id/assets/covers/cover-mistral-5-nano-flash-open-weights.jpg">
+<meta property="og:site_name" content="hey.nous">
+<meta property="og:locale" content="en_US">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Mistral 5 Nano and Flash open weights | hey.nous">
+<meta name="twitter:description" content="Mistral 5 Nano fits a frontier-class model on one GPU and Flash targets DeepSeek. Specs, prices, licence fine print, and what is still preview.">
+<meta name="twitter:image" content="https://nous.my.id/assets/covers/cover-mistral-5-nano-flash-open-weights.jpg">
+<meta property="article:published_time" content="2026-12-18">
+<meta property="article:modified_time" content="2026-12-18">
+<meta property="article:author" content="hey.nous">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"NewsArticle","headline":"Mistral 5 Nano runs a frontier model on one GPU","description":"Mistral 5 Nano fits a frontier-class model on one GPU and Flash targets DeepSeek. Specs, prices, licence fine print, and what is still preview.","image":["https://nous.my.id/assets/covers/cover-mistral-5-nano-flash-open-weights.jpg"],"datePublished":"2026-12-18","dateModified":"2026-12-18","inLanguage":"en","author":{"@type":"Organization","name":"hey.nous","url":"https://nous.my.id/"},"publisher":{"@type":"Organization","name":"hey.nous","url":"https://nous.my.id/","logo":{"@type":"ImageObject","url":"https://nous.my.id/assets/nous-master.jpg"}},"mainEntityOfPage":{"@type":"WebPage","@id":"https://nous.my.id/en/articles/mistral-5-nano-flash-open-weights/"}}</script>
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-NRJSD87GJV"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-NRJSD87GJV');</script>
+<link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/assets/favicon-32x32.png" type="image/png" sizes="32x32">
+<link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,100..900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/styles.css?v=f1a929fc">
+<link rel="alternate" type="application/rss+xml" title="hey.nous RSS (EN)" href="/en/feed.xml">
+</head>
+<body>
+<div class="ticker ticker-top" aria-hidden="true">
+  <div class="ticker-track"><span>Stay curious <span class="sep">✦</span> Stay ahead <span class="sep">✦</span> AI, explained <span class="sep">✦</span> Verified news <span class="sep">✦</span></span><span>Stay curious <span class="sep">✦</span> Stay ahead <span class="sep">✦</span> AI, explained <span class="sep">✦</span> Verified news <span class="sep">✦</span></span></div>
+</div>
+<a class="skip" href="#main">Skip to main content</a>
+<header class="site-header">
+  <div class="container bar">
+    <a class="wordmark" href="/en/" aria-label="hey.nous — Home">hey<span class="dot">.</span>nous</a>
+    <nav class="site-nav" id="siteNav" aria-label="Main navigation">
+      <a href="/en/">Home</a>
+      <a href="/en/news/" aria-current="page">News</a>
+      <a href="/en/explainers/">Explainers</a>
+      <a href="/en/tools/">Tools</a>
+      <a href="/en/works/">Works</a>
+      <a href="/en/about/">About</a>
+    </nav>
+    <div class="header-right">
+      <a class="search-link" href="/en/search/">Search</a>
+      <button class="theme-toggle" id="themeToggle" type="button" aria-label="Toggle dark mode" aria-pressed="false">
+        <svg class="sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4.5" fill="currentColor" stroke="none"/><path d="M12 2.5v2.2M12 19.3v2.2M2.5 12h2.2M19.3 12h2.2M5 5l1.6 1.6M17.4 17.4L19 19M5 19l1.6-1.6M17.4 6.6L19 5"/></svg>
+        <svg class="moon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20 13.2A8.2 8.2 0 1 1 10.8 4 6.6 6.6 0 0 0 20 13.2z"/></svg>
+      </button>
+      <button class="menu-btn" id="menuBtn" aria-expanded="false" aria-controls="siteNav">Menu</button>
+    </div>
+  </div>
+</header>
+<main id="main">
+<div class="reading-progress" aria-hidden="true"><span id="readingProgress"></span></div>
+<article>
+  <div class="article-head">
+    <nav class="crumbs" aria-label="Breadcrumb">
+      <a href="/en/">Home</a> &nbsp;/&nbsp; News
+    </nav>
+    <div class="card-chips"><span class="chip">News</span></div>
+    <h1>Mistral 5 Nano runs a frontier model on one GPU</h1>
+    <p class="dek">Mistral released Mistral 5 Nano and Flash as open-weight previews on December 17, 2026, pretrained with NVIDIA. Nano fits on a single H100 or H200, Flash aims at DeepSeek and Qwen, and both carry a licence carve-out worth reading.</p>
+    <p class="byline"><time datetime="2026-12-18">18 Dec 2026</time> &nbsp;•&nbsp; 4 min read</p>
+    <figure><div class="hero-illus"><img src="/assets/covers/cover-mistral-5-nano-flash-open-weights-800.webp" srcset="/assets/covers/cover-mistral-5-nano-flash-open-weights-800.webp 800w, /assets/covers/cover-mistral-5-nano-flash-open-weights.webp 2048w" sizes="720px" alt="Illustration of a small glowing model core sitting on a single GPU chip beside a much larger stacked model" width="2048" height="1152"></div>
+       <figcaption class="caption">Editorial illustration. Credit: Hey Nous.</figcaption></figure>
+  </div>
+  <div class="prose">
+    <div class="takeaways"><h2>Key takeaways</h2><ul><li>Mistral released previews of Mistral 5 Nano (95.2B parameters, 6.7B active) and Mistral 5 Flash (422.1B, 24.1B active) on December 17, 2026, pretrained jointly with NVIDIA through the Nemotron Coalition.</li><li>Nano is rated to run on a single NVIDIA H100 or H200. Flash needs eight H100s, four H200s, or two B200 or B300 GPUs to self-host.</li><li>Mistral reports Flash at 40.4 and Nano at 35.7 on the Artificial Analysis Intelligence Index, close to DeepSeek V4.1 Flash at 40.6. Those are maker-reported scores, not independent runs.</li><li>Preview API pricing is $0.21 per million input tokens and $0.60 output for Flash, exactly half for Nano. Weights are on Hugging Face.</li><li>The modified MIT licence is free for most use, but model-as-a-service businesses and groups over $1 billion in annual revenue need a separate commercial licence.</li></ul></div>
+    <p>Mistral&#39;s new open models make one claim above all: frontier-class intelligence no longer needs a frontier-sized machine, and the smaller of the pair runs on a single GPU.</p>
+<h2>What happened</h2>
+<p>Mistral announced previews of the Mistral 5 family, nicknamed the NemoChonks, on December 17, 2026. <span class="hl">Mistral 5 Nano</span> has 95.2 billion parameters with 6.7 billion active per token. <span class="hl">Mistral 5 Flash</span> has 422.1 billion with 24.1 billion active. Both are mixture-of-experts models, take text and image input, and carry a context window of about one million tokens.</p>
+<p>The unusual part is who built them. Both were pretrained jointly by Mistral and NVIDIA through the Nemotron Coalition, on NVIDIA&#39;s DSX AI Factory Platform, then post-trained by Mistral alone. NVIDIA is no longer just the company selling Mistral the chips. Its data and pretraining team are inside the model.</p>
+<p>Mistral says Flash matches the latest models from DeepSeek, GLM, and Qwen at a significantly smaller size, and reports a score of 40.4 on the Artificial Analysis Intelligence Index. Nano scores 35.7 on the same index in Mistral&#39;s reporting. For scale, the comparison table puts DeepSeek V4.1 Flash 1214 at 40.6, just ahead of Flash.</p>
+<aside class="infobox infobox-peringatan"><p class="infobox-label">Warning</p><p>Those scores come from Mistral&#39;s own announcement and model cards. No independent evaluation had been published at launch, and both models are labelled previews. Treat the rankings as a claim to verify, not a settled result.</p>
+</aside><h2>The hardware is the headline</h2>
+<p>Nano&#39;s weights occupy about 63 GB in a compressed 4-bit format, and Mistral&#39;s model card says it runs on a single NVIDIA H100 or H200. That is still a data-centre GPU, not a gaming card, but it is one card instead of a rack. Flash is the opposite end: about 258 GB of weights, needing eight H100s, four H200s, or two newer B200 or B300 GPUs.</p>
+<p>That split is the strategy. Nano is for teams that want to run a capable model on their own infrastructure, including for cyber defence work Mistral highlights heavily. Flash is for heavier coding and agent workloads where you would otherwise rent a much larger Chinese open model or pay a closed API.</p>
+<p>Pricing follows the same split. In preview, Flash costs $0.21 per million input tokens and $0.60 per million output tokens on Mistral&#39;s API, with cached input at $0.025. Nano costs exactly half on each line. The weights are downloadable from Hugging Face, and both models are also on OpenRouter and in Mistral Vibe for paid users.</p>
+<h2>What it means for you</h2>
+<p>If you self-host, Nano is the one to test first. A single-card model in this class changes the maths for private deployments, where data cannot leave your building and a multi-GPU node was previously the entry ticket. The catch on day one is serving: the models need Mistral&#39;s own vLLM fork, not upstream vLLM, so budget some integration time.</p>
+<p>Read the licence before you build a business on it. The <span class="hl">Mistral 5 Ecosystem Open-Weight License</span> is a modified MIT licence, free to use, modify, and deploy for most people. But if you run a model-as-a-service business, or your group makes more than $1 billion in revenue over 12 months, you need a separate commercial licence from Mistral first. Running the weights for your own work is fine. Selling inference on them is the carve-out.</p>
+<p>What is still unclear: when the previews become final releases, what changes after external red-teaming results arrive in early January, and whether independent benchmarks confirm Mistral&#39;s numbers. Mistral also warns the models can hallucinate and are weaker in languages beyond its supported set, so test in your own language before trusting them with production work.</p>
+
+    <h2>Primary sources</h2><ul class="sources"><li><a href="https://mistral.ai/news/mistral-5/" target="_blank" rel="noopener">Mistral 5. Nano and Flash (Mistral) ↗</a></li><li><a href="https://gpujournal.ai/story/mistral-5-flash-nano-nemochonk-open-weights-dec-17" target="_blank" rel="noopener">Mistral drops Mistral 5 Flash and Nano as open weights (GPUJournal) ↗</a></li></ul>
+  </div>
+  <div class="share-row" aria-label="Share this article">
+    <span class="share-label">Share this article</span>
+    <div class="share-btns">
+      <a class="share-btn" href="https://twitter.com/intent/tweet?text=Mistral%205%20Nano%20runs%20a%20frontier%20model%20on%20one%20GPU&url=https%3A%2F%2Fnous.my.id%2Fen%2Farticles%2Fmistral-5-nano-flash-open-weights%2F" target="_blank" rel="noopener"><span class="sdot" style="background:var(--ink)"></span>X</a>
+      <a class="share-btn" href="https://wa.me/?text=Mistral%205%20Nano%20runs%20a%20frontier%20model%20on%20one%20GPU%20https%3A%2F%2Fnous.my.id%2Fen%2Farticles%2Fmistral-5-nano-flash-open-weights%2F" target="_blank" rel="noopener"><span class="sdot" style="background:#25D366"></span>WhatsApp</a>
+      <a class="share-btn" href="https://t.me/share/url?url=https%3A%2F%2Fnous.my.id%2Fen%2Farticles%2Fmistral-5-nano-flash-open-weights%2F&text=Mistral%205%20Nano%20runs%20a%20frontier%20model%20on%20one%20GPU" target="_blank" rel="noopener"><span class="sdot" style="background:#229ED9"></span>Telegram</a>
+      <button class="share-btn" id="copyLink" type="button" data-url="https://nous.my.id/en/articles/mistral-5-nano-flash-open-weights/" data-copied="Copied!"><span class="sdot" style="background:var(--accent)"></span>Copy link</button>
+    </div>
+  </div>
+  <script>
+  (function () {
+    var b = document.getElementById('copyLink');
+    if (!b) return;
+    b.addEventListener('click', function () {
+      var url = b.getAttribute('data-url');
+      var label = b.innerHTML;
+      function done() {
+        b.innerHTML = b.getAttribute('data-copied');
+        setTimeout(function () { b.innerHTML = label; }, 2000);
+      }
+      function fallback() {
+        var i = document.createElement('input');
+        i.value = url; document.body.appendChild(i); i.select();
+        try { document.execCommand('copy'); done(); } catch (e) {}
+        document.body.removeChild(i);
+      }
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(url).then(done).catch(fallback);
+      } else { fallback(); }
+    });
+  })();
+  </script>
+  <div class="related">
+    <h2 class="h2">Related stories</h2>
+    <div class="card-grid">
+      <a class="card" href="/en/articles/mistral-large-4-le-chonk/" data-format="news" data-topics="AI,open-source,models">
+    <div class="card-illus"><img src="/assets/covers/cover-mistral-800.webp" srcset="/assets/covers/cover-mistral-800.webp 800w, /assets/covers/cover-mistral.webp 2048w" sizes="(max-width: 640px) 100vw, (max-width: 900px) 50vw, 368px" alt="Illustration of a giant sphere made of interconnected modules" width="640" height="360" loading="lazy" style="width:100%;height:100%;object-fit:cover;display:block"></div>
+    <div class="card-body">
+      <div class="card-chips"><span class="chip">News</span></div>
+      <h3 class="card-title">Mistral Large 4, the trillion-parameter bet from Europe</h3>
+      <p class="card-meta">19 Oct 2026 • 5 min read</p>
+    </div>
+  </a>
+    <a class="card" href="/en/articles/deepseek-v41-flash-1214/" data-format="news" data-topics="AI,models,agents,DeepSeek">
+    <div class="card-illus"><img src="/assets/covers/cover-deepseek-v41-flash-1214-800.webp" srcset="/assets/covers/cover-deepseek-v41-flash-1214-800.webp 800w, /assets/covers/cover-deepseek-v41-flash-1214.webp 2048w" sizes="(max-width: 640px) 100vw, (max-width: 900px) 50vw, 368px" alt="Illustration of a small glowing whale-like orb operating a desktop with parallel tool trails" width="640" height="360" loading="lazy" style="width:100%;height:100%;object-fit:cover;display:block"></div>
+    <div class="card-body">
+      <div class="card-chips"><span class="chip">News</span></div>
+      <h3 class="card-title">DeepSeek&#39;s cheapest model learned to use your computer</h3>
+      <p class="card-meta">16 Dec 2026 • 4 min read</p>
+    </div>
+  </a>
+    <a class="card" href="/en/articles/google-lyria-4-music-editing/" data-format="news" data-topics="AI,models,music,Google">
+    <div class="card-illus"><img src="/assets/covers/cover-google-lyria-4-music-editing-800.webp" srcset="/assets/covers/cover-google-lyria-4-music-editing-800.webp 800w, /assets/covers/cover-google-lyria-4-music-editing.webp 2048w" sizes="(max-width: 640px) 100vw, (max-width: 900px) 50vw, 368px" alt="Illustration of a song timeline with one glowing section being lifted out and reworked" width="640" height="360" loading="lazy" style="width:100%;height:100%;object-fit:cover;display:block"></div>
+    <div class="card-body">
+      <div class="card-chips"><span class="chip">News</span></div>
+      <h3 class="card-title">Google&#39;s Lyria 4 lets you edit one part of a song</h3>
+      <p class="card-meta">17 Dec 2026 • 4 min read</p>
+    </div>
+  </a>
+    </div>
+  </div>
+  <section class="comments" aria-label="Comments">
+    <h2 class="h2">Comments</h2>
+    <div id="giscus-container"></div>
+  </section>
+</article>
+<script>
+(function () {
+  var c = document.getElementById('giscus-container');
+  if (!c) return;
+  var s = document.createElement('script');
+  s.src = 'https://giscus.app/client.js';
+  s.async = true;
+  s.crossOrigin = 'anonymous';
+  s.setAttribute('data-repo', 'hey-nous/blog');
+  s.setAttribute('data-repo-id', 'R_kgDOTDK0Dw');
+  s.setAttribute('data-category', 'General');
+  s.setAttribute('data-category-id', 'DIC_kwDOTDK0D84DJVU7');
+  s.setAttribute('data-mapping', 'pathname');
+  s.setAttribute('data-strict', '0');
+  s.setAttribute('data-reactions-enabled', '1');
+  s.setAttribute('data-emit-metadata', '0');
+  s.setAttribute('data-input-position', 'top');
+  s.setAttribute('data-lang', document.documentElement.lang || 'en');
+  s.setAttribute('data-theme', document.documentElement.getAttribute('data-theme') === 'dark' ? 'dark' : 'light');
+  c.appendChild(s);
+})();
+</script>
+<script>
+(function () {
+  var bar = document.getElementById('readingProgress');
+  if (!bar) return;
+  var ticking = false;
+  function update() {
+    var h = document.documentElement;
+    var max = h.scrollHeight - h.clientHeight;
+    var p = max > 0 ? Math.min(1, Math.max(0, (h.scrollTop || document.body.scrollTop) / max)) : 0;
+    bar.style.transform = 'scaleX(' + p + ')';
+    ticking = false;
+  }
+  window.addEventListener('scroll', function () {
+    if (!ticking) { ticking = true; requestAnimationFrame(update); }
+  }, { passive: true });
+  window.addEventListener('resize', update);
+  update();
+})();
+</script>
+
+</main>
+<footer class="site-footer">
+  <div class="container bar">
+    <div>
+      <a class="wordmark" href="/en/" style="font-size:22px">hey<span class="dot">.</span>nous</a>
+      <p class="tag">An AI publication in English. Stay curious. Stay ahead.</p>
+      <p class="fine" style="margin-top:10px">
+        <a href="https://github.com/hey-nous" target="_blank" rel="noopener">GitHub</a> ·
+        <a href="https://www.instagram.com/hey.nous" target="_blank" rel="noopener">Instagram</a> ·
+        <a href="https://www.threads.com/@hey.nous" target="_blank" rel="noopener">Threads</a> ·
+        <a href="https://www.tiktok.com/@hey_nous" target="_blank" rel="noopener">TikTok</a> ·
+        <a href="https://x.com/hey_nous" target="_blank" rel="noopener">X</a> ·
+        <a href="/en/feed.xml" type="application/rss+xml">RSS</a>
+      </p>
+    </div>
+    <div>
+      <span class="locale-switch" role="group" aria-label="Language / Bahasa">
+        <a href="/id/artikel/mistral-5-nano-flash-model-terbuka/" aria-current="false">ID</a><a href="/en/articles/mistral-5-nano-flash-open-weights/" aria-current="true">EN</a>
+      </span>
+      <p class="fine">© 2026 hey.nous<br>Independent AI publication.</p>
+    </div>
+  </div>
+</footer>
+<script>
+(function () {
+  var btn = document.getElementById('menuBtn');
+  var nav = document.getElementById('siteNav');
+  if (btn && nav) btn.addEventListener('click', function () {
+    var open = nav.classList.toggle('open');
+    btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  var tt = document.getElementById('themeToggle');
+  var meta = document.getElementById('themeColor');
+  function sync(dark) {
+    if (tt) tt.setAttribute('aria-pressed', dark ? 'true' : 'false');
+    if (meta) meta.setAttribute('content', dark ? '#0D1220' : '#F7F3EC');
+  }
+  sync(document.documentElement.getAttribute('data-theme') === 'dark');
+  if (tt) tt.addEventListener('click', function () {
+    var dark = document.documentElement.getAttribute('data-theme') !== 'dark';
+    document.documentElement.setAttribute('data-theme', dark ? 'dark' : 'light');
+    try { localStorage.setItem('hn-theme', dark ? 'dark' : 'light'); } catch (e) {}
+    sync(dark);
+    var gf = document.querySelector('iframe.giscus-frame');
+    if (gf) {
+      try { gf.contentWindow.postMessage({ giscus: { setConfig: { theme: dark ? 'dark' : 'light' } } }, 'https://giscus.app'); } catch (e) {}
+    }
+  });
+})();
+</script>
+<!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "ba223815718c4598825d3c1c428cc8e6"}'></script><!-- End Cloudflare Web Analytics -->
+</body>
+</html>
