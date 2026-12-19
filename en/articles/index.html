@@ -1,0 +1,269 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#F7F3EC" id="themeColor">
+<script>
+(function () {
+  try {
+    var t = localStorage.getItem('hn-theme');
+    if (!t) t = window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+    document.documentElement.setAttribute('data-theme', t);
+  } catch (e) { document.documentElement.setAttribute('data-theme', 'light'); }
+})();
+</script>
+<title>GPT-Live-1.2 brings live video to ChatGPT | hey.nous</title>
+<meta name="description" content="GPT-Live-1.2 lets ChatGPT listen, speak, and see at once, with live camera and screen sharing for paid plans. Who gets it, and what can still go wrong.">
+<link rel="canonical" href="https://nous.my.id/en/articles/openai-gpt-live-1-2-video/">
+<link rel="alternate" hreflang="en" href="https://nous.my.id/en/articles/openai-gpt-live-1-2-video/">
+<link rel="alternate" hreflang="id" href="https://nous.my.id/id/artikel/openai-gpt-live-1-2-video-langsung/">
+<link rel="alternate" hreflang="x-default" href="https://nous.my.id/en/">
+<meta property="og:type" content="article">
+<meta property="og:title" content="GPT-Live-1.2 brings live video to ChatGPT | hey.nous">
+<meta property="og:description" content="GPT-Live-1.2 lets ChatGPT listen, speak, and see at once, with live camera and screen sharing for paid plans. Who gets it, and what can still go wrong.">
+<meta property="og:url" content="https://nous.my.id/en/articles/openai-gpt-live-1-2-video/">
+<meta property="og:image" content="https://nous.my.id/assets/covers/cover-openai-gpt-live-1-2-video.jpg">
+<meta property="og:site_name" content="hey.nous">
+<meta property="og:locale" content="en_US">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="GPT-Live-1.2 brings live video to ChatGPT | hey.nous">
+<meta name="twitter:description" content="GPT-Live-1.2 lets ChatGPT listen, speak, and see at once, with live camera and screen sharing for paid plans. Who gets it, and what can still go wrong.">
+<meta name="twitter:image" content="https://nous.my.id/assets/covers/cover-openai-gpt-live-1-2-video.jpg">
+<meta property="article:published_time" content="2026-12-19">
+<meta property="article:modified_time" content="2026-12-19">
+<meta property="article:author" content="hey.nous">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"NewsArticle","headline":"ChatGPT can now see while it talks to you","description":"GPT-Live-1.2 lets ChatGPT listen, speak, and see at once, with live camera and screen sharing for paid plans. Who gets it, and what can still go wrong.","image":["https://nous.my.id/assets/covers/cover-openai-gpt-live-1-2-video.jpg"],"datePublished":"2026-12-19","dateModified":"2026-12-19","inLanguage":"en","author":{"@type":"Organization","name":"hey.nous","url":"https://nous.my.id/"},"publisher":{"@type":"Organization","name":"hey.nous","url":"https://nous.my.id/","logo":{"@type":"ImageObject","url":"https://nous.my.id/assets/nous-master.jpg"}},"mainEntityOfPage":{"@type":"WebPage","@id":"https://nous.my.id/en/articles/openai-gpt-live-1-2-video/"}}</script>
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-NRJSD87GJV"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-NRJSD87GJV');</script>
+<link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/assets/favicon-32x32.png" type="image/png" sizes="32x32">
+<link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,100..900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/styles.css?v=f1a929fc">
+<link rel="alternate" type="application/rss+xml" title="hey.nous RSS (EN)" href="/en/feed.xml">
+</head>
+<body>
+<div class="ticker ticker-top" aria-hidden="true">
+  <div class="ticker-track"><span>Stay curious <span class="sep">✦</span> Stay ahead <span class="sep">✦</span> AI, explained <span class="sep">✦</span> Verified news <span class="sep">✦</span></span><span>Stay curious <span class="sep">✦</span> Stay ahead <span class="sep">✦</span> AI, explained <span class="sep">✦</span> Verified news <span class="sep">✦</span></span></div>
+</div>
+<a class="skip" href="#main">Skip to main content</a>
+<header class="site-header">
+  <div class="container bar">
+    <a class="wordmark" href="/en/" aria-label="hey.nous — Home">hey<span class="dot">.</span>nous</a>
+    <nav class="site-nav" id="siteNav" aria-label="Main navigation">
+      <a href="/en/">Home</a>
+      <a href="/en/news/" aria-current="page">News</a>
+      <a href="/en/explainers/">Explainers</a>
+      <a href="/en/tools/">Tools</a>
+      <a href="/en/works/">Works</a>
+      <a href="/en/about/">About</a>
+    </nav>
+    <div class="header-right">
+      <a class="search-link" href="/en/search/">Search</a>
+      <button class="theme-toggle" id="themeToggle" type="button" aria-label="Toggle dark mode" aria-pressed="false">
+        <svg class="sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4.5" fill="currentColor" stroke="none"/><path d="M12 2.5v2.2M12 19.3v2.2M2.5 12h2.2M19.3 12h2.2M5 5l1.6 1.6M17.4 17.4L19 19M5 19l1.6-1.6M17.4 6.6L19 5"/></svg>
+        <svg class="moon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20 13.2A8.2 8.2 0 1 1 10.8 4 6.6 6.6 0 0 0 20 13.2z"/></svg>
+      </button>
+      <button class="menu-btn" id="menuBtn" aria-expanded="false" aria-controls="siteNav">Menu</button>
+    </div>
+  </div>
+</header>
+<main id="main">
+<div class="reading-progress" aria-hidden="true"><span id="readingProgress"></span></div>
+<article>
+  <div class="article-head">
+    <nav class="crumbs" aria-label="Breadcrumb">
+      <a href="/en/">Home</a> &nbsp;/&nbsp; News
+    </nav>
+    <div class="card-chips"><span class="chip">News</span></div>
+    <h1>ChatGPT can now see while it talks to you</h1>
+    <p class="dek">OpenAI released GPT-Live-1.2 on December 18, 2026, adding live camera video and phone screen sharing to ChatGPT Voice. Paid plans get it by default, Free and Go get a lighter Quip variant, and developers get it in the API.</p>
+    <p class="byline"><time datetime="2026-12-19">19 Dec 2026</time> &nbsp;•&nbsp; 4 min read</p>
+    <figure><div class="hero-illus"><img src="/assets/covers/cover-openai-gpt-live-1-2-video-800.webp" srcset="/assets/covers/cover-openai-gpt-live-1-2-video-800.webp 800w, /assets/covers/cover-openai-gpt-live-1-2-video.webp 2048w" sizes="720px" alt="Illustration of a phone camera eye and sound waves merging into one glowing orb" width="2048" height="1152"></div>
+       <figcaption class="caption">Editorial illustration. Credit: Hey Nous.</figcaption></figure>
+  </div>
+  <div class="prose">
+    <div class="takeaways"><h2>Key takeaways</h2><ul><li>OpenAI released GPT-Live-1.2 on December 18, 2026. It can listen, speak, and process live video at the same time, adding camera video and phone screen sharing to ChatGPT Voice.</li><li>It is now the default voice model for Plus, Pro, Business, and Enterprise in ChatGPT, Codex, and Dots, with live video on iOS and Android. Free and Go users get GPT-Live-1.2 Quip for voice, without the video features named for paid plans.</li><li>ChatGPT gains 15 new voices, for 41 across 11 languages. The API gains 10, for 40 total, plus a speech_eagerness control for how quickly the model responds.</li><li>OpenAI says it tied or led on 4 of 5 video benchmarks and led on 4 of 5 voice benchmarks. Those are OpenAI&#39;s own evaluations, not independent tests.</li><li>OpenAI warns live video can miss quick movements, misread small text, or claim you finished a step you skipped.</li></ul></div>
+    <p>ChatGPT Voice can now watch what your phone camera sees while it keeps listening and talking, with no pause to take turns.</p>
+<h2>What happened</h2>
+<p>OpenAI released <span class="hl">GPT-Live-1.2</span> on December 18, 2026. The earlier GPT-Live models could listen and speak at the same time, an architecture OpenAI calls <span class="hl">full-duplex</span>. This version extends that to video: the model continuously processes your speech and the video frames from your camera or shared phone screen, decides when to chime in, and hands harder reasoning to one of OpenAI&#39;s frontier models in the background.</p>
+<p>In practice, you start a voice conversation in the ChatGPT app on iOS or Android, tap the video icon, and talk about what the camera sees. Screen sharing sits under the plus menu. OpenAI&#39;s examples are deliberately ordinary: step-by-step help assembling furniture, troubleshooting a dishwasher, translating a menu or street sign while traveling, and talking through a form or an unfamiliar app on your screen. The camera is only active when you turn live video on.</p>
+<p>The release also adds 15 new voices to ChatGPT, in UK, Indian, Australian, and Irish English, Egyptian Arabic, Mandarin Chinese, Spain Spanish, and Turkish, bringing the total to 41 voices across 11 languages. OpenAI says instruction following improved too, including how much detail to give and when to interrupt, and that the model can tell speakers apart in noisy rooms.</p>
+<aside class="infobox infobox-info"><p class="infobox-label">Full-duplex, in plain terms</p><p>Most voice assistants wait for you to finish, then think, then reply. A full-duplex model takes in sound (and now video) while it is speaking, so it can react mid-sentence, the way a person on a call does.</p>
+</aside><h2>Who gets what</h2>
+<p>GPT-Live-1.2 is now the default voice model for Plus, Pro, Business, and Enterprise users in ChatGPT, and it also powers voice in Codex and calls with your dot. Live video and screen sharing are included for those plans on iOS and Android, and OpenAI says turning video on does not use up your allowance any faster on Plus, Pro, and Business. The older Advanced Voice engine that used to power these features was retired earlier this month.</p>
+<p>Free and Go users get <span class="hl">GPT-Live-1.2 Quip</span> as their default voice model instead. OpenAI describes Quip as smarter than GPT-Live-1.1 with better audio perception and instruction following, but live video and screen sharing are listed only for the paid plans above.</p>
+<p>Developers can use GPT-Live-1.2 in the OpenAI API, including the video input, with 10 new API voices bringing that total to 40. A new speech_eagerness parameter controls how quickly the model jumps in, from fast back-and-forth to giving people more time to pause and think.</p>
+<h2>What it means for you</h2>
+<p>The honest comparison is Google&#39;s Gemini Live, which already let you show it your surroundings and, as TechCrunch notes, recently learned to take actions like updating a list. ChatGPT has now closed the seeing gap. The difference OpenAI is selling is the conversation itself: a model that watches, listens, and speaks in one stream, and can proactively comment when something changes in front of the camera, like your form wavering mid-exercise.</p>
+<p>The use case with real weight behind it is accessibility. Be My Eyes, the app that connects blind and low-vision users with sighted help, has been testing GPT-Live-1.2 for real-time guidance about surroundings and everyday tasks. That is the setting where a few seconds of lag or a missed detail matters most, and where this kind of model earns its keep if it works.</p>
+<aside class="infobox infobox-peringatan"><p class="infobox-label">Warning</p><p>OpenAI is explicit that live video still makes mistakes: it can miss quick movements, misread small text, or tell you a step is done when you actually skipped it. Treat it as a guide looking over your shoulder, not as verification that the job is finished.</p>
+</aside><p>What is still unclear: whether independent testing backs OpenAI&#39;s benchmark claims (it says GPT-Live-1.2 tied or led on 4 of 5 video benchmarks and led on 4 of 5 voice benchmarks, all in its own evaluations), how the feature behaves outside the 11 voice languages, and when, if ever, live video reaches Free and Go users. If you are on a paid plan, it is already your default voice model, so the test is simple: point it at something you are fixing and see if it keeps up.</p>
+
+    <h2>Primary sources</h2><ul class="sources"><li><a href="https://openai.com/index/introducing-gpt-live-1-2/" target="_blank" rel="noopener">Introducing GPT-Live-1.2 with full-duplex video (OpenAI) ↗</a></li><li><a href="https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/" target="_blank" rel="noopener">OpenAI adds live video chat to ChatGPT (TechCrunch) ↗</a></li></ul>
+  </div>
+  <div class="share-row" aria-label="Share this article">
+    <span class="share-label">Share this article</span>
+    <div class="share-btns">
+      <a class="share-btn" href="https://twitter.com/intent/tweet?text=ChatGPT%20can%20now%20see%20while%20it%20talks%20to%20you&url=https%3A%2F%2Fnous.my.id%2Fen%2Farticles%2Fopenai-gpt-live-1-2-video%2F" target="_blank" rel="noopener"><span class="sdot" style="background:var(--ink)"></span>X</a>
+      <a class="share-btn" href="https://wa.me/?text=ChatGPT%20can%20now%20see%20while%20it%20talks%20to%20you%20https%3A%2F%2Fnous.my.id%2Fen%2Farticles%2Fopenai-gpt-live-1-2-video%2F" target="_blank" rel="noopener"><span class="sdot" style="background:#25D366"></span>WhatsApp</a>
+      <a class="share-btn" href="https://t.me/share/url?url=https%3A%2F%2Fnous.my.id%2Fen%2Farticles%2Fopenai-gpt-live-1-2-video%2F&text=ChatGPT%20can%20now%20see%20while%20it%20talks%20to%20you" target="_blank" rel="noopener"><span class="sdot" style="background:#229ED9"></span>Telegram</a>
+      <button class="share-btn" id="copyLink" type="button" data-url="https://nous.my.id/en/articles/openai-gpt-live-1-2-video/" data-copied="Copied!"><span class="sdot" style="background:var(--accent)"></span>Copy link</button>
+    </div>
+  </div>
+  <script>
+  (function () {
+    var b = document.getElementById('copyLink');
+    if (!b) return;
+    b.addEventListener('click', function () {
+      var url = b.getAttribute('data-url');
+      var label = b.innerHTML;
+      function done() {
+        b.innerHTML = b.getAttribute('data-copied');
+        setTimeout(function () { b.innerHTML = label; }, 2000);
+      }
+      function fallback() {
+        var i = document.createElement('input');
+        i.value = url; document.body.appendChild(i); i.select();
+        try { document.execCommand('copy'); done(); } catch (e) {}
+        document.body.removeChild(i);
+      }
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(url).then(done).catch(fallback);
+      } else { fallback(); }
+    });
+  })();
+  </script>
+  <div class="related">
+    <h2 class="h2">Related stories</h2>
+    <div class="card-grid">
+      <a class="card" href="/en/articles/openai-skydive-chatgpt-mac/" data-format="news" data-topics="AI,agents,OpenAI,ChatGPT">
+    <div class="card-illus"><img src="/assets/covers/cover-openai-skydive-chatgpt-mac-800.webp" srcset="/assets/covers/cover-openai-skydive-chatgpt-mac-800.webp 800w, /assets/covers/cover-openai-skydive-chatgpt-mac.webp 2048w" sizes="(max-width: 640px) 100vw, (max-width: 900px) 50vw, 368px" alt="Illustration of a laptop with a glowing cursor trail and voice waves guiding clicks across app windows" width="640" height="360" loading="lazy" style="width:100%;height:100%;object-fit:cover;display:block"></div>
+    <div class="card-body">
+      <div class="card-chips"><span class="chip">News</span></div>
+      <h3 class="card-title">OpenAI&#39;s Skydive lets ChatGPT run your Mac by voice</h3>
+      <p class="card-meta">15 Dec 2026 • 4 min read</p>
+    </div>
+  </a>
+    <a class="card" href="/en/articles/google-gemini-4-live-translate/" data-format="news" data-topics="AI,models,voice">
+    <div class="card-illus"><img src="/assets/covers/cover-google-gemini-4-live-translate-800.webp" srcset="/assets/covers/cover-google-gemini-4-live-translate-800.webp 800w, /assets/covers/cover-google-gemini-4-live-translate.webp 2048w" sizes="(max-width: 640px) 100vw, (max-width: 900px) 50vw, 368px" alt="Abstract illustration of sound waves turning into speech bubbles in navy and orange on a cream background" width="640" height="360" loading="lazy" style="width:100%;height:100%;object-fit:cover;display:block"></div>
+    <div class="card-body">
+      <div class="card-chips"><span class="chip">News</span></div>
+      <h3 class="card-title">Google&#39;s Gemini 4 Live talks back in 0.39 seconds</h3>
+      <p class="card-meta">4 Dec 2026 • 4 min read</p>
+    </div>
+  </a>
+    <a class="card" href="/en/articles/mistral-5-nano-flash-open-weights/" data-format="news" data-topics="AI,models,open weights,Mistral">
+    <div class="card-illus"><img src="/assets/covers/cover-mistral-5-nano-flash-open-weights-800.webp" srcset="/assets/covers/cover-mistral-5-nano-flash-open-weights-800.webp 800w, /assets/covers/cover-mistral-5-nano-flash-open-weights.webp 2048w" sizes="(max-width: 640px) 100vw, (max-width: 900px) 50vw, 368px" alt="Illustration of a small glowing model core sitting on a single GPU chip beside a much larger stacked model" width="640" height="360" loading="lazy" style="width:100%;height:100%;object-fit:cover;display:block"></div>
+    <div class="card-body">
+      <div class="card-chips"><span class="chip">News</span></div>
+      <h3 class="card-title">Mistral 5 Nano runs a frontier model on one GPU</h3>
+      <p class="card-meta">18 Dec 2026 • 4 min read</p>
+    </div>
+  </a>
+    </div>
+  </div>
+  <section class="comments" aria-label="Comments">
+    <h2 class="h2">Comments</h2>
+    <div id="giscus-container"></div>
+  </section>
+</article>
+<script>
+(function () {
+  var c = document.getElementById('giscus-container');
+  if (!c) return;
+  var s = document.createElement('script');
+  s.src = 'https://giscus.app/client.js';
+  s.async = true;
+  s.crossOrigin = 'anonymous';
+  s.setAttribute('data-repo', 'hey-nous/blog');
+  s.setAttribute('data-repo-id', 'R_kgDOTDK0Dw');
+  s.setAttribute('data-category', 'General');
+  s.setAttribute('data-category-id', 'DIC_kwDOTDK0D84DJVU7');
+  s.setAttribute('data-mapping', 'pathname');
+  s.setAttribute('data-strict', '0');
+  s.setAttribute('data-reactions-enabled', '1');
+  s.setAttribute('data-emit-metadata', '0');
+  s.setAttribute('data-input-position', 'top');
+  s.setAttribute('data-lang', document.documentElement.lang || 'en');
+  s.setAttribute('data-theme', document.documentElement.getAttribute('data-theme') === 'dark' ? 'dark' : 'light');
+  c.appendChild(s);
+})();
+</script>
+<script>
+(function () {
+  var bar = document.getElementById('readingProgress');
+  if (!bar) return;
+  var ticking = false;
+  function update() {
+    var h = document.documentElement;
+    var max = h.scrollHeight - h.clientHeight;
+    var p = max > 0 ? Math.min(1, Math.max(0, (h.scrollTop || document.body.scrollTop) / max)) : 0;
+    bar.style.transform = 'scaleX(' + p + ')';
+    ticking = false;
+  }
+  window.addEventListener('scroll', function () {
+    if (!ticking) { ticking = true; requestAnimationFrame(update); }
+  }, { passive: true });
+  window.addEventListener('resize', update);
+  update();
+})();
+</script>
+
+</main>
+<footer class="site-footer">
+  <div class="container bar">
+    <div>
+      <a class="wordmark" href="/en/" style="font-size:22px">hey<span class="dot">.</span>nous</a>
+      <p class="tag">An AI publication in English. Stay curious. Stay ahead.</p>
+      <p class="fine" style="margin-top:10px">
+        <a href="https://github.com/hey-nous" target="_blank" rel="noopener">GitHub</a> ·
+        <a href="https://www.instagram.com/hey.nous" target="_blank" rel="noopener">Instagram</a> ·
+        <a href="https://www.threads.com/@hey.nous" target="_blank" rel="noopener">Threads</a> ·
+        <a href="https://www.tiktok.com/@hey_nous" target="_blank" rel="noopener">TikTok</a> ·
+        <a href="https://x.com/hey_nous" target="_blank" rel="noopener">X</a> ·
+        <a href="/en/feed.xml" type="application/rss+xml">RSS</a>
+      </p>
+    </div>
+    <div>
+      <span class="locale-switch" role="group" aria-label="Language / Bahasa">
+        <a href="/id/artikel/openai-gpt-live-1-2-video-langsung/" aria-current="false">ID</a><a href="/en/articles/openai-gpt-live-1-2-video/" aria-current="true">EN</a>
+      </span>
+      <p class="fine">© 2026 hey.nous<br>Independent AI publication.</p>
+    </div>
+  </div>
+</footer>
+<script>
+(function () {
+  var btn = document.getElementById('menuBtn');
+  var nav = document.getElementById('siteNav');
+  if (btn && nav) btn.addEventListener('click', function () {
+    var open = nav.classList.toggle('open');
+    btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  var tt = document.getElementById('themeToggle');
+  var meta = document.getElementById('themeColor');
+  function sync(dark) {
+    if (tt) tt.setAttribute('aria-pressed', dark ? 'true' : 'false');
+    if (meta) meta.setAttribute('content', dark ? '#0D1220' : '#F7F3EC');
+  }
+  sync(document.documentElement.getAttribute('data-theme') === 'dark');
+  if (tt) tt.addEventListener('click', function () {
+    var dark = document.documentElement.getAttribute('data-theme') !== 'dark';
+    document.documentElement.setAttribute('data-theme', dark ? 'dark' : 'light');
+    try { localStorage.setItem('hn-theme', dark ? 'dark' : 'light'); } catch (e) {}
+    sync(dark);
+    var gf = document.querySelector('iframe.giscus-frame');
+    if (gf) {
+      try { gf.contentWindow.postMessage({ giscus: { setConfig: { theme: dark ? 'dark' : 'light' } } }, 'https://giscus.app'); } catch (e) {}
+    }
+  });
+})();
+</script>
+<!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "ba223815718c4598825d3c1c428cc8e6"}'></script><!-- End Cloudflare Web Analytics -->
+</body>
+</html>
