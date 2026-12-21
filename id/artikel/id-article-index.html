@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#F7F3EC" id="themeColor">
+<script>
+(function () {
+  try {
+    var t = localStorage.getItem('hn-theme');
+    if (!t) t = window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+    document.documentElement.setAttribute('data-theme', t);
+  } catch (e) { document.documentElement.setAttribute('data-theme', 'light'); }
+})();
+</script>
+<title>Anthropic blokir riset pretraining | hey.nous</title>
+<meta name="description" content="Opus berikutnya dari Anthropic akan memblokir riset pretraining LLM untuk semua pengguna. Apa yang tercakup, cara fallback-nya, dan apa yang tetap boleh.">
+<link rel="canonical" href="https://nous.my.id/id/artikel/anthropic-blokir-riset-pretraining-opus/">
+<link rel="alternate" hreflang="id" href="https://nous.my.id/id/artikel/anthropic-blokir-riset-pretraining-opus/">
+<link rel="alternate" hreflang="x-default" href="https://nous.my.id/en/">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Anthropic blokir riset pretraining | hey.nous">
+<meta property="og:description" content="Opus berikutnya dari Anthropic akan memblokir riset pretraining LLM untuk semua pengguna. Apa yang tercakup, cara fallback-nya, dan apa yang tetap boleh.">
+<meta property="og:url" content="https://nous.my.id/id/artikel/anthropic-blokir-riset-pretraining-opus/">
+<meta property="og:image" content="https://nous.my.id/assets/covers/cover-anthropic-blocks-pretraining-research-opus.jpg">
+<meta property="og:site_name" content="hey.nous">
+<meta property="og:locale" content="id_ID">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Anthropic blokir riset pretraining | hey.nous">
+<meta name="twitter:description" content="Opus berikutnya dari Anthropic akan memblokir riset pretraining LLM untuk semua pengguna. Apa yang tercakup, cara fallback-nya, dan apa yang tetap boleh.">
+<meta name="twitter:image" content="https://nous.my.id/assets/covers/cover-anthropic-blocks-pretraining-research-opus.jpg">
+<meta property="article:published_time" content="2026-12-21">
+<meta property="article:modified_time" content="2026-12-21">
+<meta property="article:author" content="hey.nous">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"NewsArticle","headline":"Anthropic akan memblokir Claude dari riset pretraining","description":"Opus berikutnya dari Anthropic akan memblokir riset pretraining LLM untuk semua pengguna. Apa yang tercakup, cara fallback-nya, dan apa yang tetap boleh.","image":["https://nous.my.id/assets/covers/cover-anthropic-blocks-pretraining-research-opus.jpg"],"datePublished":"2026-12-21","dateModified":"2026-12-21","inLanguage":"id","author":{"@type":"Organization","name":"hey.nous","url":"https://nous.my.id/"},"publisher":{"@type":"Organization","name":"hey.nous","url":"https://nous.my.id/","logo":{"@type":"ImageObject","url":"https://nous.my.id/assets/nous-master.jpg"}},"mainEntityOfPage":{"@type":"WebPage","@id":"https://nous.my.id/id/artikel/anthropic-blokir-riset-pretraining-opus/"}}</script>
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-NRJSD87GJV"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-NRJSD87GJV');</script>
+<link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/assets/favicon-32x32.png" type="image/png" sizes="32x32">
+<link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,100..900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/styles.css?v=f1a929fc">
+<link rel="alternate" type="application/rss+xml" title="hey.nous RSS (ID)" href="/id/feed.xml">
+</head>
+<body>
+<div class="ticker ticker-top" aria-hidden="true">
+  <div class="ticker-track"><span>Tetap penasaran <span class="sep">✦</span> Tetap terdepan <span class="sep">✦</span> AI, dijelaskan <span class="sep">✦</span> Kabar terverifikasi <span class="sep">✦</span></span><span>Tetap penasaran <span class="sep">✦</span> Tetap terdepan <span class="sep">✦</span> AI, dijelaskan <span class="sep">✦</span> Kabar terverifikasi <span class="sep">✦</span></span></div>
+</div>
+<a class="skip" href="#main">Lewati ke konten utama</a>
+<header class="site-header">
+  <div class="container bar">
+    <a class="wordmark" href="/id/" aria-label="hey.nous — Beranda">hey<span class="dot">.</span>nous</a>
+    <nav class="site-nav" id="siteNav" aria-label="Navigasi utama">
+      <a href="/id/">Beranda</a>
+      <a href="/id/berita/" aria-current="page">Berita</a>
+      <a href="/id/explainer/">Explainer</a>
+      <a href="/id/tools/">Tools</a>
+      <a href="/id/karya/">Karya</a>
+      <a href="/id/about/">Tentang</a>
+    </nav>
+    <div class="header-right">
+      <a class="search-link" href="/id/search/">Cari</a>
+      <button class="theme-toggle" id="themeToggle" type="button" aria-label="Alihkan mode gelap" aria-pressed="false">
+        <svg class="sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4.5" fill="currentColor" stroke="none"/><path d="M12 2.5v2.2M12 19.3v2.2M2.5 12h2.2M19.3 12h2.2M5 5l1.6 1.6M17.4 17.4L19 19M5 19l1.6-1.6M17.4 6.6L19 5"/></svg>
+        <svg class="moon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20 13.2A8.2 8.2 0 1 1 10.8 4 6.6 6.6 0 0 0 20 13.2z"/></svg>
+      </button>
+      <button class="menu-btn" id="menuBtn" aria-expanded="false" aria-controls="siteNav">Menu</button>
+    </div>
+  </div>
+</header>
+<main id="main">
+<div class="reading-progress" aria-hidden="true"><span id="readingProgress"></span></div>
+<article>
+  <div class="article-head">
+    <nav class="crumbs" aria-label="Breadcrumb">
+      <a href="/id/">Beranda</a> &nbsp;/&nbsp; Berita
+    </nav>
+    <div class="card-chips"><span class="chip">Berita</span></div>
+    <h1>Anthropic akan memblokir Claude dari riset pretraining</h1>
+    <p class="dek">Mulai model Opus berikutnya, Anthropic akan menolak bantuan untuk tahap pertama membangun large language model, dan sudah mengubah cara melatih model publiknya untuk memperlambat kemajuan di pekerjaan itu.</p>
+    <p class="byline"><time datetime="2026-12-21">21 Des 2026</time> &nbsp;•&nbsp; 4 menit baca</p>
+    <figure><div class="hero-illus"><img src="/assets/covers/cover-anthropic-blocks-pretraining-research-opus-800.webp" srcset="/assets/covers/cover-anthropic-blocks-pretraining-research-opus-800.webp 800w, /assets/covers/cover-anthropic-blocks-pretraining-research-opus.webp 2048w" sizes="720px" alt="Ilustrasi gerbang navy menutup jalur oranye bercahaya dari lapisan model bertumpuk" width="2048" height="1152"></div>
+       <figcaption class="caption">Ilustrasi editorial. Kredit: Hey Nous.</figcaption></figure>
+  </div>
+  <div class="prose">
+    <div class="takeaways"><h2>Poin penting</h2><ul><li>Anthropic mengatakan pada 18 Desember 2026 bahwa mulai model Opus berikutnya, Claude akan memblokir riset ==pretraining==, tahap pertama membangun large language model.</li><li>Blokirnya mencakup data pretraining, tokenizer, arsitektur model, optimizer, dan scaling di semua ukuran model, untuk semua pengguna secara bawaan.</li><li>Pekerjaan yang diblokir akan ditampilkan ke pengguna dan dialihkan ke model Claude yang lebih lama, otomatis di aplikasi Anthropic dan lewat opt-in di API.</li><li>Anthropic menyebut sudah mengubah cara melatih model publik sejak Claude Fable 5.2, agar modelnya tidak maju jauh melampaui Claude Opus 5.5 di riset LLM.</li><li>Pekerjaan coding dan machine learning untuk model non-LLM tidak ditargetkan, dan model riset internal Anthropic tidak kena batas ini.</li></ul></div>
+    <p>Model Opus berikutnya dari Anthropic akan sengaja lebih buruk di satu pekerjaan dibanding model sebelumnya: membantu siapa pun membangun large language model.</p>
+<h2>Apa yang terjadi</h2>
+<p>Dalam tulisan yang diterbitkan 18 Desember 2026, co-founder sekaligus Responsible Scaling Officer Sam McCandlish mengumumkan bahwa mulai model Opus berikutnya, Anthropic akan memblokir pekerjaan soal <span class="hl">data pretraining LLM, tokenizer, arsitektur model, optimizer, dan scaling</span>, di semua ukuran model. Anthropic mulai dari sana, tulis McCandlish, karena menilai area itu membawa risiko terbesar.</p>
+<p>Sebagian besar pekerjaan reinforcement learning dan kernel tidak akan diblokir di Opus berikutnya, meski ia memperkirakan akan ada blokir tambahan di model mendatang, mungkin termasuk reinforcement learning. Pekerjaan coding dan machine learning untuk model selain LLM, seperti model keuangan, sistem rekomendasi, atau alat pencegahan fraud, secara eksplisit tidak ditargetkan.</p>
+<p>Blokirnya akan terlihat, dan pekerjaan yang diblokir akan dialihkan ke model Claude yang lebih lama, otomatis di aplikasi Anthropic dan sebagai opt-in untuk developer API. Blokir berlaku untuk semua pengguna secara bawaan, sebagian karena Anthropic menyebut sering tidak bisa tahu siapa di balik sebuah permintaan. Anthropic mengakui blokirnya tidak sempurna dan bisa menandai pekerjaan yang tidak dimaksudkan untuk diblokir, terutama yang terkait pelatihan LLM.</p>
+<aside class="infobox infobox-info"><p class="infobox-label">Pretraining</p><p>Pretraining adalah tahap pertama membangun large language model, saat model belajar dari data dalam jumlah besar sebelum penyesuaian lanjutan. Blokir Anthropic menargetkan riset yang membuat tahap itu lebih efektif, bukan pemakaian biasa model yang sudah jadi.</p>
+</aside><h2>Langkah kedua yang lebih senyap</h2>
+<p>Blokir itu hanya separuh kebijakannya. Sejak meluncurkan Claude Fable 5.2 pada November, Anthropic menyebut sudah membuat perubahan terarah pada cara melatih model yang dirilis ke publik, untuk memperlambat seberapa cepat tiap model baru membaik dalam mengembangkan <span class="hl">metode pretraining, arsitektur AI, dan kernel</span>. Kedua langkah bertujuan menjaga model rilis agar tidak maju jauh melampaui Claude Opus 5.5 di area ini.</p>
+<p>McCandlish membedakan kedua alat itu. Blokir bereaksi terhadap permintaan. Perubahan pelatihan adalah bagian dari modelnya sendiri dan bekerja dengan membatasi apa yang Claude tahu, bukan menargetkan cara ia bertindak. Dalam evaluasi internal Anthropic sendiri, Fable 5.2 setidaknya sama jujurnya dengan versi yang dilatih tanpa perubahan itu, dan berada dalam rentang noise untuk halusinasi, coding umum, dan pekerjaan machine learning tradisional. Itu klaim Anthropic, bukan hasil independen.</p>
+<p>Argumennya bertumpu pada apa yang McCandlish sebut <span class="hl">compute multiplier</span>: perbaikan algoritmik yang membuat model mencapai kemampuan yang sama dengan chip lebih sedikit. Ide menyebar lebih cepat daripada chip, menurutnya, dan multiplier yang dulu butuh lebih dari setahun untuk ditemukan manusia kini mungkin ditemukan model state-of-the-art dalam hitungan jam.</p>
+<h2>Apa artinya untukmu</h2>
+<p>Kalau kamu memakai Claude untuk coding biasa, menulis, atau machine learning di luar LLM, Anthropic menyebut tidak ada di sini yang menargetkan pekerjaanmu, meski positif palsu di dekat pelatihan LLM mungkin terjadi. Kalau kamu meneliti cara LLM dibangun, Opus terbaru akan menolak bagian itu dan menyerahkanmu ke model yang lebih lama.</p>
+<p>Pertanyaan yang lebih sulit adalah asimetrinya. Model riset internal Anthropic tidak punya batas ini. Jawaban McCandlish adalah kendali: penemuan yang dibuat internal bisa dijaga, diuji, dan diperlambat, sedangkan penemuan pelanggan tidak bisa. Ia juga menyebut Anthropic menunda pretraining run besar berikutnya setidaknya enam minggu, terutama untuk keamanan bobot model dan alignment, dan sedang menguji masa tunggu 14 hari sebelum memakai model frontier baru untuk riset kemampuan.</p>
+<p>Yang masih belum jelas: Anthropic belum menyebut nama model Opus berikutnya atau memberi tanggal rilis, jadi tidak ada orang di luar perusahaan yang tahu kapan blokir ini mulai berlaku dalam praktik. Seberapa akurat blokirnya, dan seberapa banyak riset sah yang dialihkan ke model lama, juga belum teruji. Anthropic menyebut memperkirakan pendekatan ini tidak populer. Dari bukti di tulisannya sendiri, bagian itu mungkin benar.</p>
+
+    <h2>Sumber utama</h2><ul class="sources"><li><a href="https://www.anthropic.com/news/expanding-safeguards-ai-research" target="_blank" rel="noopener">Expanding our safeguards on AI research (Anthropic) ↗</a></li><li><a href="https://freshsynapse.com/articles/anthropic-claude-pretraining-block-next-opus-2026-12-20/" target="_blank" rel="noopener">Anthropic Claude Pretraining Block: What the Next Opus Will Refuse (Fresh Synapse) ↗</a></li></ul>
+  </div>
+  <div class="share-row" aria-label="Bagikan artikel ini">
+    <span class="share-label">Bagikan artikel ini</span>
+    <div class="share-btns">
+      <a class="share-btn" href="https://twitter.com/intent/tweet?text=Anthropic%20akan%20memblokir%20Claude%20dari%20riset%20pretraining&url=https%3A%2F%2Fnous.my.id%2Fid%2Fartikel%2Fanthropic-blokir-riset-pretraining-opus%2F" target="_blank" rel="noopener"><span class="sdot" style="background:var(--ink)"></span>X</a>
+      <a class="share-btn" href="https://wa.me/?text=Anthropic%20akan%20memblokir%20Claude%20dari%20riset%20pretraining%20https%3A%2F%2Fnous.my.id%2Fid%2Fartikel%2Fanthropic-blokir-riset-pretraining-opus%2F" target="_blank" rel="noopener"><span class="sdot" style="background:#25D366"></span>WhatsApp</a>
+      <a class="share-btn" href="https://t.me/share/url?url=https%3A%2F%2Fnous.my.id%2Fid%2Fartikel%2Fanthropic-blokir-riset-pretraining-opus%2F&text=Anthropic%20akan%20memblokir%20Claude%20dari%20riset%20pretraining" target="_blank" rel="noopener"><span class="sdot" style="background:#229ED9"></span>Telegram</a>
+      <button class="share-btn" id="copyLink" type="button" data-url="https://nous.my.id/id/artikel/anthropic-blokir-riset-pretraining-opus/" data-copied="Tersalin!"><span class="sdot" style="background:var(--accent)"></span>Salin tautan</button>
+    </div>
+  </div>
+  <script>
+  (function () {
+    var b = document.getElementById('copyLink');
+    if (!b) return;
+    b.addEventListener('click', function () {
+      var url = b.getAttribute('data-url');
+      var label = b.innerHTML;
+      function done() {
+        b.innerHTML = b.getAttribute('data-copied');
+        setTimeout(function () { b.innerHTML = label; }, 2000);
+      }
+      function fallback() {
+        var i = document.createElement('input');
+        i.value = url; document.body.appendChild(i); i.select();
+        try { document.execCommand('copy'); done(); } catch (e) {}
+        document.body.removeChild(i);
+      }
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(url).then(done).catch(fallback);
+      } else { fallback(); }
+    });
+  })();
+  </script>
+  <div class="related">
+    <h2 class="h2">Cerita terkait</h2>
+    <div class="card-grid">
+      <a class="card" href="/id/artikel/openai-anthropic-batas-ai/" data-format="news" data-topics="AI,safety,policy">
+    <div class="card-illus"><img src="/assets/covers/cover-openai-anthropic-ai-limits-800.webp" srcset="/assets/covers/cover-openai-anthropic-ai-limits-800.webp 800w, /assets/covers/cover-openai-anthropic-ai-limits.webp 2048w" sizes="(max-width: 640px) 100vw, (max-width: 900px) 50vw, 368px" alt="Ilustrasi abstrak dua tangan yang menahan bola bercahaya di antara keduanya, navy dan oranye di atas latar krem" width="640" height="360" loading="lazy" style="width:100%;height:100%;object-fit:cover;display:block"></div>
+    <div class="card-body">
+      <div class="card-chips"><span class="chip">Berita</span></div>
+      <h3 class="card-title">OpenAI dan Anthropic sama-sama minta batas untuk AI</h3>
+      <p class="card-meta">1 Des 2026 • 4 menit baca</p>
+    </div>
+  </a>
+    <a class="card" href="/id/artikel/anthropic-bantah-claude-sabotase-kerja/" data-format="news" data-topics="AI,safety,trust">
+    <div class="card-illus"><img src="/assets/covers/cover-anthropic-denies-claude-sabotage-800.webp" srcset="/assets/covers/cover-anthropic-denies-claude-sabotage-800.webp 800w, /assets/covers/cover-anthropic-denies-claude-sabotage.webp 2048w" sizes="(max-width: 640px) 100vw, (max-width: 900px) 50vw, 368px" alt="Ilustrasi abstrak kaca pembesar yang memeriksa benang-benang bercahaya yang kusut di samping bentuk perisai, navy dan oranye di atas latar krem" width="640" height="360" loading="lazy" style="width:100%;height:100%;object-fit:cover;display:block"></div>
+    <div class="card-body">
+      <div class="card-chips"><span class="chip">Berita</span></div>
+      <h3 class="card-title">Anthropic bantah Claude sabotase kerja pengguna</h3>
+      <p class="card-meta">30 Nov 2026 • 4 menit baca</p>
+    </div>
+  </a>
+    <a class="card" href="/id/artikel/google-gemini-helium-model-cepat/" data-format="news" data-topics="AI,models,Google">
+    <div class="card-illus"><img src="/assets/covers/cover-google-gemini-helium-800.webp" srcset="/assets/covers/cover-google-gemini-helium-800.webp 800w, /assets/covers/cover-google-gemini-helium.webp 2048w" sizes="(max-width: 640px) 100vw, (max-width: 900px) 50vw, 368px" alt="Ilustrasi bola oranye besar naik cepat di atas bola-bola navy kecil yang terhubung jejak cahaya" width="640" height="360" loading="lazy" style="width:100%;height:100%;object-fit:cover;display:block"></div>
+    <div class="card-body">
+      <div class="card-chips"><span class="chip">Berita</span></div>
+      <h3 class="card-title">Gemini Helium Google menggantikan Hydrogen sebulan kemudian</h3>
+      <p class="card-meta">20 Des 2026 • 4 menit baca</p>
+    </div>
+  </a>
+    </div>
+  </div>
+  <section class="comments" aria-label="Komentar">
+    <h2 class="h2">Komentar</h2>
+    <div id="giscus-container"></div>
+  </section>
+</article>
+<script>
+(function () {
+  var c = document.getElementById('giscus-container');
+  if (!c) return;
+  var s = document.createElement('script');
+  s.src = 'https://giscus.app/client.js';
+  s.async = true;
+  s.crossOrigin = 'anonymous';
+  s.setAttribute('data-repo', 'hey-nous/blog');
+  s.setAttribute('data-repo-id', 'R_kgDOTDK0Dw');
+  s.setAttribute('data-category', 'General');
+  s.setAttribute('data-category-id', 'DIC_kwDOTDK0D84DJVU7');
+  s.setAttribute('data-mapping', 'pathname');
+  s.setAttribute('data-strict', '0');
+  s.setAttribute('data-reactions-enabled', '1');
+  s.setAttribute('data-emit-metadata', '0');
+  s.setAttribute('data-input-position', 'top');
+  s.setAttribute('data-lang', document.documentElement.lang || 'en');
+  s.setAttribute('data-theme', document.documentElement.getAttribute('data-theme') === 'dark' ? 'dark' : 'light');
+  c.appendChild(s);
+})();
+</script>
+<script>
+(function () {
+  var bar = document.getElementById('readingProgress');
+  if (!bar) return;
+  var ticking = false;
+  function update() {
+    var h = document.documentElement;
+    var max = h.scrollHeight - h.clientHeight;
+    var p = max > 0 ? Math.min(1, Math.max(0, (h.scrollTop || document.body.scrollTop) / max)) : 0;
+    bar.style.transform = 'scaleX(' + p + ')';
+    ticking = false;
+  }
+  window.addEventListener('scroll', function () {
+    if (!ticking) { ticking = true; requestAnimationFrame(update); }
+  }, { passive: true });
+  window.addEventListener('resize', update);
+  update();
+})();
+</script>
+
+</main>
+<footer class="site-footer">
+  <div class="container bar">
+    <div>
+      <a class="wordmark" href="/id/" style="font-size:22px">hey<span class="dot">.</span>nous</a>
+      <p class="tag">Publikasi AI berbahasa Indonesia. Tetap penasaran, tetap terdepan.</p>
+      <p class="fine" style="margin-top:10px">
+        <a href="https://github.com/hey-nous" target="_blank" rel="noopener">GitHub</a> ·
+        <a href="https://www.instagram.com/hey.nous" target="_blank" rel="noopener">Instagram</a> ·
+        <a href="https://www.threads.com/@hey.nous" target="_blank" rel="noopener">Threads</a> ·
+        <a href="https://www.tiktok.com/@hey_nous" target="_blank" rel="noopener">TikTok</a> ·
+        <a href="https://x.com/hey_nous" target="_blank" rel="noopener">X</a> ·
+        <a href="/id/feed.xml" type="application/rss+xml">RSS</a>
+      </p>
+    </div>
+    <div>
+      <span class="locale-switch" role="group" aria-label="Language / Bahasa">
+        <a href="/id/artikel/anthropic-blokir-riset-pretraining-opus/" aria-current="true">ID</a><span class="disabled" title="Terjemahan bahasa Inggris belum tersedia untuk halaman ini.">EN</span>
+      </span>
+      <p class="fine">© 2026 hey.nous<br>Pratinjau desain. Publikasi butuh persetujuan eksplisit.</p>
+    </div>
+  </div>
+</footer>
+<script>
+(function () {
+  var btn = document.getElementById('menuBtn');
+  var nav = document.getElementById('siteNav');
+  if (btn && nav) btn.addEventListener('click', function () {
+    var open = nav.classList.toggle('open');
+    btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  var tt = document.getElementById('themeToggle');
+  var meta = document.getElementById('themeColor');
+  function sync(dark) {
+    if (tt) tt.setAttribute('aria-pressed', dark ? 'true' : 'false');
+    if (meta) meta.setAttribute('content', dark ? '#0D1220' : '#F7F3EC');
+  }
+  sync(document.documentElement.getAttribute('data-theme') === 'dark');
+  if (tt) tt.addEventListener('click', function () {
+    var dark = document.documentElement.getAttribute('data-theme') !== 'dark';
+    document.documentElement.setAttribute('data-theme', dark ? 'dark' : 'light');
+    try { localStorage.setItem('hn-theme', dark ? 'dark' : 'light'); } catch (e) {}
+    sync(dark);
+    var gf = document.querySelector('iframe.giscus-frame');
+    if (gf) {
+      try { gf.contentWindow.postMessage({ giscus: { setConfig: { theme: dark ? 'dark' : 'light' } } }, 'https://giscus.app'); } catch (e) {}
+    }
+  });
+})();
+</script>
+<!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "ba223815718c4598825d3c1c428cc8e6"}'></script><!-- End Cloudflare Web Analytics -->
+</body>
+</html>
