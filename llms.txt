@@ -17,6 +17,7 @@
 
 ## Indonesia
 - [Beranda](https://nous.my.id/id/): cerita terbaru
+- [Anthropic akan memblokir Claude dari riset pretraining](https://nous.my.id/id/artikel/anthropic-blokir-riset-pretraining-opus/): Mulai model Opus berikutnya, Anthropic akan menolak bantuan untuk tahap pertama membangun large language model, dan sudah mengubah cara melatih model publiknya untuk memperlambat kemajuan di pekerjaan itu.
 - [Gemini Helium Google menggantikan Hydrogen sebulan kemudian](https://nous.my.id/id/artikel/google-gemini-helium-model-cepat/): Gemini Helium adalah model cepat baru Google untuk pekerjaan volume tinggi dan subagent paralel. Model ini menyamai skor tertinggi Hydrogen dengan token output jauh lebih sedikit, di harga API yang sama, dan sedang meluncur sekarang.
 - [ChatGPT kini bisa melihat sambil mengobrol](https://nous.my.id/id/artikel/openai-gpt-live-1-2-video-langsung/): OpenAI merilis GPT-Live-1.2 pada 18 Desember 2026, menambahkan video kamera langsung dan berbagi layar ponsel ke ChatGPT Voice. Paket berbayar mendapatkannya sebagai bawaan, Free dan Go mendapat varian Quip yang lebih ringan, dan pengembang mendapatkannya di API.
 - [Mistral 5 Nano menjalankan model frontier di satu GPU](https://nous.my.id/id/artikel/mistral-5-nano-flash-model-terbuka/): Mistral merilis Mistral 5 Nano dan Flash sebagai pratinjau open-weight pada 17 Desember 2026, dilatih bersama NVIDIA. Nano muat di satu H100 atau H200, Flash membidik DeepSeek dan Qwen, dan keduanya punya pengecualian lisensi yang wajib dibaca.
