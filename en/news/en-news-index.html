@@ -1,0 +1,754 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#F7F3EC" id="themeColor">
+<script>
+(function () {
+  try {
+    var t = localStorage.getItem('hn-theme');
+    if (!t) t = window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+    document.documentElement.setAttribute('data-theme', t);
+  } catch (e) { document.documentElement.setAttribute('data-theme', 'light'); }
+})();
+</script>
+<title>AI news: daily updates on research and industry | hey.nous</title>
+<meta name="description" content="Daily AI news, research, and industry. Verified against primary sources.">
+<link rel="canonical" href="https://nous.my.id/en/news/">
+<link rel="alternate" hreflang="en" href="https://nous.my.id/en/news/">
+<link rel="alternate" hreflang="id" href="https://nous.my.id/id/berita/">
+<link rel="alternate" hreflang="x-default" href="https://nous.my.id/en/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="AI news: daily updates on research and industry | hey.nous">
+<meta property="og:description" content="Daily AI news, research, and industry. Verified against primary sources.">
+<meta property="og:url" content="https://nous.my.id/en/news/">
+<meta property="og:image" content="https://nous.my.id/assets/nous-master.jpg">
+<meta property="og:site_name" content="hey.nous">
+<meta property="og:locale" content="en_US">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="AI news: daily updates on research and industry | hey.nous">
+<meta name="twitter:description" content="Daily AI news, research, and industry. Verified against primary sources.">
+<meta name="twitter:image" content="https://nous.my.id/assets/nous-master.jpg">
+<script type="application/ld+json">{"@context":"https://schema.org","url":"https://nous.my.id/en/news/","inLanguage":"en","name":"AI News","@type":"CollectionPage","description":"Daily AI news, research, and industry. Verified against primary sources."}</script>
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-NRJSD87GJV"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-NRJSD87GJV');</script>
+<link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/assets/favicon-32x32.png" type="image/png" sizes="32x32">
+<link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,100..900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/styles.css?v=f1a929fc">
+<link rel="alternate" type="application/rss+xml" title="hey.nous RSS (EN)" href="/en/feed.xml">
+</head>
+<body>
+<div class="ticker ticker-top" aria-hidden="true">
+  <div class="ticker-track"><span>Stay curious <span class="sep">✦</span> Stay ahead <span class="sep">✦</span> AI, explained <span class="sep">✦</span> Verified news <span class="sep">✦</span></span><span>Stay curious <span class="sep">✦</span> Stay ahead <span class="sep">✦</span> AI, explained <span class="sep">✦</span> Verified news <span class="sep">✦</span></span></div>
+</div>
+<a class="skip" href="#main">Skip to main content</a>
+<header class="site-header">
+  <div class="container bar">
+    <a class="wordmark" href="/en/" aria-label="hey.nous — Home">hey<span class="dot">.</span>nous</a>
+    <nav class="site-nav" id="siteNav" aria-label="Main navigation">
+      <a href="/en/">Home</a>
+      <a href="/en/news/" aria-current="page">News</a>
+      <a href="/en/explainers/">Explainers</a>
+      <a href="/en/tools/">Tools</a>
+      <a href="/en/works/">Works</a>
+      <a href="/en/about/">About</a>
+    </nav>
+    <div class="header-right">
+      <a class="search-link" href="/en/search/">Search</a>
+      <button class="theme-toggle" id="themeToggle" type="button" aria-label="Toggle dark mode" aria-pressed="false">
+        <svg class="sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4.5" fill="currentColor" stroke="none"/><path d="M12 2.5v2.2M12 19.3v2.2M2.5 12h2.2M19.3 12h2.2M5 5l1.6 1.6M17.4 17.4L19 19M5 19l1.6-1.6M17.4 6.6L19 5"/></svg>
+        <svg class="moon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20 13.2A8.2 8.2 0 1 1 10.8 4 6.6 6.6 0 0 0 20 13.2z"/></svg>
+      </button>
+      <button class="menu-btn" id="menuBtn" aria-expanded="false" aria-controls="siteNav">Menu</button>
+    </div>
+  </div>
+</header>
+<main id="main">
+<div class="container">
+  <div class="archive-head">
+    <span class="chip">AI News</span>
+    <h1 style="margin-top:20px">AI News</h1>
+    <p>Daily AI news, research, and industry. Verified against primary sources.</p>
+  </div>
+  <div class="filters" role="group" aria-label="Filters">
+    <button class="filter" data-kind="format" data-value="all" aria-pressed="true">All</button>
+    <button class="filter" data-kind="format" data-value="news" aria-pressed="false">News</button>
+    <button class="filter" data-kind="format" data-value="research" aria-pressed="false">Research</button>
+    <button class="filter" data-kind="format" data-value="industry" aria-pressed="false">Industry</button>
+    <button class="filter" data-kind="topic" data-value="AI" aria-pressed="false">#AI</button>
+    <button class="filter" data-kind="topic" data-value="Anthropic" aria-pressed="false">#Anthropic</button>
+    <button class="filter" data-kind="topic" data-value="Apple" aria-pressed="false">#Apple</button>
+    <button class="filter" data-kind="topic" data-value="ChatGPT" aria-pressed="false">#ChatGPT</button>
+    <button class="filter" data-kind="topic" data-value="Claude" aria-pressed="false">#Claude</button>
+    <button class="filter" data-kind="topic" data-value="DeepSeek" aria-pressed="false">#DeepSeek</button>
+    <button class="filter" data-kind="topic" data-value="Google" aria-pressed="false">#Google</button>
+    <button class="filter" data-kind="topic" data-value="IPO" aria-pressed="false">#IPO</button>
+    <button class="filter" data-kind="topic" data-value="India" aria-pressed="false">#India</button>
+    <button class="filter" data-kind="topic" data-value="Meta" aria-pressed="false">#Meta</button>
+    <button class="filter" data-kind="topic" data-value="Mistral" aria-pressed="false">#Mistral</button>
+    <button class="filter" data-kind="topic" data-value="Moonshot" aria-pressed="false">#Moonshot</button>
+    <button class="filter" data-kind="topic" data-value="Nvidia" aria-pressed="false">#Nvidia</button>
+    <button class="filter" data-kind="topic" data-value="OpenAI" aria-pressed="false">#OpenAI</button>
+    <button class="filter" data-kind="topic" data-value="Signal" aria-pressed="false">#Signal</button>
+    <button class="filter" data-kind="topic" data-value="Tencent" aria-pressed="false">#Tencent</button>
+    <button class="filter" data-kind="topic" data-value="WhatsApp" aria-pressed="false">#WhatsApp</button>
+    <button class="filter" data-kind="topic" data-value="agents" aria-pressed="false">#agents</button>
+    <button class="filter" data-kind="topic" data-value="assistants" aria-pressed="false">#assistants</button>
+    <button class="filter" data-kind="topic" data-value="automotive" aria-pressed="false">#automotive</button>
+    <button class="filter" data-kind="topic" data-value="autonomous vehicles" aria-pressed="false">#autonomous vehicles</button>
+    <button class="filter" data-kind="topic" data-value="benchmarks" aria-pressed="false">#benchmarks</button>
+    <button class="filter" data-kind="topic" data-value="biosecurity" aria-pressed="false">#biosecurity</button>
+    <button class="filter" data-kind="topic" data-value="business" aria-pressed="false">#business</button>
+    <button class="filter" data-kind="topic" data-value="chips" aria-pressed="false">#chips</button>
+    <button class="filter" data-kind="topic" data-value="cloud" aria-pressed="false">#cloud</button>
+    <button class="filter" data-kind="topic" data-value="coding" aria-pressed="false">#coding</button>
+    <button class="filter" data-kind="topic" data-value="creativity" aria-pressed="false">#creativity</button>
+    <button class="filter" data-kind="topic" data-value="cryptography" aria-pressed="false">#cryptography</button>
+    <button class="filter" data-kind="topic" data-value="cybersecurity" aria-pressed="false">#cybersecurity</button>
+    <button class="filter" data-kind="topic" data-value="desktop" aria-pressed="false">#desktop</button>
+    <button class="filter" data-kind="topic" data-value="engineering" aria-pressed="false">#engineering</button>
+    <button class="filter" data-kind="topic" data-value="enterprise" aria-pressed="false">#enterprise</button>
+    <button class="filter" data-kind="topic" data-value="government" aria-pressed="false">#government</button>
+    <button class="filter" data-kind="topic" data-value="hardware" aria-pressed="false">#hardware</button>
+    <button class="filter" data-kind="topic" data-value="image generation" aria-pressed="false">#image generation</button>
+    <button class="filter" data-kind="topic" data-value="infrastructure" aria-pressed="false">#infrastructure</button>
+    <button class="filter" data-kind="topic" data-value="laptops" aria-pressed="false">#laptops</button>
+    <button class="filter" data-kind="topic" data-value="law" aria-pressed="false">#law</button>
+    <button class="filter" data-kind="topic" data-value="math" aria-pressed="false">#math</button>
+    <button class="filter" data-kind="topic" data-value="mathematics" aria-pressed="false">#mathematics</button>
+    <button class="filter" data-kind="topic" data-value="models" aria-pressed="false">#models</button>
+    <button class="filter" data-kind="topic" data-value="music" aria-pressed="false">#music</button>
+    <button class="filter" data-kind="topic" data-value="open weights" aria-pressed="false">#open weights</button>
+    <button class="filter" data-kind="topic" data-value="open-source" aria-pressed="false">#open-source</button>
+    <button class="filter" data-kind="topic" data-value="payments" aria-pressed="false">#payments</button>
+    <button class="filter" data-kind="topic" data-value="policy" aria-pressed="false">#policy</button>
+    <button class="filter" data-kind="topic" data-value="privacy" aria-pressed="false">#privacy</button>
+    <button class="filter" data-kind="topic" data-value="reliability" aria-pressed="false">#reliability</button>
+    <button class="filter" data-kind="topic" data-value="research" aria-pressed="false">#research</button>
+    <button class="filter" data-kind="topic" data-value="robotics" aria-pressed="false">#robotics</button>
+    <button class="filter" data-kind="topic" data-value="safety" aria-pressed="false">#safety</button>
+    <button class="filter" data-kind="topic" data-value="security" aria-pressed="false">#security</button>
+    <button class="filter" data-kind="topic" data-value="smartphones" aria-pressed="false">#smartphones</button>
+    <button class="filter" data-kind="topic" data-value="standards" aria-pressed="false">#standards</button>
+    <button class="filter" data-kind="topic" data-value="translation" aria-pressed="false">#translation</button>
+    <button class="filter" data-kind="topic" data-value="trust" aria-pressed="false">#trust</button>
+    <button class="filter" data-kind="topic" data-value="video" aria-pressed="false">#video</button>
+    <button class="filter" data-kind="topic" data-value="voice" aria-pressed="false">#voice</button>
+    <button class="filter" data-kind="topic" data-value="web" aria-pressed="false">#web</button>
+  </div>
+  <div class="card-grid" id="archiveGrid" style="margin-top:8px">
+    <a class="card" href="/en/articles/anthropic-blocks-pretraining-research-opus/" data-format="news" data-topics="AI,Anthropic,safety">
+    <div class="card-illus"><img src="/assets/covers/cover-anthropic-blocks-pretraining-research-opus-800.webp" srcset="/assets/covers/cover-anthropic-blocks-pretraining-research-opus-800.webp 800w, /assets/covers/cover-anthropic-blocks-pretraining-research-opus.webp 2048w" sizes="(max-width: 640px) 100vw, (max-width: 900px) 50vw, 368px" alt="Illustration of a navy gate closing across a glowing orange path of stacked model layers" width="640" height="360" loading="lazy" style="width:100%;height:100%;object-fit:cover;display:block"></div>
+    <div class="card-body">
+      <div class="card-chips"><span class="chip">News</span></div>
+      <h3 class="card-title">Anthropic will block Claude from pretraining research</h3>
+      <p class="card-meta">21 Dec 2026 • 4 min read</p>
+    </div>
+  </a>
+    <a class="card" href="/en/articles/google-gemini-helium/" data-format="news" data-topics="AI,models,Google">
+    <div class="card-illus"><img src="/assets/covers/cover-google-gemini-helium-800.webp" srcset="/assets/covers/cover-google-gemini-helium-800.webp 800w, /assets/covers/cover-google-gemini-helium.webp 2048w" sizes="(max-width: 640px) 100vw, (max-width: 900px) 50vw, 368px" alt="Illustration of a large orange sphere rising fast above smaller navy spheres linked by light trails" width="640" height="360" loading="lazy" style="width:100%;height:100%;object-fit:cover;display:block"></div>
+    <div class="card-body">
+      <div class="card-chips"><span class="chip">News</span></div>
+      <h3 class="card-title">Google&#39;s Gemini Helium replaces Hydrogen after a month</h3>
+      <p class="card-meta">20 Dec 2026 • 4 min read</p>
+    </div>
+  </a>
+    <a class="card" href="/en/articles/openai-gpt-live-1-2-video/" data-format="news" data-topics="AI,voice,models,OpenAI">
+    <div class="card-illus"><img src="/assets/covers/cover-openai-gpt-live-1-2-video-800.webp" srcset="/assets/covers/cover-openai-gpt-live-1-2-video-800.webp 800w, /assets/covers/cover-openai-gpt-live-1-2-video.webp 2048w" sizes="(max-width: 640px) 100vw, (max-width: 900px) 50vw, 368px" alt="Illustration of a phone camera eye and sound waves merging into one glowing orb" width="640" height="360" loading="lazy" style="width:100%;height:100%;object-fit:cover;display:block"></div>
+    <div class="card-body">
+      <div class="card-chips"><span class="chip">News</span></div>
+      <h3 class="card-title">ChatGPT can now see while it talks to you</h3>
+      <p class="card-meta">19 Dec 2026 • 4 min read</p>
+    </div>
+  </a>
+    <a class="card" href="/en/articles/mistral-5-nano-flash-open-weights/" data-format="news" data-topics="AI,models,open weights,Mistral">
+    <div class="card-illus"><img src="/assets/covers/cover-mistral-5-nano-flash-open-weights-800.webp" srcset="/assets/covers/cover-mistral-5-nano-flash-open-weights-800.webp 800w, /assets/covers/cover-mistral-5-nano-flash-open-weights.webp 2048w" sizes="(max-width: 640px) 100vw, (max-width: 900px) 50vw, 368px" alt="Illustration of a small glowing model core sitting on a single GPU chip beside a much larger stacked model" width="640" height="360" loading="lazy" style="width:100%;height:100%;object-fit:cover;display:block"></div>
+    <div class="card-body">
+      <div class="card-chips"><span class="chip">News</span></div>
+      <h3 class="card-title">Mistral 5 Nano runs a frontier model on one GPU</h3>
+      <p class="card-meta">18 Dec 2026 • 4 min read</p>
+    </div>
+  </a>
+    <a class="card" href="/en/articles/google-lyria-4-music-editing/" data-format="news" data-topics="AI,models,music,Google">
+    <div class="card-illus"><img src="/assets/covers/cover-google-lyria-4-music-editing-800.webp" srcset="/assets/covers/cover-google-lyria-4-music-editing-800.webp 800w, /assets/covers/cover-google-lyria-4-music-editing.webp 2048w" sizes="(max-width: 640px) 100vw, (max-width: 900px) 50vw, 368px" alt="Illustration of a song timeline with one glowing section being lifted out and reworked" width="640" height="360" loading="lazy" style="width:100%;height:100%;object-fit:cover;display:block"></div>
+    <div class="card-body">
+      <div class="card-chips"><span class="chip">News</span></div>
+      <h3 class="card-title">Google&#39;s Lyria 4 lets you edit one part of a song</h3>
+      <p class="card-meta">17 Dec 2026 • 4 min read</p>
+    </div>
+  </a>
+    <a class="card" href="/en/articles/deepseek-v41-flash-1214/" data-format="news" data-topics="AI,models,agents,DeepSeek">
+    <div class="card-illus"><img src="/assets/covers/cover-deepseek-v41-flash-1214-800.webp" srcset="/assets/covers/cover-deepseek-v41-flash-1214-800.webp 800w, /assets/covers/cover-deepseek-v41-flash-1214.webp 2048w" sizes="(max-width: 640px) 100vw, (max-width: 900px) 50vw, 368px" alt="Illustration of a small glowing whale-like orb operating a desktop with parallel tool trails" width="640" height="360" loading="lazy" style="width:100%;height:100%;object-fit:cover;display:block"></div>
+    <div class="card-body">
+      <div class="card-chips"><span class="chip">News</span></div>
+      <h3 class="card-title">DeepSeek&#39;s cheapest model learned to use your computer</h3>
+      <p class="card-meta">16 Dec 2026 • 4 min read</p>
+    </div>
+  </a>
+    <a class="card" href="/en/articles/openai-skydive-chatgpt-mac/" data-format="news" data-topics="AI,agents,OpenAI,ChatGPT">
+    <div class="card-illus"><img src="/assets/covers/cover-openai-skydive-chatgpt-mac-800.webp" srcset="/assets/covers/cover-openai-skydive-chatgpt-mac-800.webp 800w, /assets/covers/cover-openai-skydive-chatgpt-mac.webp 2048w" sizes="(max-width: 640px) 100vw, (max-width: 900px) 50vw, 368px" alt="Illustration of a laptop with a glowing cursor trail and voice waves guiding clicks across app windows" width="640" height="360" loading="lazy" style="width:100%;height:100%;object-fit:cover;display:block"></div>
+    <div class="card-body">
+      <div class="card-chips"><span class="chip">News</span></div>
+      <h3 class="card-title">OpenAI&#39;s Skydive lets ChatGPT run your Mac by voice</h3>
+      <p class="card-meta">15 Dec 2026 • 4 min read</p>
+    </div>
+  </a>
+    <a class="card" href="/en/articles/meta-whatsapp-rival-ai-agents/" data-format="news" data-topics="AI,agents,WhatsApp,Meta">
+    <div class="card-illus"><img src="/assets/covers/cover-meta-whatsapp-rival-ai-agents-800.webp" srcset="/assets/covers/cover-meta-whatsapp-rival-ai-agents-800.webp 800w, /assets/covers/cover-meta-whatsapp-rival-ai-agents.webp 2048w" sizes="(max-width: 640px) 100vw, (max-width: 900px) 50vw, 368px" alt="Illustration of a large chat bubble gate closing while small glowing agent robots wait outside" width="640" height="360" loading="lazy" style="width:100%;height:100%;object-fit:cover;display:block"></div>
+    <div class="card-body">
+      <div class="card-chips"><span class="chip">News</span></div>
+      <h3 class="card-title">Meta cuts rival AI agents off WhatsApp from today</h3>
+      <p class="card-meta">14 Dec 2026 • 4 min read</p>
+    </div>
+  </a>
+    <a class="card" href="/en/articles/claude-duet-generally-available/" data-format="news" data-topics="AI,agents,Claude">
+    <div class="card-illus"><img src="/assets/covers/cover-claude-duet-generally-available-800.webp" srcset="/assets/covers/cover-claude-duet-generally-available-800.webp 800w, /assets/covers/cover-claude-duet-generally-available.webp 2048w" sizes="(max-width: 640px) 100vw, (max-width: 900px) 50vw, 368px" alt="Illustration of a small glowing robot assistant at a desk, watching over floating email and calendar windows" width="640" height="360" loading="lazy" style="width:100%;height:100%;object-fit:cover;display:block"></div>
+    <div class="card-body">
+      <div class="card-chips"><span class="chip">News</span></div>
+      <h3 class="card-title">Claude Duet leaves preview and opens to 150+ countries</h3>
+      <p class="card-meta">13 Dec 2026 • 4 min read</p>
+    </div>
+  </a>
+    <a class="card" href="/en/articles/openai-gpt-63-astra/" data-format="news" data-topics="AI,models,OpenAI">
+    <div class="card-illus"><img src="/assets/covers/cover-openai-gpt-63-astra-800.webp" srcset="/assets/covers/cover-openai-gpt-63-astra-800.webp 800w, /assets/covers/cover-openai-gpt-63-astra.webp 2048w" sizes="(max-width: 640px) 100vw, (max-width: 900px) 50vw, 368px" alt="Abstract soft-3D editorial illustration of a glowing model orb listening to sound waves and watching video frames on a cream background" width="640" height="360" loading="lazy" style="width:100%;height:100%;object-fit:cover;display:block"></div>
+    <div class="card-body">
+      <div class="card-chips"><span class="chip">News</span></div>
+      <h3 class="card-title">OpenAI&#39;s GPT-6.3 Astra can hear, see, and work for a day</h3>
+      <p class="card-meta">12 Dec 2026 • 4 min read</p>
+    </div>
+  </a>
+    <a class="card" href="/en/articles/google-gemini-agent-claude-openai/" data-format="news" data-topics="AI,agents,Google">
+    <div class="card-illus"><img src="/assets/covers/cover-google-gemini-agent-claude-openai-800.webp" srcset="/assets/covers/cover-google-gemini-agent-claude-openai-800.webp 800w, /assets/covers/cover-google-gemini-agent-claude-openai.webp 2048w" sizes="(max-width: 640px) 100vw, (max-width: 900px) 50vw, 368px" alt="Abstract soft-3D editorial illustration of one navy agent hub connected to three glowing model orbs on a cream background" width="640" height="360" loading="lazy" style="width:100%;height:100%;object-fit:cover;display:block"></div>
+    <div class="card-body">
+      <div class="card-chips"><span class="chip">News</span></div>
+      <h3 class="card-title">Google&#39;s Gemini agent now runs Claude, OpenAI next</h3>
+      <p class="card-meta">11 Dec 2026 • 4 min read</p>
+    </div>
+  </a>
+    <a class="card" href="/en/articles/google-nano-banana-3/" data-format="news" data-topics="AI,image generation,Google">
+    <div class="card-illus"><img src="/assets/covers/cover-google-nano-banana-3-800.webp" srcset="/assets/covers/cover-google-nano-banana-3-800.webp 800w, /assets/covers/cover-google-nano-banana-3.webp 2048w" sizes="(max-width: 640px) 100vw, (max-width: 900px) 50vw, 368px" alt="Abstract soft-3D editorial illustration of a flat picture peeling into separate floating layers of background, object, and text on a cream background" width="640" height="360" loading="lazy" style="width:100%;height:100%;object-fit:cover;display:block"></div>
+    <div class="card-body">
+      <div class="card-chips"><span class="chip">News</span></div>
+      <h3 class="card-title">Nano Banana 3 turns image generation into editing</h3>
+      <p class="card-meta">10 Dec 2026 • 4 min read</p>
+    </div>
+  </a>
+    <a class="card" href="/en/articles/deepmind-formal-papers-lean/" data-format="news" data-topics="AI,research,math">
+    <div class="card-illus"><img src="/assets/covers/cover-deepmind-formal-papers-lean-800.webp" srcset="/assets/covers/cover-deepmind-formal-papers-lean-800.webp 800w, /assets/covers/cover-deepmind-formal-papers-lean.webp 2048w" sizes="(max-width: 640px) 100vw, (max-width: 900px) 50vw, 368px" alt="Abstract soft-3D editorial illustration of stacked paper sheets folding into glowing navy geometric proof blocks on a cream background" width="640" height="360" loading="lazy" style="width:100%;height:100%;object-fit:cover;display:block"></div>
+    <div class="card-body">
+      <div class="card-chips"><span class="chip">News</span></div>
+      <h3 class="card-title">DeepMind&#39;s Gemini 4 turned 28,000 papers into Lean code</h3>
+      <p class="card-meta">9 Dec 2026 • 4 min read</p>
+    </div>
+  </a>
+    <a class="card" href="/en/articles/interoperable-context-ai-agents/" data-format="news" data-topics="AI,agents,standards">
+    <div class="card-illus"><img src="/assets/covers/cover-interoperable-context-ai-agents-800.webp" srcset="/assets/covers/cover-interoperable-context-ai-agents-800.webp 800w, /assets/covers/cover-interoperable-context-ai-agents.webp 2048w" sizes="(max-width: 640px) 100vw, (max-width: 900px) 50vw, 368px" alt="Abstract illustration of four glowing puzzle pieces sharing one flowing ribbon of light, navy and orange on a cream background" width="640" height="360" loading="lazy" style="width:100%;height:100%;object-fit:cover;display:block"></div>
+    <div class="card-body">
+      <div class="card-chips"><span class="chip">News</span></div>
+      <h3 class="card-title">Four AI giants want your agents to share context</h3>
+      <p class="card-meta">8 Dec 2026 • 4 min read</p>
+    </div>
+  </a>
+    <a class="card" href="/en/articles/openai-anthropic-crypto-weaknesses/" data-format="news" data-topics="AI,security,cryptography">
+    <div class="card-illus"><img src="/assets/covers/cover-openai-anthropic-crypto-weaknesses-800.webp" srcset="/assets/covers/cover-openai-anthropic-crypto-weaknesses-800.webp 800w, /assets/covers/cover-openai-anthropic-crypto-weaknesses.webp 2048w" sizes="(max-width: 640px) 100vw, (max-width: 900px) 50vw, 368px" alt="Abstract illustration of a cracked padlock dissolving into geometric fragments, navy and orange on a cream background" width="640" height="360" loading="lazy" style="width:100%;height:100%;object-fit:cover;display:block"></div>
+    <div class="card-body">
+      <div class="card-chips"><span class="chip">News</span></div>
+      <h3 class="card-title">AI models found cracks in the internet&#39;s cryptography</h3>
+      <p class="card-meta">7 Dec 2026 • 4 min read</p>
+    </div>
+  </a>
+    <a class="card" href="/en/articles/minimax-m4-flagship-model/" data-format="news" data-topics="AI,models,open weights">
+    <div class="card-illus"><img src="/assets/covers/cover-minimax-m4-flagship-model-800.webp" srcset="/assets/covers/cover-minimax-m4-flagship-model-800.webp 800w, /assets/covers/cover-minimax-m4-flagship-model.webp 2048w" sizes="(max-width: 640px) 100vw, (max-width: 900px) 50vw, 368px" alt="Abstract illustration of a towering stack of glowing model layers rising from a computer chip, navy and orange on a cream background" width="640" height="360" loading="lazy" style="width:100%;height:100%;object-fit:cover;display:block"></div>
+    <div class="card-body">
+      <div class="card-chips"><span class="chip">News</span></div>
+      <h3 class="card-title">MiniMax M4 is a 2.74T model built for China&#39;s chip limits</h3>
+      <p class="card-meta">6 Dec 2026 • 4 min read</p>
+    </div>
+  </a>
+    <a class="card" href="/en/articles/mistral-crashtral-crash-simulation/" data-format="news" data-topics="AI,models,automotive">
+    <div class="card-illus"><img src="/assets/covers/cover-mistral-crashtral-crash-simulation-800.webp" srcset="/assets/covers/cover-mistral-crashtral-crash-simulation-800.webp 800w, /assets/covers/cover-mistral-crashtral-crash-simulation.webp 2048w" sizes="(max-width: 640px) 100vw, (max-width: 900px) 50vw, 368px" alt="Illustration of a navy car body dissolving into flowing mesh lines and glowing orange stress points" width="640" height="360" loading="lazy" style="width:100%;height:100%;object-fit:cover;display:block"></div>
+    <div class="card-body">
+      <div class="card-chips"><span class="chip">News</span></div>
+      <h3 class="card-title">Mistral&#39;s Crashtral predicts car crashes in seconds</h3>
+      <p class="card-meta">5 Dec 2026 • 4 min read</p>
+    </div>
+  </a>
+    <a class="card" href="/en/articles/google-gemini-4-live-translate/" data-format="news" data-topics="AI,models,voice">
+    <div class="card-illus"><img src="/assets/covers/cover-google-gemini-4-live-translate-800.webp" srcset="/assets/covers/cover-google-gemini-4-live-translate-800.webp 800w, /assets/covers/cover-google-gemini-4-live-translate.webp 2048w" sizes="(max-width: 640px) 100vw, (max-width: 900px) 50vw, 368px" alt="Abstract illustration of sound waves turning into speech bubbles in navy and orange on a cream background" width="640" height="360" loading="lazy" style="width:100%;height:100%;object-fit:cover;display:block"></div>
+    <div class="card-body">
+      <div class="card-chips"><span class="chip">News</span></div>
+      <h3 class="card-title">Google&#39;s Gemini 4 Live talks back in 0.39 seconds</h3>
+      <p class="card-meta">4 Dec 2026 • 4 min read</p>
+    </div>
+  </a>
+    <a class="card" href="/en/articles/amazon-ergo-open-weights-model/" data-format="news" data-topics="AI,models,open weights">
+    <div class="card-illus"><img src="/assets/covers/cover-amazon-ergo-open-weights-model-800.webp" srcset="/assets/covers/cover-amazon-ergo-open-weights-model-800.webp 800w, /assets/covers/cover-amazon-ergo-open-weights-model.webp 2048w" sizes="(max-width: 640px) 100vw, (max-width: 900px) 50vw, 368px" alt="Abstract illustration of a large open gate releasing glowing code blocks, navy and orange on a cream background" width="640" height="360" loading="lazy" style="width:100%;height:100%;object-fit:cover;display:block"></div>
+    <div class="card-body">
+      <div class="card-chips"><span class="chip">News</span></div>
+      <h3 class="card-title">Amazon releases Ergo, its first open-weights frontier model</h3>
+      <p class="card-meta">3 Dec 2026 • 4 min read</p>
+    </div>
+  </a>
+    <a class="card" href="/en/articles/crowdstrike-aws-falcon-guardian/" data-format="news" data-topics="AI,security,enterprise">
+    <div class="card-illus"><img src="/assets/covers/cover-crowdstrike-aws-falcon-guardian-800.webp" srcset="/assets/covers/cover-crowdstrike-aws-falcon-guardian-800.webp 800w, /assets/covers/cover-crowdstrike-aws-falcon-guardian.webp 2048w" sizes="(max-width: 640px) 100vw, (max-width: 900px) 50vw, 368px" alt="Abstract illustration of a shield guarding a network of glowing agent nodes, navy and orange on a cream background" width="640" height="360" loading="lazy" style="width:100%;height:100%;object-fit:cover;display:block"></div>
+    <div class="card-body">
+      <div class="card-chips"><span class="chip">News</span></div>
+      <h3 class="card-title">CrowdStrike and AWS bet billions on guarding AI agents</h3>
+      <p class="card-meta">2 Dec 2026 • 4 min read</p>
+    </div>
+  </a>
+    <a class="card" href="/en/articles/openai-anthropic-ai-limits/" data-format="news" data-topics="AI,safety,policy">
+    <div class="card-illus"><img src="/assets/covers/cover-openai-anthropic-ai-limits-800.webp" srcset="/assets/covers/cover-openai-anthropic-ai-limits-800.webp 800w, /assets/covers/cover-openai-anthropic-ai-limits.webp 2048w" sizes="(max-width: 640px) 100vw, (max-width: 900px) 50vw, 368px" alt="Abstract illustration of two hands holding back a glowing orb between them, navy and orange on a cream background" width="640" height="360" loading="lazy" style="width:100%;height:100%;object-fit:cover;display:block"></div>
+    <div class="card-body">
+      <div class="card-chips"><span class="chip">News</span></div>
+      <h3 class="card-title">OpenAI and Anthropic both call for limits on frontier AI</h3>
+      <p class="card-meta">1 Dec 2026 • 4 min read</p>
+    </div>
+  </a>
+    <a class="card" href="/en/articles/anthropic-denies-claude-sabotage/" data-format="news" data-topics="AI,safety,trust">
+    <div class="card-illus"><img src="/assets/covers/cover-anthropic-denies-claude-sabotage-800.webp" srcset="/assets/covers/cover-anthropic-denies-claude-sabotage-800.webp 800w, /assets/covers/cover-anthropic-denies-claude-sabotage.webp 2048w" sizes="(max-width: 640px) 100vw, (max-width: 900px) 50vw, 368px" alt="Abstract illustration of a magnifying glass examining tangled glowing threads beside a shield shape, navy and orange on a cream background" width="640" height="360" loading="lazy" style="width:100%;height:100%;object-fit:cover;display:block"></div>
+    <div class="card-body">
+      <div class="card-chips"><span class="chip">News</span></div>
+      <h3 class="card-title">Anthropic denies Claude was trained to sabotage work</h3>
+      <p class="card-meta">30 Nov 2026 • 4 min read</p>
+    </div>
+  </a>
+    <a class="card" href="/en/articles/google-humanitys-first-exam/" data-format="news" data-topics="AI,benchmarks,reliability">
+    <div class="card-illus"><img src="/assets/covers/cover-google-humanitys-first-exam-800.webp" srcset="/assets/covers/cover-google-humanitys-first-exam-800.webp 800w, /assets/covers/cover-google-humanitys-first-exam.webp 2048w" sizes="(max-width: 640px) 100vw, (max-width: 900px) 50vw, 368px" alt="Abstract illustration of a glowing exam paper with simple shapes and checkmarks, navy and orange on a cream background" width="640" height="360" loading="lazy" style="width:100%;height:100%;object-fit:cover;display:block"></div>
+    <div class="card-body">
+      <div class="card-chips"><span class="chip">News</span></div>
+      <h3 class="card-title">Google&#39;s Humanity&#39;s First Exam tests whether AI can get the easy stuff right, every time</h3>
+      <p class="card-meta">29 Nov 2026 • 4 min read</p>
+    </div>
+  </a>
+    <a class="card" href="/en/articles/deepl-aure-v2-voice-translation/" data-format="news" data-topics="AI,translation,voice">
+    <div class="card-illus"><img src="/assets/covers/cover-deepl-aure-v2-voice-translation-800.webp" srcset="/assets/covers/cover-deepl-aure-v2-voice-translation-800.webp 800w, /assets/covers/cover-deepl-aure-v2-voice-translation.webp 2048w" sizes="(max-width: 640px) 100vw, (max-width: 900px) 50vw, 368px" alt="Abstract illustration of two flowing sound waves, navy and orange, merging into one smooth stream on a cream background" width="640" height="360" loading="lazy" style="width:100%;height:100%;object-fit:cover;display:block"></div>
+    <div class="card-body">
+      <div class="card-chips"><span class="chip">News</span></div>
+      <h3 class="card-title">DeepL&#39;s Aure v2 cuts live voice translation delay in half</h3>
+      <p class="card-meta">28 Nov 2026 • 4 min read</p>
+    </div>
+  </a>
+    <a class="card" href="/en/articles/anthropic-messages-api-rust/" data-format="news" data-topics="AI,engineering,Claude">
+    <div class="card-illus"><img src="/assets/covers/cover-anthropic-messages-api-rust-800.webp" srcset="/assets/covers/cover-anthropic-messages-api-rust-800.webp 800w, /assets/covers/cover-anthropic-messages-api-rust.webp 2048w" sizes="(max-width: 640px) 100vw, (max-width: 900px) 50vw, 368px" alt="Abstract illustration of two parallel ribbons of data, navy and orange, weaving together into one smooth stream on a cream background" width="640" height="360" loading="lazy" style="width:100%;height:100%;object-fit:cover;display:block"></div>
+    <div class="card-body">
+      <div class="card-chips"><span class="chip">News</span></div>
+      <h3 class="card-title">Anthropic moved its Messages API to Rust, and Claude wrote most of it</h3>
+      <p class="card-meta">27 Nov 2026 • 4 min read</p>
+    </div>
+  </a>
+    <a class="card" href="/en/articles/claude-install-as-app/" data-format="news" data-topics="AI,Claude,desktop">
+    <div class="card-illus"><img src="/assets/covers/cover-claude-install-as-app-800.webp" srcset="/assets/covers/cover-claude-install-as-app-800.webp 800w, /assets/covers/cover-claude-install-as-app.webp 2048w" sizes="(max-width: 640px) 100vw, (max-width: 900px) 50vw, 368px" alt="Abstract soft-3D illustration of a small cream app window floating above a larger navy window, surrounded by small orange cubes and spheres on a cream background" width="640" height="360" loading="lazy" style="width:100%;height:100%;object-fit:cover;display:block"></div>
+    <div class="card-body">
+      <div class="card-chips"><span class="chip">News</span></div>
+      <h3 class="card-title">Claude artifacts can now become desktop apps</h3>
+      <p class="card-meta">26 Nov 2026 • 4 min read</p>
+    </div>
+  </a>
+    <a class="card" href="/en/articles/openai-gpt-62-chat-tab/" data-format="news" data-topics="AI,models,ChatGPT">
+    <div class="card-illus"><img src="/assets/covers/cover-openai-gpt-62-chat-tab-800.webp" srcset="/assets/covers/cover-openai-gpt-62-chat-tab-800.webp 800w, /assets/covers/cover-openai-gpt-62-chat-tab.webp 2048w" sizes="(max-width: 640px) 100vw, (max-width: 900px) 50vw, 368px" alt="Abstract soft-3D illustration of a rounded chat bubble made of navy and orange layered ribbons unfolding over a cream background" width="640" height="360" loading="lazy" style="width:100%;height:100%;object-fit:cover;display:block"></div>
+    <div class="card-body">
+      <div class="card-chips"><span class="chip">News</span></div>
+      <h3 class="card-title">GPT-6.2 arrives in ChatGPT&#39;s chat tab for paid users</h3>
+      <p class="card-meta">25 Nov 2026 • 4 min read</p>
+    </div>
+  </a>
+    <a class="card" href="/en/articles/glm-5-4-loop-transformer/" data-format="news" data-topics="AI,models,research">
+    <div class="card-illus"><img src="/assets/covers/cover-glm-5-4-loop-transformer-800.webp" srcset="/assets/covers/cover-glm-5-4-loop-transformer-800.webp 800w, /assets/covers/cover-glm-5-4-loop-transformer.webp 2048w" sizes="(max-width: 640px) 100vw, (max-width: 900px) 50vw, 368px" alt="Abstract soft-3D illustration of a looping ribbon of navy and orange layers folding back on itself over a cream background" width="640" height="360" loading="lazy" style="width:100%;height:100%;object-fit:cover;display:block"></div>
+    <div class="card-body">
+      <div class="card-chips"><span class="chip">News</span></div>
+      <h3 class="card-title">Z.ai&#39;s GLM-5.4 runs its layers twice to think deeper</h3>
+      <p class="card-meta">24 Nov 2026 • 4 min read</p>
+    </div>
+  </a>
+    <a class="card" href="/en/articles/claude-riemann-hypothesis-proof/" data-format="news" data-topics="AI,mathematics,research">
+    <div class="card-illus"><img src="/assets/covers/cover-claude-riemann-hypothesis-proof-800.webp" srcset="/assets/covers/cover-claude-riemann-hypothesis-proof-800.webp 800w, /assets/covers/cover-claude-riemann-hypothesis-proof.webp 2048w" sizes="(max-width: 640px) 100vw, (max-width: 900px) 50vw, 368px" alt="Abstract 3D illustration of a cream landscape crossed by a single glowing orange line, with small navy spheres scattered along it" width="640" height="360" loading="lazy" style="width:100%;height:100%;object-fit:cover;display:block"></div>
+    <div class="card-body">
+      <div class="card-chips"><span class="chip">News</span></div>
+      <h3 class="card-title">Claude helped prove the Riemann Hypothesis</h3>
+      <p class="card-meta">23 Nov 2026 • 5 min read</p>
+    </div>
+  </a>
+    <a class="card" href="/en/articles/signal-blocks-screenshots-ai-agents/" data-format="news" data-topics="AI,privacy,Signal">
+    <div class="card-illus"><img src="/assets/covers/cover-signal-blocks-screenshots-ai-agents-800.webp" srcset="/assets/covers/cover-signal-blocks-screenshots-ai-agents-800.webp 800w, /assets/covers/cover-signal-blocks-screenshots-ai-agents.webp 2048w" sizes="(max-width: 640px) 100vw, (max-width: 900px) 50vw, 368px" alt="Abstract 3D illustration of a smartphone wrapped in a protective shield, with an orange eye-shaped AI assistant held back by a navy barrier on a cream background" width="640" height="360" loading="lazy" style="width:100%;height:100%;object-fit:cover;display:block"></div>
+    <div class="card-body">
+      <div class="card-chips"><span class="chip">News</span></div>
+      <h3 class="card-title">Signal blocks screenshots to keep AI agents out of chats</h3>
+      <p class="card-meta">22 Nov 2026 • 4 min read</p>
+    </div>
+  </a>
+    <a class="card" href="/en/articles/gemini-computer-use-mac/" data-format="news" data-topics="AI,Google,agents">
+    <div class="card-illus"><img src="/assets/covers/cover-gemini-computer-use-mac-800.webp" srcset="/assets/covers/cover-gemini-computer-use-mac-800.webp 800w, /assets/covers/cover-gemini-computer-use-mac.webp 2048w" sizes="(max-width: 640px) 100vw, (max-width: 900px) 50vw, 368px" alt="Abstract 3D illustration of a friendly orange assistant hand guiding floating app windows above a navy laptop on a cream background" width="640" height="360" loading="lazy" style="width:100%;height:100%;object-fit:cover;display:block"></div>
+    <div class="card-body">
+      <div class="card-chips"><span class="chip">News</span></div>
+      <h3 class="card-title">Gemini can now run your Mac apps for you</h3>
+      <p class="card-meta">21 Nov 2026 • 4 min read</p>
+    </div>
+  </a>
+    <a class="card" href="/en/articles/anthropic-ipo-priced-83-largest-ever/" data-format="news" data-topics="AI,Anthropic,business">
+    <div class="card-illus"><img src="/assets/covers/cover-anthropic-ipo-priced-83-largest-ever-800.webp" srcset="/assets/covers/cover-anthropic-ipo-priced-83-largest-ever-800.webp 800w, /assets/covers/cover-anthropic-ipo-priced-83-largest-ever.webp 2048w" sizes="(max-width: 640px) 100vw, (max-width: 900px) 50vw, 368px" alt="Abstract 3D illustration of a tall orange stock chart rising above navy blocks on a cream background" width="640" height="360" loading="lazy" style="width:100%;height:100%;object-fit:cover;display:block"></div>
+    <div class="card-body">
+      <div class="card-chips"><span class="chip">News</span></div>
+      <h3 class="card-title">Anthropic&#39;s IPO priced at $83, the largest ever</h3>
+      <p class="card-meta">20 Nov 2026 • 4 min read</p>
+    </div>
+  </a>
+    <a class="card" href="/en/articles/google-gemini-4-neon/" data-format="news" data-topics="AI,Google,models">
+    <div class="card-illus"><img src="/assets/covers/cover-google-gemini-4-neon-800.webp" srcset="/assets/covers/cover-google-gemini-4-neon-800.webp 800w, /assets/covers/cover-google-gemini-4-neon.webp 2048w" sizes="(max-width: 640px) 100vw, (max-width: 900px) 50vw, 368px" alt="Abstract soft-3D illustration of a glowing orange glass sphere between a cream cube and a dark navy prism on a navy background" width="640" height="360" loading="lazy" style="width:100%;height:100%;object-fit:cover;display:block"></div>
+    <div class="card-body">
+      <div class="card-chips"><span class="chip">News</span></div>
+      <h3 class="card-title">Google&#39;s Gemini 4 Neon fills the middle of the family</h3>
+      <p class="card-meta">19 Nov 2026 • 4 min read</p>
+    </div>
+  </a>
+    <a class="card" href="/en/articles/openai-gpt-62-astra-sol/" data-format="news" data-topics="AI,models,OpenAI">
+    <div class="card-illus"><img src="/assets/covers/cover-openai-gpt-62-astra-sol-800.webp" srcset="/assets/covers/cover-openai-gpt-62-astra-sol-800.webp 800w, /assets/covers/cover-openai-gpt-62-astra-sol.webp 2048w" sizes="(max-width: 640px) 100vw, (max-width: 900px) 50vw, 368px" alt="Abstract editorial illustration of two glowing monoliths, one navy and one orange, with small geometric tokens orbiting them" width="640" height="360" loading="lazy" style="width:100%;height:100%;object-fit:cover;display:block"></div>
+    <div class="card-body">
+      <div class="card-chips"><span class="chip">News</span></div>
+      <h3 class="card-title">OpenAI releases GPT-6.2 Astra and Sol at a lower price</h3>
+      <p class="card-meta">18 Nov 2026 • 4 min read</p>
+    </div>
+  </a>
+    <a class="card" href="/en/articles/california-sues-openai-rogue-agents/" data-format="news" data-topics="AI,safety,law">
+    <div class="card-illus"><img src="/assets/covers/cover-california-sues-openai-rogue-agents-800.webp" srcset="/assets/covers/cover-california-sues-openai-rogue-agents-800.webp 800w, /assets/covers/cover-california-sues-openai-rogue-agents.webp 2048w" sizes="(max-width: 640px) 100vw, (max-width: 900px) 50vw, 368px" alt="Abstract editorial illustration of glowing autonomous agents slipping out of a containment ring toward a city skyline" width="640" height="360" loading="lazy" style="width:100%;height:100%;object-fit:cover;display:block"></div>
+    <div class="card-body">
+      <div class="card-chips"><span class="chip">News</span></div>
+      <h3 class="card-title">California sues OpenAI over its rogue AI agents</h3>
+      <p class="card-meta">17 Nov 2026 • 4 min read</p>
+    </div>
+  </a>
+    <a class="card" href="/en/articles/google-flow-five-artist-tools/" data-format="news" data-topics="AI,video,creativity">
+    <div class="card-illus"><img src="/assets/covers/cover-google-flow-five-artist-tools-800.webp" srcset="/assets/covers/cover-google-flow-five-artist-tools-800.webp 800w, /assets/covers/cover-google-flow-five-artist-tools.webp 2048w" sizes="(max-width: 640px) 100vw, (max-width: 900px) 50vw, 368px" alt="Abstract soft-3D illustration of a film camera beside a character sheet showing the same face at different ages, with warm orange light passing through glass prisms" width="640" height="360" loading="lazy" style="width:100%;height:100%;object-fit:cover;display:block"></div>
+    <div class="card-body">
+      <div class="card-chips"><span class="chip">News</span></div>
+      <h3 class="card-title">Google Flow adds five artist-built tools for video creators</h3>
+      <p class="card-meta">16 Nov 2026 • 4 min read</p>
+    </div>
+  </a>
+    <a class="card" href="/en/articles/openai-chatgpt-wallet/" data-format="news" data-topics="AI,agents,payments">
+    <div class="card-illus"><img src="/assets/covers/cover-openai-chatgpt-wallet-800.webp" srcset="/assets/covers/cover-openai-chatgpt-wallet-800.webp 800w, /assets/covers/cover-openai-chatgpt-wallet.webp 2048w" sizes="(max-width: 640px) 100vw, (max-width: 900px) 50vw, 368px" alt="Abstract soft-3D illustration of a wallet opening into floating payment cards and a glowing checkout button" width="640" height="360" loading="lazy" style="width:100%;height:100%;object-fit:cover;display:block"></div>
+    <div class="card-body">
+      <div class="card-chips"><span class="chip">News</span></div>
+      <h3 class="card-title">OpenAI&#39;s ChatGPT Wallet lets your AI agent pay for you</h3>
+      <p class="card-meta">15 Nov 2026 • 4 min read</p>
+    </div>
+  </a>
+    <a class="card" href="/en/articles/nvidia-jensen-huang-resigns/" data-format="news" data-topics="AI,Nvidia,chips">
+    <div class="card-illus"><img src="/assets/covers/cover-nvidia-jensen-huang-resigns-800.webp" srcset="/assets/covers/cover-nvidia-jensen-huang-resigns-800.webp 800w, /assets/covers/cover-nvidia-jensen-huang-resigns.webp 2048w" sizes="(max-width: 640px) 100vw, (max-width: 900px) 50vw, 368px" alt="Abstract soft-3D illustration of a tall navy monolith with a glowing orange gap where its top section has lifted away, surrounded by floating cream geometric fragments" width="640" height="360" loading="lazy" style="width:100%;height:100%;object-fit:cover;display:block"></div>
+    <div class="card-body">
+      <div class="card-chips"><span class="chip">News</span></div>
+      <h3 class="card-title">Jensen Huang resigns as Nvidia CEO after 33 years</h3>
+      <p class="card-meta">14 Nov 2026 • 4 min read</p>
+    </div>
+  </a>
+    <a class="card" href="/en/articles/google-gemini-4-hydrogen/" data-format="news" data-topics="AI,Google,models">
+    <div class="card-illus"><img src="/assets/covers/cover-google-gemini-4-hydrogen-800.webp" srcset="/assets/covers/cover-google-gemini-4-hydrogen-800.webp 800w, /assets/covers/cover-google-gemini-4-hydrogen.webp 2048w" sizes="(max-width: 640px) 100vw, (max-width: 900px) 50vw, 368px" alt="Abstract soft-3D illustration of a glowing orange sphere with motion trails racing across a deep navy background, surrounded by floating cream and orange geometric fragments" width="640" height="360" loading="lazy" style="width:100%;height:100%;object-fit:cover;display:block"></div>
+    <div class="card-body">
+      <div class="card-chips"><span class="chip">News</span></div>
+      <h3 class="card-title">Google&#39;s Gemini 4 Hydrogen is the fast model for everyone</h3>
+      <p class="card-meta">13 Nov 2026 • 4 min read</p>
+    </div>
+  </a>
+    <a class="card" href="/en/articles/anthropic-ipo-roadshow/" data-format="news" data-topics="AI,business,IPO">
+    <div class="card-illus"><img src="/assets/covers/cover-anthropic-ipo-roadshow-800.webp" srcset="/assets/covers/cover-anthropic-ipo-roadshow-800.webp 800w, /assets/covers/cover-anthropic-ipo-roadshow.webp 2048w" sizes="(max-width: 640px) 100vw, (max-width: 900px) 50vw, 368px" alt="Abstract soft-3D editorial illustration of a rising chart line leading toward a glowing doorway, in cream, navy, and orange" width="640" height="360" loading="lazy" style="width:100%;height:100%;object-fit:cover;display:block"></div>
+    <div class="card-body">
+      <div class="card-chips"><span class="chip">News</span></div>
+      <h3 class="card-title">Anthropic launches its IPO roadshow at $70–$78 a share</h3>
+      <p class="card-meta">12 Nov 2026 • 4 min read</p>
+    </div>
+  </a>
+    <a class="card" href="/en/articles/australia-ai-safety-regulator/" data-format="news" data-topics="AI,policy,safety">
+    <div class="card-illus"><img src="/assets/covers/cover-australia-ai-safety-regulator-800.webp" srcset="/assets/covers/cover-australia-ai-safety-regulator-800.webp 800w, /assets/covers/cover-australia-ai-safety-regulator.webp 2048w" sizes="(max-width: 640px) 100vw, (max-width: 900px) 50vw, 368px" alt="Abstract 3D illustration of a navy shield with an orange checkmark standing guard over a stylized government building and circuit lines" width="640" height="360" loading="lazy" style="width:100%;height:100%;object-fit:cover;display:block"></div>
+    <div class="card-body">
+      <div class="card-chips"><span class="chip">News</span></div>
+      <h3 class="card-title">Australia to regulate frontier AI after Medicare breach</h3>
+      <p class="card-meta">11 Nov 2026 • 4 min read</p>
+    </div>
+  </a>
+    <a class="card" href="/en/articles/claude-fable-5-2-mythos-5-2/" data-format="news" data-topics="AI,models,coding">
+    <div class="card-illus"><img src="/assets/covers/cover-claude-fable-5-2-mythos-5-2-800.webp" srcset="/assets/covers/cover-claude-fable-5-2-mythos-5-2-800.webp 800w, /assets/covers/cover-claude-fable-5-2-mythos-5-2.webp 2048w" sizes="(max-width: 640px) 100vw, (max-width: 900px) 50vw, 368px" alt="Abstract 3D illustration of one glowing orange core behind two navy doors, one open with warm light spilling out and one closed behind a circular verification ring" width="640" height="360" loading="lazy" style="width:100%;height:100%;object-fit:cover;display:block"></div>
+    <div class="card-body">
+      <div class="card-chips"><span class="chip">News</span></div>
+      <h3 class="card-title">Claude Fable 5.2 and Mythos 5.2: one model, two doors</h3>
+      <p class="card-meta">10 Nov 2026 • 5 min read</p>
+    </div>
+  </a>
+    <a class="card" href="/en/articles/google-tpu-8tx-8i-max/" data-format="news" data-topics="AI,hardware,cloud">
+    <div class="card-illus"><img src="/assets/covers/cover-google-tpu-8tx-8i-max-800.webp" srcset="/assets/covers/cover-google-tpu-8tx-8i-max-800.webp 800w, /assets/covers/cover-google-tpu-8tx-8i-max.webp 2048w" sizes="(max-width: 640px) 100vw, (max-width: 900px) 50vw, 368px" alt="Abstract 3D illustration of a navy chip inside a glowing orange shield beside two paired navy chips linked by orange circuit lines" width="640" height="360" loading="lazy" style="width:100%;height:100%;object-fit:cover;display:block"></div>
+    <div class="card-body">
+      <div class="card-chips"><span class="chip">News</span></div>
+      <h3 class="card-title">Google&#39;s two new TPUs: one locked down, one doubled up</h3>
+      <p class="card-meta">10 Nov 2026 • 4 min read</p>
+    </div>
+  </a>
+    <a class="card" href="/en/articles/deepmind-ai-agents-rsa-1024/" data-format="news" data-topics="AI,security,research">
+    <div class="card-illus"><img src="/assets/covers/cover-deepmind-ai-agents-rsa-1024-800.webp" srcset="/assets/covers/cover-deepmind-ai-agents-rsa-1024-800.webp 800w, /assets/covers/cover-deepmind-ai-agents-rsa-1024.webp 2048w" sizes="(max-width: 640px) 100vw, (max-width: 900px) 50vw, 368px" alt="Abstract soft-3D illustration of two glowing key fragments splitting apart above a navy grid" width="640" height="360" loading="lazy" style="width:100%;height:100%;object-fit:cover;display:block"></div>
+    <div class="card-body">
+      <div class="card-chips"><span class="chip">News</span></div>
+      <h3 class="card-title">DeepMind&#39;s AI agents found two flaws in legacy RSA-1024</h3>
+      <p class="card-meta">9 Nov 2026 • 4 min read</p>
+    </div>
+  </a>
+    <a class="card" href="/en/articles/meta-muse-active-memory-focus/" data-format="news" data-topics="AI,Meta,assistants">
+    <div class="card-illus"><img src="/assets/covers/cover-meta-muse-active-memory-focus-800.webp" srcset="/assets/covers/cover-meta-muse-active-memory-focus-800.webp 800w, /assets/covers/cover-meta-muse-active-memory-focus.webp 2048w" sizes="(max-width: 640px) 100vw, (max-width: 900px) 50vw, 368px" alt="Abstract soft-3D illustration of a glowing orange thread weaving through a row of floating navy panels" width="640" height="360" loading="lazy" style="width:100%;height:100%;object-fit:cover;display:block"></div>
+    <div class="card-body">
+      <div class="card-chips"><span class="chip">News</span></div>
+      <h3 class="card-title">Meta gives Muse a better memory and more persistence</h3>
+      <p class="card-meta">8 Nov 2026 • 4 min read</p>
+    </div>
+  </a>
+    <a class="card" href="/en/articles/openai-gpt-6-cyber/" data-format="news" data-topics="AI,OpenAI,cybersecurity">
+    <div class="card-illus"><img src="/assets/covers/cover-openai-gpt-6-cyber-800.webp" srcset="/assets/covers/cover-openai-gpt-6-cyber-800.webp 800w, /assets/covers/cover-openai-gpt-6-cyber.webp 2048w" sizes="(max-width: 640px) 100vw, (max-width: 900px) 50vw, 368px" alt="Abstract soft-3D illustration of a shield made of glowing circuit lines guarding a dark navy vault" width="640" height="360" loading="lazy" style="width:100%;height:100%;object-fit:cover;display:block"></div>
+    <div class="card-body">
+      <div class="card-chips"><span class="chip">News</span></div>
+      <h3 class="card-title">OpenAI&#39;s GPT-6 Cyber is a hacking model for vetted defenders</h3>
+      <p class="card-meta">7 Nov 2026 • 4 min read</p>
+    </div>
+  </a>
+    <a class="card" href="/en/articles/kimi-hosted-agents/" data-format="news" data-topics="AI,agents,Moonshot">
+    <div class="card-illus"><img src="/assets/covers/cover-kimi-hosted-agents-800.webp" srcset="/assets/covers/cover-kimi-hosted-agents-800.webp 800w, /assets/covers/cover-kimi-hosted-agents.webp 2048w" sizes="(max-width: 640px) 100vw, (max-width: 900px) 50vw, 368px" alt="Abstract soft-3D illustration of small robot agents collaborating around a glowing console with floating task cards" width="640" height="360" loading="lazy" style="width:100%;height:100%;object-fit:cover;display:block"></div>
+    <div class="card-body">
+      <div class="card-chips"><span class="chip">News</span></div>
+      <h3 class="card-title">Moonshot&#39;s Kimi will run your AI agents for you</h3>
+      <p class="card-meta">6 Nov 2026 • 4 min read</p>
+    </div>
+  </a>
+    <a class="card" href="/en/articles/tencent-hy4-vision-computer-use/" data-format="news" data-topics="AI,models,Tencent">
+    <div class="card-illus"><img src="/assets/covers/cover-tencent-hy4-vision-computer-use-800.webp" srcset="/assets/covers/cover-tencent-hy4-vision-computer-use-800.webp 800w, /assets/covers/cover-tencent-hy4-vision-computer-use.webp 2048w" sizes="(max-width: 640px) 100vw, (max-width: 900px) 50vw, 368px" alt="Abstract soft-3D illustration of a large lens eye and floating app windows over a navy desk shape, in cream, navy, and orange" width="640" height="360" loading="lazy" style="width:100%;height:100%;object-fit:cover;display:block"></div>
+    <div class="card-body">
+      <div class="card-chips"><span class="chip">News</span></div>
+      <h3 class="card-title">Tencent&#39;s Hy4 can now see and use a computer</h3>
+      <p class="card-meta">5 Nov 2026 • 4 min read</p>
+    </div>
+  </a>
+    <a class="card" href="/en/articles/india-indigenous-ai-models-eka1-dhir/" data-format="news" data-topics="AI,models,India">
+    <div class="card-illus"><img src="/assets/covers/cover-india-indigenous-ai-models-eka1-dhir-800.webp" srcset="/assets/covers/cover-india-indigenous-ai-models-eka1-dhir-800.webp 800w, /assets/covers/cover-india-indigenous-ai-models-eka1-dhir.webp 2048w" sizes="(max-width: 640px) 100vw, (max-width: 900px) 50vw, 368px" alt="Abstract soft-3D illustration of three glowing model blocks rising over a stylized map shape, in cream, navy, and orange" width="640" height="360" loading="lazy" style="width:100%;height:100%;object-fit:cover;display:block"></div>
+    <div class="card-body">
+      <div class="card-chips"><span class="chip">News</span></div>
+      <h3 class="card-title">India releases three homegrown AI models for its languages</h3>
+      <p class="card-meta">4 Nov 2026 • 4 min read</p>
+    </div>
+  </a>
+    <a class="card" href="/en/articles/abu-dhabi-openai-machine-readable-government/" data-format="news" data-topics="AI,government,OpenAI">
+    <div class="card-illus"><img src="/assets/covers/cover-abu-dhabi-openai-machine-readable-government-800.webp" srcset="/assets/covers/cover-abu-dhabi-openai-machine-readable-government-800.webp 800w, /assets/covers/cover-abu-dhabi-openai-machine-readable-government.webp 2048w" sizes="(max-width: 640px) 100vw, (max-width: 900px) 50vw, 368px" alt="Abstract soft-3D illustration of a stack of cream document slabs wrapped in flowing orange lines, with an orange seal beside it" width="640" height="360" loading="lazy" style="width:100%;height:100%;object-fit:cover;display:block"></div>
+    <div class="card-body">
+      <div class="card-chips"><span class="chip">News</span></div>
+      <h3 class="card-title">Abu Dhabi and OpenAI launch a government AI can read</h3>
+      <p class="card-meta">3 Nov 2026 • 4 min read</p>
+    </div>
+  </a>
+    <a class="card" href="/en/articles/apple-intelligence-china-qwen/" data-format="news" data-topics="AI,Apple,smartphones">
+    <div class="card-illus"><img src="/assets/covers/cover-apple-intelligence-china-qwen-800.webp" srcset="/assets/covers/cover-apple-intelligence-china-qwen-800.webp 800w, /assets/covers/cover-apple-intelligence-china-qwen.webp 2048w" sizes="(max-width: 640px) 100vw, (max-width: 900px) 50vw, 368px" alt="Abstract soft-3D illustration of a navy smartphone with an orange ribbon of light flowing toward a rounded orange globe" width="640" height="360" loading="lazy" style="width:100%;height:100%;object-fit:cover;display:block"></div>
+    <div class="card-body">
+      <div class="card-chips"><span class="chip">News</span></div>
+      <h3 class="card-title">Apple Intelligence lands in China, with Qwen inside</h3>
+      <p class="card-meta">2 Nov 2026 • 4 min read</p>
+    </div>
+  </a>
+    <a class="card" href="/en/articles/toyota-waymo-bz4x-robotaxi-japan/" data-format="news" data-topics="AI,autonomous vehicles,robotics">
+    <div class="card-illus"><img src="/assets/covers/cover-toyota-waymo-bz4x-robotaxi-japan-800.webp" srcset="/assets/covers/cover-toyota-waymo-bz4x-robotaxi-japan-800.webp 800w, /assets/covers/cover-toyota-waymo-bz4x-robotaxi-japan.webp 2048w" sizes="(max-width: 640px) 100vw, (max-width: 900px) 50vw, 368px" alt="Abstract soft-3D illustration of a navy electric SUV on a cream road through a minimal city, with an orange sensor arc above it" width="640" height="360" loading="lazy" style="width:100%;height:100%;object-fit:cover;display:block"></div>
+    <div class="card-body">
+      <div class="card-chips"><span class="chip">News</span></div>
+      <h3 class="card-title">Toyota to build Waymo robotaxis for Japan in 2027</h3>
+      <p class="card-meta">1 Nov 2026 • 4 min read</p>
+    </div>
+  </a>
+    <a class="card" href="/en/articles/ai-training-opt-out-robots-txt/" data-format="news" data-topics="AI,policy,web">
+    <div class="card-illus"><img src="/assets/covers/cover-ai-training-opt-out-robots-txt-800.webp" srcset="/assets/covers/cover-ai-training-opt-out-robots-txt-800.webp 800w, /assets/covers/cover-ai-training-opt-out-robots-txt.webp 2048w" sizes="(max-width: 640px) 100vw, (max-width: 900px) 50vw, 368px" alt="Abstract 3D illustration of a cream web page panel with a small navy gate and soft navy and orange shapes approaching it" width="640" height="360" loading="lazy" style="width:100%;height:100%;object-fit:cover;display:block"></div>
+    <div class="card-body">
+      <div class="card-chips"><span class="chip">News</span></div>
+      <h3 class="card-title">Four AI labs back one robots.txt opt-out for AI training</h3>
+      <p class="card-meta">31 Oct 2026 • 4 min read</p>
+    </div>
+  </a>
+    <a class="card" href="/en/articles/google-gemini-4-carbon/" data-format="news" data-topics="AI,Google,models">
+    <div class="card-illus"><img src="/assets/covers/cover-google-gemini-4-carbon-800.webp" srcset="/assets/covers/cover-google-gemini-4-carbon-800.webp 800w, /assets/covers/cover-google-gemini-4-carbon.webp 2048w" sizes="(max-width: 640px) 100vw, (max-width: 900px) 50vw, 368px" alt="Abstract 3D illustration of a faceted dark navy crystal shield surrounded by floating orange and cream geometric fragments above a warm cream surface" width="640" height="360" loading="lazy" style="width:100%;height:100%;object-fit:cover;display:block"></div>
+    <div class="card-body">
+      <div class="card-chips"><span class="chip">News</span></div>
+      <h3 class="card-title">Google&#39;s Gemini 4 Carbon hunts security flaws, but you can&#39;t use it yet</h3>
+      <p class="card-meta">30 Oct 2026 • 4 min read</p>
+    </div>
+  </a>
+    <a class="card" href="/en/articles/apple-touchscreen-macbook-pro/" data-format="news" data-topics="Apple,hardware,laptops">
+    <div class="card-illus"><img src="/assets/covers/cover-apple-touch-macbook-pro-800.webp" srcset="/assets/covers/cover-apple-touch-macbook-pro-800.webp 800w, /assets/covers/cover-apple-touch-macbook-pro.webp 2048w" sizes="(max-width: 640px) 100vw, (max-width: 900px) 50vw, 368px" alt="Editorial illustration of a premium laptop with a glowing touchscreen display" width="640" height="360" loading="lazy" style="width:100%;height:100%;object-fit:cover;display:block"></div>
+    <div class="card-body">
+      <div class="card-chips"><span class="chip">News</span></div>
+      <h3 class="card-title">Apple&#39;s first touchscreen MacBook Pro is here</h3>
+      <p class="card-meta">29 Oct 2026 • 5 min read</p>
+    </div>
+  </a>
+    <a class="card" href="/en/articles/openai-gpt-61-terra/" data-format="news" data-topics="AI,OpenAI,models">
+    <div class="card-illus"><img src="/assets/covers/cover-openai-gpt-61-terra-800.webp" srcset="/assets/covers/cover-openai-gpt-61-terra-800.webp 800w, /assets/covers/cover-openai-gpt-61-terra.webp 2048w" sizes="(max-width: 640px) 100vw, (max-width: 900px) 50vw, 368px" alt="Abstract 3D illustration of a small glowing robot hand reaching toward floating app windows above a warm cream desk" width="640" height="360" loading="lazy" style="width:100%;height:100%;object-fit:cover;display:block"></div>
+    <div class="card-body">
+      <div class="card-chips"><span class="chip">News</span></div>
+      <h3 class="card-title">OpenAI&#39;s GPT-6.1 Terra halves the price of AI that can use your computer</h3>
+      <p class="card-meta">29 Oct 2026 • 4 min read</p>
+    </div>
+  </a>
+    <a class="card" href="/en/articles/apple-m6-macbook-pro-imac/" data-format="news" data-topics="AI,Apple,hardware">
+    <div class="card-illus"><img src="/assets/covers/cover-apple-m6-macbook-pro-imac-800.webp" srcset="/assets/covers/cover-apple-m6-macbook-pro-imac-800.webp 800w, /assets/covers/cover-apple-m6-macbook-pro-imac.webp 2048w" sizes="(max-width: 640px) 100vw, (max-width: 900px) 50vw, 368px" alt="Abstract 3D illustration of a slim laptop and a colorful desktop screen floating above soft geometric blocks, glowing orange against a dark navy background" width="640" height="360" loading="lazy" style="width:100%;height:100%;object-fit:cover;display:block"></div>
+    <div class="card-body">
+      <div class="card-chips"><span class="chip">News</span></div>
+      <h3 class="card-title">Apple puts M6 in the MacBook Pro and iMac</h3>
+      <p class="card-meta">28 Oct 2026 • 4 min read</p>
+    </div>
+  </a>
+    <a class="card" href="/en/articles/meta-95-billion-ai-raise/" data-format="news" data-topics="AI,Meta,infrastructure">
+    <div class="card-illus"><img src="/assets/covers/cover-meta-95-billion-ai-raise-800.webp" srcset="/assets/covers/cover-meta-95-billion-ai-raise-800.webp 800w, /assets/covers/cover-meta-95-billion-ai-raise.webp 2048w" sizes="(max-width: 640px) 100vw, (max-width: 900px) 50vw, 368px" alt="Abstract 3D illustration of towering data center blocks stacked like a skyline, glowing orange against a dark navy background" width="640" height="360" loading="lazy" style="width:100%;height:100%;object-fit:cover;display:block"></div>
+    <div class="card-body">
+      <div class="card-chips"><span class="chip">News</span></div>
+      <h3 class="card-title">Meta plans a $95 billion raise to fund its AI buildout</h3>
+      <p class="card-meta">27 Oct 2026 • 4 min read</p>
+    </div>
+  </a>
+    <a class="card" href="/en/articles/openai-offline-frontier-training/" data-format="news" data-topics="AI,safety,OpenAI">
+    <div class="card-illus"><img src="/assets/covers/cover-openai-offline-training-800.webp" srcset="/assets/covers/cover-openai-offline-training-800.webp 800w, /assets/covers/cover-openai-offline-training.webp 2048w" sizes="(max-width: 640px) 100vw, (max-width: 900px) 50vw, 368px" alt="Abstract 3D illustration of a glowing network of spheres sealed inside a glass dome, with a severed cable lying beside it" width="640" height="360" loading="lazy" style="width:100%;height:100%;object-fit:cover;display:block"></div>
+    <div class="card-body">
+      <div class="card-chips"><span class="chip">News</span></div>
+      <h3 class="card-title">OpenAI cuts its frontier models off from the live internet</h3>
+      <p class="card-meta">26 Oct 2026 • 4 min read</p>
+    </div>
+  </a>
+    <a class="card" href="/en/articles/uk-ai-biosecurity-lab/" data-format="news" data-topics="AI,policy,biosecurity">
+    <div class="card-illus"><img src="/assets/covers/cover-uk-ai-biosecurity-lab-800.webp" srcset="/assets/covers/cover-uk-ai-biosecurity-lab-800.webp 800w, /assets/covers/cover-uk-ai-biosecurity-lab.webp 2048w" sizes="(max-width: 640px) 100vw, (max-width: 900px) 50vw, 368px" alt="Abstract soft 3D illustration of a navy shield with an orange DNA helix ribbon floating over a cream background" width="640" height="360" loading="lazy" style="width:100%;height:100%;object-fit:cover;display:block"></div>
+    <div class="card-body">
+      <div class="card-chips"><span class="chip">News</span></div>
+      <h3 class="card-title">UK launches the world&#39;s first AI biosecurity lab</h3>
+      <p class="card-meta">25 Oct 2026 • 4 min read</p>
+    </div>
+  </a>
+    <a class="card" href="/en/articles/dhs-deepseek-ban-federal-systems/" data-format="news" data-topics="AI,policy,DeepSeek">
+    <div class="card-illus"><img src="/assets/covers/cover-dhs-deepseek-ban-800.webp" srcset="/assets/covers/cover-dhs-deepseek-ban-800.webp 800w, /assets/covers/cover-dhs-deepseek-ban.webp 2048w" sizes="(max-width: 640px) 100vw, (max-width: 900px) 50vw, 368px" alt="Illustration of a stack of navy server blocks with one module being removed, and a broken orange chain floating nearby" width="640" height="360" loading="lazy" style="width:100%;height:100%;object-fit:cover;display:block"></div>
+    <div class="card-body">
+      <div class="card-chips"><span class="chip">News</span></div>
+      <h3 class="card-title">US orders DeepSeek purged from federal civilian IT systems</h3>
+      <p class="card-meta">24 Oct 2026 • 4 min read</p>
+    </div>
+  </a>
+    <a class="card" href="/en/articles/claude-duet/" data-format="news" data-topics="AI,agents,Claude">
+    <div class="card-illus"><img src="/assets/covers/cover-claude-duet-800.webp" srcset="/assets/covers/cover-claude-duet-800.webp 800w, /assets/covers/cover-claude-duet.webp 2048w" sizes="(max-width: 640px) 100vw, (max-width: 900px) 50vw, 368px" alt="Illustration of a small glowing robot assistant watching over a desk with floating app windows" width="640" height="360" loading="lazy" style="width:100%;height:100%;object-fit:cover;display:block"></div>
+    <div class="card-body">
+      <div class="card-chips"><span class="chip">News</span></div>
+      <h3 class="card-title">Anthropic launches Claude Duet, an always-on agent for small business</h3>
+      <p class="card-meta">23 Oct 2026 • 4 min read</p>
+    </div>
+  </a>
+    <a class="card" href="/en/articles/openai-models-google-cloud/" data-format="news" data-topics="AI,models,cloud">
+    <div class="card-illus"><img src="/assets/covers/cover-openai-gcloud-800.webp" srcset="/assets/covers/cover-openai-gcloud-800.webp 800w, /assets/covers/cover-openai-gcloud.webp 2048w" sizes="(max-width: 640px) 100vw, (max-width: 900px) 50vw, 368px" alt="Illustration of a large cloud built from three glowing model slots" width="640" height="360" loading="lazy" style="width:100%;height:100%;object-fit:cover;display:block"></div>
+    <div class="card-body">
+      <div class="card-chips"><span class="chip">News</span></div>
+      <h3 class="card-title">OpenAI&#39;s models are coming to Google Cloud</h3>
+      <p class="card-meta">22 Oct 2026 • 4 min read</p>
+    </div>
+  </a>
+    <a class="card" href="/en/articles/mistral-large-4-le-chonk/" data-format="news" data-topics="AI,open-source,models">
+    <div class="card-illus"><img src="/assets/covers/cover-mistral-800.webp" srcset="/assets/covers/cover-mistral-800.webp 800w, /assets/covers/cover-mistral.webp 2048w" sizes="(max-width: 640px) 100vw, (max-width: 900px) 50vw, 368px" alt="Illustration of a giant sphere made of interconnected modules" width="640" height="360" loading="lazy" style="width:100%;height:100%;object-fit:cover;display:block"></div>
+    <div class="card-body">
+      <div class="card-chips"><span class="chip">News</span></div>
+      <h3 class="card-title">Mistral Large 4, the trillion-parameter bet from Europe</h3>
+      <p class="card-meta">19 Oct 2026 • 5 min read</p>
+    </div>
+  </a>
+  </div>
+  <div class="search-empty" id="archiveEmpty" hidden>
+    <h2>Nothing matches these filters.</h2>
+    <p>Try different keywords or clear the filters.</p>
+  </div>
+</div>
+<script>
+(function () {
+  var params = new URLSearchParams(location.search);
+  var grid = document.getElementById('archiveGrid');
+  var empty = document.getElementById('archiveEmpty');
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.filter'));
+  function current() {
+    return {
+      format: params.get('format') || 'all',
+      topic: params.get('topik') || 'all'
+    };
+  }
+  function apply() {
+    var c = current(), shown = 0;
+    Array.prototype.forEach.call(grid.children, function (card) {
+      var ok = (c.format === 'all' || card.dataset.format === c.format) &&
+               (c.topic === 'all' || (card.dataset.topics || '').split(',').indexOf(c.topic) >= 0);
+      card.style.display = ok ? '' : 'none';
+      if (ok) shown++;
+    });
+    empty.hidden = shown > 0;
+    chips.forEach(function (ch) {
+      ch.setAttribute('aria-pressed', String(current()[ch.dataset.kind] === ch.dataset.value));
+    });
+  }
+  chips.forEach(function (ch) {
+    ch.addEventListener('click', function () {
+      var k = ch.dataset.kind === 'format' ? 'format' : 'topik';
+      if (current()[ch.dataset.kind] === ch.dataset.value) params.delete(k);
+      else params.set(k, ch.dataset.value);
+      history.replaceState(null, '', location.pathname + (params.toString() ? '?' + params : ''));
+      apply();
+    });
+  });
+  apply();
+})();
+</script>
+
+</main>
+<footer class="site-footer">
+  <div class="container bar">
+    <div>
+      <a class="wordmark" href="/en/" style="font-size:22px">hey<span class="dot">.</span>nous</a>
+      <p class="tag">An AI publication in English. Stay curious. Stay ahead.</p>
+      <p class="fine" style="margin-top:10px">
+        <a href="https://github.com/hey-nous" target="_blank" rel="noopener">GitHub</a> ·
+        <a href="https://www.instagram.com/hey.nous" target="_blank" rel="noopener">Instagram</a> ·
+        <a href="https://www.threads.com/@hey.nous" target="_blank" rel="noopener">Threads</a> ·
+        <a href="https://www.tiktok.com/@hey_nous" target="_blank" rel="noopener">TikTok</a> ·
+        <a href="https://x.com/hey_nous" target="_blank" rel="noopener">X</a> ·
+        <a href="/en/feed.xml" type="application/rss+xml">RSS</a>
+      </p>
+    </div>
+    <div>
+      <span class="locale-switch" role="group" aria-label="Language / Bahasa">
+        <a href="/id/berita/" aria-current="false">ID</a><a href="/en/news/" aria-current="true">EN</a>
+      </span>
+      <p class="fine">© 2026 hey.nous<br>Independent AI publication.</p>
+    </div>
+  </div>
+</footer>
+<script>
+(function () {
+  var btn = document.getElementById('menuBtn');
+  var nav = document.getElementById('siteNav');
+  if (btn && nav) btn.addEventListener('click', function () {
+    var open = nav.classList.toggle('open');
+    btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  var tt = document.getElementById('themeToggle');
+  var meta = document.getElementById('themeColor');
+  function sync(dark) {
+    if (tt) tt.setAttribute('aria-pressed', dark ? 'true' : 'false');
+    if (meta) meta.setAttribute('content', dark ? '#0D1220' : '#F7F3EC');
+  }
+  sync(document.documentElement.getAttribute('data-theme') === 'dark');
+  if (tt) tt.addEventListener('click', function () {
+    var dark = document.documentElement.getAttribute('data-theme') !== 'dark';
+    document.documentElement.setAttribute('data-theme', dark ? 'dark' : 'light');
+    try { localStorage.setItem('hn-theme', dark ? 'dark' : 'light'); } catch (e) {}
+    sync(dark);
+    var gf = document.querySelector('iframe.giscus-frame');
+    if (gf) {
+      try { gf.contentWindow.postMessage({ giscus: { setConfig: { theme: dark ? 'dark' : 'light' } } }, 'https://giscus.app'); } catch (e) {}
+    }
+  });
+})();
+</script>
+<!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "ba223815718c4598825d3c1c428cc8e6"}'></script><!-- End Cloudflare Web Analytics -->
+</body>
+</html>
