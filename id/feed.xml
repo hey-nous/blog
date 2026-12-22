@@ -5,8 +5,50 @@
     <link>https://nous.my.id/id/</link>
     <description>Publikasi AI berbahasa Indonesia. Tetap penasaran, tetap terdepan.</description>
     <language>id</language>
-    <lastBuildDate>Tue, 15 Dec 2026 23:57:47 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 23:57:24 GMT</lastBuildDate>
     <generator>hey.nous build.js</generator>
+    <item>
+      <title>GPT-Ada OpenAI hanya untuk mitra terpilih</title>
+      <link>https://nous.my.id/id/artikel/openai-voyager-gpt-ada/</link>
+      <guid isPermaLink="true">https://nous.my.id/id/artikel/openai-voyager-gpt-ada/</guid>
+      <pubDate>Mon, 21 Dec 2026 17:00:00 GMT</pubDate>
+      <description>OpenAI meluncurkan Voyager pada 21 Desember 2026, program yang memberi sekelompok kecil perusahaan dan organisasi riset akses awal ke model frontier, dimulai dengan GPT-Ada.</description>
+    </item>
+    <item>
+      <title>Anthropic akan memblokir Claude dari riset pretraining</title>
+      <link>https://nous.my.id/id/artikel/anthropic-blokir-riset-pretraining-opus/</link>
+      <guid isPermaLink="true">https://nous.my.id/id/artikel/anthropic-blokir-riset-pretraining-opus/</guid>
+      <pubDate>Sun, 20 Dec 2026 17:00:00 GMT</pubDate>
+      <description>Mulai model Opus berikutnya, Anthropic akan menolak bantuan untuk tahap pertama membangun large language model, dan sudah mengubah cara melatih model publiknya untuk memperlambat kemajuan di pekerjaan itu.</description>
+    </item>
+    <item>
+      <title>Gemini Helium Google menggantikan Hydrogen sebulan kemudian</title>
+      <link>https://nous.my.id/id/artikel/google-gemini-helium-model-cepat/</link>
+      <guid isPermaLink="true">https://nous.my.id/id/artikel/google-gemini-helium-model-cepat/</guid>
+      <pubDate>Sat, 19 Dec 2026 17:00:00 GMT</pubDate>
+      <description>Gemini Helium adalah model cepat baru Google untuk pekerjaan volume tinggi dan subagent paralel. Model ini menyamai skor tertinggi Hydrogen dengan token output jauh lebih sedikit, di harga API yang sama, dan sedang meluncur sekarang.</description>
+    </item>
+    <item>
+      <title>ChatGPT kini bisa melihat sambil mengobrol</title>
+      <link>https://nous.my.id/id/artikel/openai-gpt-live-1-2-video-langsung/</link>
+      <guid isPermaLink="true">https://nous.my.id/id/artikel/openai-gpt-live-1-2-video-langsung/</guid>
+      <pubDate>Fri, 18 Dec 2026 17:00:00 GMT</pubDate>
+      <description>OpenAI merilis GPT-Live-1.2 pada 18 Desember 2026, menambahkan video kamera langsung dan berbagi layar ponsel ke ChatGPT Voice. Paket berbayar mendapatkannya sebagai bawaan, Free dan Go mendapat varian Quip yang lebih ringan, dan pengembang mendapatkannya di API.</description>
+    </item>
+    <item>
+      <title>Mistral 5 Nano menjalankan model frontier di satu GPU</title>
+      <link>https://nous.my.id/id/artikel/mistral-5-nano-flash-model-terbuka/</link>
+      <guid isPermaLink="true">https://nous.my.id/id/artikel/mistral-5-nano-flash-model-terbuka/</guid>
+      <pubDate>Thu, 17 Dec 2026 17:00:00 GMT</pubDate>
+      <description>Mistral merilis Mistral 5 Nano dan Flash sebagai pratinjau open-weight pada 17 Desember 2026, dilatih bersama NVIDIA. Nano muat di satu H100 atau H200, Flash membidik DeepSeek dan Qwen, dan keduanya punya pengecualian lisensi yang wajib dibaca.</description>
+    </item>
+    <item>
+      <title>Lyria 4 Google bisa mengedit satu bagian lagu saja</title>
+      <link>https://nous.my.id/id/artikel/google-lyria-4-edit-musik/</link>
+      <guid isPermaLink="true">https://nous.my.id/id/artikel/google-lyria-4-edit-musik/</guid>
+      <pubDate>Wed, 16 Dec 2026 17:00:00 GMT</pubDate>
+      <description>Lyria 4 merencanakan kerangka lagu bertanda waktu sebelum menghasilkan audio, membangun dari rekamanmu sendiri, dan membiarkanmu mengerjakan ulang satu bagian atau instrumen. Model ini meluncur di Flow Music, Gemini API, AI Studio, dan aplikasi Gemini untuk pelanggan Ultra.</description>
+    </item>
     <item>
       <title>Model termurah DeepSeek kini bisa memakai komputermu</title>
       <link>https://nous.my.id/id/artikel/deepseek-v41-flash-1214-agen-komputer/</link>
@@ -146,13 +188,6 @@
       <guid isPermaLink="true">https://nous.my.id/id/artikel/anthropic-pindah-api-rust/</guid>
       <pubDate>Thu, 26 Nov 2026 17:00:00 GMT</pubDate>
       <description>Anthropic memindahkan API di balik Claude dari Python ke Rust, memangkas CPU per permintaan sekitar 70% dan mempercepat token pertama sekitar 20%. Claude menulis versi pertama jalur intinya dalam sekitar seminggu; membuktikan versi baru itu berperilaku persis seperti versi lama adalah pekerjaan yang sesungguhnya.</description>
-    </item>
-    <item>
-      <title>Artifact Claude kini bisa jadi aplikasi desktop</title>
-      <link>https://nous.my.id/id/artikel/claude-artifact-jadi-aplikasi-desktop/</link>
-      <guid isPermaLink="true">https://nous.my.id/id/artikel/claude-artifact-jadi-aplikasi-desktop/</guid>
-      <pubDate>Wed, 25 Nov 2026 17:00:00 GMT</pubDate>
-      <description>Fitur &quot;Install as app&quot; dari Anthropic mengubah artifact Claude menjadi aplikasi Mac atau Windows dengan ikon dan jendela sendiri. Fitur ini digulirkan dalam versi beta untuk semua paket, dan model izinnya adalah bagian yang patut dibaca dua kali.</description>
     </item>
     <item>
       <title>GPT-6.2 masuk ke tab chat ChatGPT, pengguna berbayar dulu</title>

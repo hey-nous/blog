@@ -5,8 +5,50 @@
     <link>https://nous.my.id/en/</link>
     <description>An AI publication in English. Stay curious. Stay ahead.</description>
     <language>en-us</language>
-    <lastBuildDate>Tue, 15 Dec 2026 23:57:47 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 23:57:24 GMT</lastBuildDate>
     <generator>hey.nous build.js</generator>
+    <item>
+      <title>OpenAI&#39;s GPT-Ada is for selected partners only</title>
+      <link>https://nous.my.id/en/articles/openai-voyager-gpt-ada/</link>
+      <guid isPermaLink="true">https://nous.my.id/en/articles/openai-voyager-gpt-ada/</guid>
+      <pubDate>Mon, 21 Dec 2026 17:00:00 GMT</pubDate>
+      <description>OpenAI launched Voyager on December 21, 2026, a program that gives a small group of companies and research organizations early access to frontier models, starting with GPT-Ada.</description>
+    </item>
+    <item>
+      <title>Anthropic will block Claude from pretraining research</title>
+      <link>https://nous.my.id/en/articles/anthropic-blocks-pretraining-research-opus/</link>
+      <guid isPermaLink="true">https://nous.my.id/en/articles/anthropic-blocks-pretraining-research-opus/</guid>
+      <pubDate>Sun, 20 Dec 2026 17:00:00 GMT</pubDate>
+      <description>Starting with its next Opus model, Anthropic will refuse help with the first stage of building large language models, and it has already changed how it trains public models to slow their progress at that work.</description>
+    </item>
+    <item>
+      <title>Google&#39;s Gemini Helium replaces Hydrogen after a month</title>
+      <link>https://nous.my.id/en/articles/google-gemini-helium/</link>
+      <guid isPermaLink="true">https://nous.my.id/en/articles/google-gemini-helium/</guid>
+      <pubDate>Sat, 19 Dec 2026 17:00:00 GMT</pubDate>
+      <description>Gemini Helium is Google&#39;s new fast model for high-volume work and parallel subagents. It matches Hydrogen&#39;s top score with far fewer output tokens, at the same API price, and it is rolling out now.</description>
+    </item>
+    <item>
+      <title>ChatGPT can now see while it talks to you</title>
+      <link>https://nous.my.id/en/articles/openai-gpt-live-1-2-video/</link>
+      <guid isPermaLink="true">https://nous.my.id/en/articles/openai-gpt-live-1-2-video/</guid>
+      <pubDate>Fri, 18 Dec 2026 17:00:00 GMT</pubDate>
+      <description>OpenAI released GPT-Live-1.2 on December 18, 2026, adding live camera video and phone screen sharing to ChatGPT Voice. Paid plans get it by default, Free and Go get a lighter Quip variant, and developers get it in the API.</description>
+    </item>
+    <item>
+      <title>Mistral 5 Nano runs a frontier model on one GPU</title>
+      <link>https://nous.my.id/en/articles/mistral-5-nano-flash-open-weights/</link>
+      <guid isPermaLink="true">https://nous.my.id/en/articles/mistral-5-nano-flash-open-weights/</guid>
+      <pubDate>Thu, 17 Dec 2026 17:00:00 GMT</pubDate>
+      <description>Mistral released Mistral 5 Nano and Flash as open-weight previews on December 17, 2026, pretrained with NVIDIA. Nano fits on a single H100 or H200, Flash aims at DeepSeek and Qwen, and both carry a licence carve-out worth reading.</description>
+    </item>
+    <item>
+      <title>Google&#39;s Lyria 4 lets you edit one part of a song</title>
+      <link>https://nous.my.id/en/articles/google-lyria-4-music-editing/</link>
+      <guid isPermaLink="true">https://nous.my.id/en/articles/google-lyria-4-music-editing/</guid>
+      <pubDate>Wed, 16 Dec 2026 17:00:00 GMT</pubDate>
+      <description>Lyria 4 plans a timestamped song outline before it generates, builds around your own recordings, and lets you rework one section or instrument. It is rolling out in Flow Music, the Gemini API, AI Studio, and the Gemini app for Ultra subscribers.</description>
+    </item>
     <item>
       <title>DeepSeek&#39;s cheapest model learned to use your computer</title>
       <link>https://nous.my.id/en/articles/deepseek-v41-flash-1214/</link>
@@ -146,13 +188,6 @@
       <guid isPermaLink="true">https://nous.my.id/en/articles/anthropic-messages-api-rust/</guid>
       <pubDate>Thu, 26 Nov 2026 17:00:00 GMT</pubDate>
       <description>Anthropic moved the API behind Claude from Python to Rust, cutting CPU per request by about 70% and median time to first token by about 20%. Claude wrote the first version of the core path in about a week; proving the new version behaved exactly like the old one was the real work.</description>
-    </item>
-    <item>
-      <title>Claude artifacts can now become desktop apps</title>
-      <link>https://nous.my.id/en/articles/claude-install-as-app/</link>
-      <guid isPermaLink="true">https://nous.my.id/en/articles/claude-install-as-app/</guid>
-      <pubDate>Wed, 25 Nov 2026 17:00:00 GMT</pubDate>
-      <description>Anthropic&#39;s &quot;Install as app&quot; turns a Claude artifact into a Mac or Windows app with its own icon and window. It is rolling out in beta on every plan, and the permission model is the part worth reading twice.</description>
     </item>
     <item>
       <title>GPT-6.2 arrives in ChatGPT&#39;s chat tab for paid users</title>

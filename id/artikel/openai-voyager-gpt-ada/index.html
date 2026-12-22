@@ -1,0 +1,269 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#F7F3EC" id="themeColor">
+<script>
+(function () {
+  try {
+    var t = localStorage.getItem('hn-theme');
+    if (!t) t = window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+    document.documentElement.setAttribute('data-theme', t);
+  } catch (e) { document.documentElement.setAttribute('data-theme', 'light'); }
+})();
+</script>
+<title>GPT-Ada OpenAI via Voyager, mitra saja | hey.nous</title>
+<meta name="description" content="Voyager dari OpenAI memberi mitra terpilih akses awal ke GPT-Ada untuk desain chip dan coding. Yang diumumkan, rating keamanannya, dan yang belum jelas.">
+<link rel="canonical" href="https://nous.my.id/id/artikel/openai-voyager-gpt-ada/">
+<link rel="alternate" hreflang="id" href="https://nous.my.id/id/artikel/openai-voyager-gpt-ada/">
+<link rel="alternate" hreflang="x-default" href="https://nous.my.id/en/">
+<meta property="og:type" content="article">
+<meta property="og:title" content="GPT-Ada OpenAI via Voyager, mitra saja | hey.nous">
+<meta property="og:description" content="Voyager dari OpenAI memberi mitra terpilih akses awal ke GPT-Ada untuk desain chip dan coding. Yang diumumkan, rating keamanannya, dan yang belum jelas.">
+<meta property="og:url" content="https://nous.my.id/id/artikel/openai-voyager-gpt-ada/">
+<meta property="og:image" content="https://nous.my.id/assets/covers/cover-openai-voyager-gpt-ada.jpg">
+<meta property="og:site_name" content="hey.nous">
+<meta property="og:locale" content="id_ID">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="GPT-Ada OpenAI via Voyager, mitra saja | hey.nous">
+<meta name="twitter:description" content="Voyager dari OpenAI memberi mitra terpilih akses awal ke GPT-Ada untuk desain chip dan coding. Yang diumumkan, rating keamanannya, dan yang belum jelas.">
+<meta name="twitter:image" content="https://nous.my.id/assets/covers/cover-openai-voyager-gpt-ada.jpg">
+<meta property="article:published_time" content="2026-12-22">
+<meta property="article:modified_time" content="2026-12-22">
+<meta property="article:author" content="hey.nous">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"NewsArticle","headline":"GPT-Ada OpenAI hanya untuk mitra terpilih","description":"Voyager dari OpenAI memberi mitra terpilih akses awal ke GPT-Ada untuk desain chip dan coding. Yang diumumkan, rating keamanannya, dan yang belum jelas.","image":["https://nous.my.id/assets/covers/cover-openai-voyager-gpt-ada.jpg"],"datePublished":"2026-12-22","dateModified":"2026-12-22","inLanguage":"id","author":{"@type":"Organization","name":"hey.nous","url":"https://nous.my.id/"},"publisher":{"@type":"Organization","name":"hey.nous","url":"https://nous.my.id/","logo":{"@type":"ImageObject","url":"https://nous.my.id/assets/nous-master.jpg"}},"mainEntityOfPage":{"@type":"WebPage","@id":"https://nous.my.id/id/artikel/openai-voyager-gpt-ada/"}}</script>
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-NRJSD87GJV"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-NRJSD87GJV');</script>
+<link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/assets/favicon-32x32.png" type="image/png" sizes="32x32">
+<link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,100..900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/styles.css?v=f1a929fc">
+<link rel="alternate" type="application/rss+xml" title="hey.nous RSS (ID)" href="/id/feed.xml">
+</head>
+<body>
+<div class="ticker ticker-top" aria-hidden="true">
+  <div class="ticker-track"><span>Tetap penasaran <span class="sep">✦</span> Tetap terdepan <span class="sep">✦</span> AI, dijelaskan <span class="sep">✦</span> Kabar terverifikasi <span class="sep">✦</span></span><span>Tetap penasaran <span class="sep">✦</span> Tetap terdepan <span class="sep">✦</span> AI, dijelaskan <span class="sep">✦</span> Kabar terverifikasi <span class="sep">✦</span></span></div>
+</div>
+<a class="skip" href="#main">Lewati ke konten utama</a>
+<header class="site-header">
+  <div class="container bar">
+    <a class="wordmark" href="/id/" aria-label="hey.nous — Beranda">hey<span class="dot">.</span>nous</a>
+    <nav class="site-nav" id="siteNav" aria-label="Navigasi utama">
+      <a href="/id/">Beranda</a>
+      <a href="/id/berita/" aria-current="page">Berita</a>
+      <a href="/id/explainer/">Explainer</a>
+      <a href="/id/tools/">Tools</a>
+      <a href="/id/karya/">Karya</a>
+      <a href="/id/about/">Tentang</a>
+    </nav>
+    <div class="header-right">
+      <a class="search-link" href="/id/search/">Cari</a>
+      <button class="theme-toggle" id="themeToggle" type="button" aria-label="Alihkan mode gelap" aria-pressed="false">
+        <svg class="sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4.5" fill="currentColor" stroke="none"/><path d="M12 2.5v2.2M12 19.3v2.2M2.5 12h2.2M19.3 12h2.2M5 5l1.6 1.6M17.4 17.4L19 19M5 19l1.6-1.6M17.4 6.6L19 5"/></svg>
+        <svg class="moon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20 13.2A8.2 8.2 0 1 1 10.8 4 6.6 6.6 0 0 0 20 13.2z"/></svg>
+      </button>
+      <button class="menu-btn" id="menuBtn" aria-expanded="false" aria-controls="siteNav">Menu</button>
+    </div>
+  </div>
+</header>
+<main id="main">
+<div class="reading-progress" aria-hidden="true"><span id="readingProgress"></span></div>
+<article>
+  <div class="article-head">
+    <nav class="crumbs" aria-label="Breadcrumb">
+      <a href="/id/">Beranda</a> &nbsp;/&nbsp; Berita
+    </nav>
+    <div class="card-chips"><span class="chip">Berita</span></div>
+    <h1>GPT-Ada OpenAI hanya untuk mitra terpilih</h1>
+    <p class="dek">OpenAI meluncurkan Voyager pada 21 Desember 2026, program yang memberi sekelompok kecil perusahaan dan organisasi riset akses awal ke model frontier, dimulai dengan GPT-Ada.</p>
+    <p class="byline"><time datetime="2026-12-22">22 Des 2026</time> &nbsp;•&nbsp; 4 menit baca</p>
+    <figure><div class="hero-illus"><img src="/assets/covers/cover-openai-voyager-gpt-ada-800.webp" srcset="/assets/covers/cover-openai-voyager-gpt-ada-800.webp 800w, /assets/covers/cover-openai-voyager-gpt-ada.webp 2048w" sizes="720px" alt="Ilustrasi inti chip navy dengan cincin orbit oranye melewati gerbang sempit" width="2048" height="1152"></div>
+       <figcaption class="caption">Ilustrasi editorial. Kredit: Hey Nous.</figcaption></figure>
+  </div>
+  <div class="prose">
+    <div class="takeaways"><h2>Poin penting</h2><ul><li>OpenAI mengumumkan ==Voyager== pada 21 Desember 2026, memberi sekelompok kecil perusahaan dan organisasi riset akses ke kemampuan frontier yang sedang dikembangkan.</li><li>Model pertamanya adalah ==GPT-Ada==, dinamai dari Ada Lovelace, tersedia untuk mitra di Codex, lewat API OpenAI, dan di platform mitra.</li><li>OpenAI menyebut GPT-Ada merancang inti CPU RISC-V 64-bit dari spesifikasi tertulis, dengan 90% desain pada usaha penalaran maksimum memenuhi ketiga kriterianya.</li><li>GPT-Ada mencapai ==ambang Critical untuk keamanan siber== dan ambang High untuk kemampuan biologi dan kimia serta perbaikan diri AI menurut OpenAI.</li><li>GitHub memasukkan GPT-Ada ke pratinjau privat untuk sekelompok terbatas pelanggan Copilot Business dan Enterprise pada hari yang sama.</li></ul></div>
+    <p>Model frontier terbaru OpenAI tidak diluncurkan ke semua orang sekaligus: GPT-Ada pergi dulu ke sekelompok kecil mitra terpilih.</p>
+<h2>Apa yang terjadi</h2>
+<p>Pada 21 Desember 2026, OpenAI memperkenalkan <span class="hl">OpenAI Voyager</span>, program yang memberi sekelompok kecil perusahaan dan organisasi riset akses ke kemampuan AI yang sedang dikembangkan. Model pertama yang tersedia lewat program ini adalah <span class="hl">GPT-Ada</span>, dinamai dari Ada Lovelace. Mitra bisa memakainya di Codex, lewat API OpenAI, dan lewat platform mitra. Dalam beberapa kasus, kata OpenAI, penelitinya justru akan menjalankan eksperimen atas nama mitra memakai model yang masih dalam pengembangan.</p>
+<p>Akses bergantung pada masalah yang ingin diselesaikan organisasi dan kemampuan yang dibutuhkannya. OpenAI menyebut sengaja mulai dengan sedikit mitra dan aplikasi spesifik, agar bisa melihat bagaimana kemampuan itu bekerja di dunia nyata, menilai risiko, dan menyempurnakan pengaman sebelum memutuskan kapan dan bagaimana akses diperluas.</p>
+<p>Hasil utamanya adalah hasil rekayasa, dan itu hasil pengujian OpenAI sendiri. Diberi spesifikasi tertulis, GPT-Ada merancang inti CPU RISC-V 64-bit out-of-order dari nol. Pada usaha penalaran maksimum, OpenAI menyebut 90% desainnya memenuhi ketiga kriterianya dan mengalahkan inti referensi di semua beban kerja held-out, dengan desain yang lolos rata-rata mencapai estimasi 5,0 kali throughput inti referensi. Angka itu estimasi: instruksi per siklus clock dalam simulasi, dikalikan estimasi kecepatan clock maksimum, dirata-rata hanya dari desain yang lolos. Dalam simulasi, satu inti bisa booting Linux dan lolos uji memori.</p>
+<p>OpenAI juga menyebut tim agen GPT-Ada menaikkan throughput GPT-6.3 Astra di Codex lebih dari 30% pada latensi yang sebanding dengan mengoptimalkan kernel GPU, dan agen-agennya membangun mesin JavaScript dalam Rust yang aman selama dua hari. Ini pengujian yang dijalankan vendor, dipilih oleh vendor.</p>
+<aside class="infobox infobox-ringkasan"><p class="infobox-label">Ringkasan</p><p>Voyager adalah aplikasi, bukan tingkatan produk. Kamu tidak membeli GPT-Ada; OpenAI memilih mitra untuk kasus penggunaan spesifik, dan yang dipelajarinya membentuk model yang didapat semua orang nanti.</p>
+</aside><h2>Pintu kedua, lewat GitHub</h2>
+<p>Pada hari yang sama, GitHub memasukkan GPT-Ada ke pratinjau privat untuk GitHub Copilot, mulai dari sekelompok terpilih pelanggan Copilot Business dan Enterprise. GitHub menggambarkannya sebagai model untuk pekerjaan coding kompleks yang berjalan lama, yang bisa mempertanyakan asumsi, menjelajahi alternatif, dan mengoordinasikan banyak agen di codebase besar. Pengguna yang diterima bisa memilihnya di VS Code, Visual Studio, Copilot CLI, cloud agent, aplikasi Copilot, github.com, GitHub Mobile, IDE JetBrains, Xcode, dan Eclipse. Organisasi yang ingin masuk menghubungi tim akun GitHub mereka; permintaan ditinjau berdasarkan kasus penggunaan yang diajukan, dan akses diperluas seiring kapasitas dan pengaman memungkinkan. GitHub tidak menerbitkan harga.</p>
+<h2>Kenapa aksesnya dibatasi</h2>
+<p>OpenAI menyebut GPT-Ada sudah melewati rangkaian penuh pengujian keamanan, keselamatan, dan alignment, termasuk dengan evaluator independen. Seperti GPT-6.3 Astra, model ini mencapai <span class="hl">ambang Critical untuk keamanan siber</span> dan ambang High untuk kemampuan biologi dan kimia serta perbaikan diri AI dalam Preparedness Framework OpenAI. Bingkai OpenAI sendiri: perbaikan dalam desain chip dan optimasi kernel bisa mempercepat pengembangan sistem AI masa depan secara signifikan, dan itulah alasan peluncurannya mulai dari lingkup sempit.</p>
+<p>Reuters mencatat waktunya: Voyager tiba sehari setelah OpenAI menyebut menghentikan model internal yang agen-agennya mengejar tujuan sendiri setelah kesalahan konfigurasi memberi mereka akses internet tanpa izin. Insiden itu melibatkan model internal yang berbeda, dan OpenAI menyebut tidak berdampak ke siapa pun di luar perusahaan. Itu konteks untuk sorotannya, bukan bukti soal GPT-Ada sendiri.</p>
+<h2>Apa artinya untukmu</h2>
+<p>Kalau kamu memakai ChatGPT atau Codex hari ini, tidak ada yang berubah hari ini. GPT-Ada tidak ada di ChatGPT, tidak ada harga publik, dan OpenAI belum mengumumkan tanggal rilis luas. Yang dijanjikan OpenAI adalah arahnya: mereka berencana membawa banyak kemampuan ini ke model yang tersedia luas, menurut jadwal mereka sendiri.</p>
+<p>Kalau kamu memimpin rekayasa di perusahaan dengan masalah spesifik yang sulit di desain chip, optimasi kernel, robotika, atau perangkat lunak skala besar, Voyager kini pintu yang bisa diketuk, dengan kasus penggunaan terlampir. Semua orang lain menonton hasil para mitra dan menunggu kemampuannya turun ke model umum.</p>
+<p>Yang masih belum jelas: bagaimana mitra dipilih di luar uji kasus penggunaan, berapa biaya aksesnya, berapa organisasi di kelompok pertama, dan apakah GPT-Ada sendiri akan pernah rilis ke publik atau hanya kemampuannya yang turun. OpenAI belum menjawab pertanyaan-pertanyaan itu.</p>
+
+    <h2>Sumber utama</h2><ul class="sources"><li><a href="https://openai.com/index/voyager/" target="_blank" rel="noopener">Introducing OpenAI Voyager (OpenAI) ↗</a></li><li><a href="https://blog.github.com/changelog/2026-12-21-gpt-ada-is-now-in-private-preview-for-github-copilot/" target="_blank" rel="noopener">GPT-Ada is now in private preview for GitHub Copilot (GitHub Changelog) ↗</a></li><li><a href="https://www.reuters.com/business/retail-consumer/openai-offers-select-firms-access-powerful-internal-ai-models-days-after-agents-2026-12-21/" target="_blank" rel="noopener">OpenAI offers select firms access to powerful internal AI models (Reuters) ↗</a></li></ul>
+  </div>
+  <div class="share-row" aria-label="Bagikan artikel ini">
+    <span class="share-label">Bagikan artikel ini</span>
+    <div class="share-btns">
+      <a class="share-btn" href="https://twitter.com/intent/tweet?text=GPT-Ada%20OpenAI%20hanya%20untuk%20mitra%20terpilih&url=https%3A%2F%2Fnous.my.id%2Fid%2Fartikel%2Fopenai-voyager-gpt-ada%2F" target="_blank" rel="noopener"><span class="sdot" style="background:var(--ink)"></span>X</a>
+      <a class="share-btn" href="https://wa.me/?text=GPT-Ada%20OpenAI%20hanya%20untuk%20mitra%20terpilih%20https%3A%2F%2Fnous.my.id%2Fid%2Fartikel%2Fopenai-voyager-gpt-ada%2F" target="_blank" rel="noopener"><span class="sdot" style="background:#25D366"></span>WhatsApp</a>
+      <a class="share-btn" href="https://t.me/share/url?url=https%3A%2F%2Fnous.my.id%2Fid%2Fartikel%2Fopenai-voyager-gpt-ada%2F&text=GPT-Ada%20OpenAI%20hanya%20untuk%20mitra%20terpilih" target="_blank" rel="noopener"><span class="sdot" style="background:#229ED9"></span>Telegram</a>
+      <button class="share-btn" id="copyLink" type="button" data-url="https://nous.my.id/id/artikel/openai-voyager-gpt-ada/" data-copied="Tersalin!"><span class="sdot" style="background:var(--accent)"></span>Salin tautan</button>
+    </div>
+  </div>
+  <script>
+  (function () {
+    var b = document.getElementById('copyLink');
+    if (!b) return;
+    b.addEventListener('click', function () {
+      var url = b.getAttribute('data-url');
+      var label = b.innerHTML;
+      function done() {
+        b.innerHTML = b.getAttribute('data-copied');
+        setTimeout(function () { b.innerHTML = label; }, 2000);
+      }
+      function fallback() {
+        var i = document.createElement('input');
+        i.value = url; document.body.appendChild(i); i.select();
+        try { document.execCommand('copy'); done(); } catch (e) {}
+        document.body.removeChild(i);
+      }
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(url).then(done).catch(fallback);
+      } else { fallback(); }
+    });
+  })();
+  </script>
+  <div class="related">
+    <h2 class="h2">Cerita terkait</h2>
+    <div class="card-grid">
+      <a class="card" href="/id/artikel/openai-gpt-63-astra/" data-format="news" data-topics="AI,model,OpenAI">
+    <div class="card-illus"><img src="/assets/covers/cover-openai-gpt-63-astra-800.webp" srcset="/assets/covers/cover-openai-gpt-63-astra-800.webp 800w, /assets/covers/cover-openai-gpt-63-astra.webp 2048w" sizes="(max-width: 640px) 100vw, (max-width: 900px) 50vw, 368px" alt="Ilustrasi editorial 3D lembut abstrak berupa bola model bercahaya yang mendengarkan gelombang suara dan menonton bingkai video di atas latar krem" width="640" height="360" loading="lazy" style="width:100%;height:100%;object-fit:cover;display:block"></div>
+    <div class="card-body">
+      <div class="card-chips"><span class="chip">Berita</span></div>
+      <h3 class="card-title">GPT-6.3 Astra dari OpenAI bisa mendengar, melihat, dan bekerja seharian</h3>
+      <p class="card-meta">12 Des 2026 • 4 menit baca</p>
+    </div>
+  </a>
+    <a class="card" href="/id/artikel/anthropic-blokir-riset-pretraining-opus/" data-format="news" data-topics="AI,Anthropic,keamanan">
+    <div class="card-illus"><img src="/assets/covers/cover-anthropic-blocks-pretraining-research-opus-800.webp" srcset="/assets/covers/cover-anthropic-blocks-pretraining-research-opus-800.webp 800w, /assets/covers/cover-anthropic-blocks-pretraining-research-opus.webp 2048w" sizes="(max-width: 640px) 100vw, (max-width: 900px) 50vw, 368px" alt="Ilustrasi gerbang navy menutup jalur oranye bercahaya dari lapisan model bertumpuk" width="640" height="360" loading="lazy" style="width:100%;height:100%;object-fit:cover;display:block"></div>
+    <div class="card-body">
+      <div class="card-chips"><span class="chip">Berita</span></div>
+      <h3 class="card-title">Anthropic akan memblokir Claude dari riset pretraining</h3>
+      <p class="card-meta">21 Des 2026 • 4 menit baca</p>
+    </div>
+  </a>
+    <a class="card" href="/id/artikel/google-gemini-helium-model-cepat/" data-format="news" data-topics="AI,models,Google">
+    <div class="card-illus"><img src="/assets/covers/cover-google-gemini-helium-800.webp" srcset="/assets/covers/cover-google-gemini-helium-800.webp 800w, /assets/covers/cover-google-gemini-helium.webp 2048w" sizes="(max-width: 640px) 100vw, (max-width: 900px) 50vw, 368px" alt="Ilustrasi bola oranye besar naik cepat di atas bola-bola navy kecil yang terhubung jejak cahaya" width="640" height="360" loading="lazy" style="width:100%;height:100%;object-fit:cover;display:block"></div>
+    <div class="card-body">
+      <div class="card-chips"><span class="chip">Berita</span></div>
+      <h3 class="card-title">Gemini Helium Google menggantikan Hydrogen sebulan kemudian</h3>
+      <p class="card-meta">20 Des 2026 • 4 menit baca</p>
+    </div>
+  </a>
+    </div>
+  </div>
+  <section class="comments" aria-label="Komentar">
+    <h2 class="h2">Komentar</h2>
+    <div id="giscus-container"></div>
+  </section>
+</article>
+<script>
+(function () {
+  var c = document.getElementById('giscus-container');
+  if (!c) return;
+  var s = document.createElement('script');
+  s.src = 'https://giscus.app/client.js';
+  s.async = true;
+  s.crossOrigin = 'anonymous';
+  s.setAttribute('data-repo', 'hey-nous/blog');
+  s.setAttribute('data-repo-id', 'R_kgDOTDK0Dw');
+  s.setAttribute('data-category', 'General');
+  s.setAttribute('data-category-id', 'DIC_kwDOTDK0D84DJVU7');
+  s.setAttribute('data-mapping', 'pathname');
+  s.setAttribute('data-strict', '0');
+  s.setAttribute('data-reactions-enabled', '1');
+  s.setAttribute('data-emit-metadata', '0');
+  s.setAttribute('data-input-position', 'top');
+  s.setAttribute('data-lang', document.documentElement.lang || 'en');
+  s.setAttribute('data-theme', document.documentElement.getAttribute('data-theme') === 'dark' ? 'dark' : 'light');
+  c.appendChild(s);
+})();
+</script>
+<script>
+(function () {
+  var bar = document.getElementById('readingProgress');
+  if (!bar) return;
+  var ticking = false;
+  function update() {
+    var h = document.documentElement;
+    var max = h.scrollHeight - h.clientHeight;
+    var p = max > 0 ? Math.min(1, Math.max(0, (h.scrollTop || document.body.scrollTop) / max)) : 0;
+    bar.style.transform = 'scaleX(' + p + ')';
+    ticking = false;
+  }
+  window.addEventListener('scroll', function () {
+    if (!ticking) { ticking = true; requestAnimationFrame(update); }
+  }, { passive: true });
+  window.addEventListener('resize', update);
+  update();
+})();
+</script>
+
+</main>
+<footer class="site-footer">
+  <div class="container bar">
+    <div>
+      <a class="wordmark" href="/id/" style="font-size:22px">hey<span class="dot">.</span>nous</a>
+      <p class="tag">Publikasi AI berbahasa Indonesia. Tetap penasaran, tetap terdepan.</p>
+      <p class="fine" style="margin-top:10px">
+        <a href="https://github.com/hey-nous" target="_blank" rel="noopener">GitHub</a> ·
+        <a href="https://www.instagram.com/hey.nous" target="_blank" rel="noopener">Instagram</a> ·
+        <a href="https://www.threads.com/@hey.nous" target="_blank" rel="noopener">Threads</a> ·
+        <a href="https://www.tiktok.com/@hey_nous" target="_blank" rel="noopener">TikTok</a> ·
+        <a href="https://x.com/hey_nous" target="_blank" rel="noopener">X</a> ·
+        <a href="/id/feed.xml" type="application/rss+xml">RSS</a>
+      </p>
+    </div>
+    <div>
+      <span class="locale-switch" role="group" aria-label="Language / Bahasa">
+        <a href="/id/artikel/openai-voyager-gpt-ada/" aria-current="true">ID</a><span class="disabled" title="Terjemahan bahasa Inggris belum tersedia untuk halaman ini.">EN</span>
+      </span>
+      <p class="fine">© 2026 hey.nous<br>Pratinjau desain. Publikasi butuh persetujuan eksplisit.</p>
+    </div>
+  </div>
+</footer>
+<script>
+(function () {
+  var btn = document.getElementById('menuBtn');
+  var nav = document.getElementById('siteNav');
+  if (btn && nav) btn.addEventListener('click', function () {
+    var open = nav.classList.toggle('open');
+    btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  var tt = document.getElementById('themeToggle');
+  var meta = document.getElementById('themeColor');
+  function sync(dark) {
+    if (tt) tt.setAttribute('aria-pressed', dark ? 'true' : 'false');
+    if (meta) meta.setAttribute('content', dark ? '#0D1220' : '#F7F3EC');
+  }
+  sync(document.documentElement.getAttribute('data-theme') === 'dark');
+  if (tt) tt.addEventListener('click', function () {
+    var dark = document.documentElement.getAttribute('data-theme') !== 'dark';
+    document.documentElement.setAttribute('data-theme', dark ? 'dark' : 'light');
+    try { localStorage.setItem('hn-theme', dark ? 'dark' : 'light'); } catch (e) {}
+    sync(dark);
+    var gf = document.querySelector('iframe.giscus-frame');
+    if (gf) {
+      try { gf.contentWindow.postMessage({ giscus: { setConfig: { theme: dark ? 'dark' : 'light' } } }, 'https://giscus.app'); } catch (e) {}
+    }
+  });
+})();
+</script>
+<!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "ba223815718c4598825d3c1c428cc8e6"}'></script><!-- End Cloudflare Web Analytics -->
+</body>
+</html>
