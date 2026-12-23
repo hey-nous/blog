@@ -1,0 +1,269 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#F7F3EC" id="themeColor">
+<script>
+(function () {
+  try {
+    var t = localStorage.getItem('hn-theme');
+    if (!t) t = window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+    document.documentElement.setAttribute('data-theme', t);
+  } catch (e) { document.documentElement.setAttribute('data-theme', 'light'); }
+})();
+</script>
+<title>Claude Opus 5.6 and Sonnet 5.6 launch | hey.nous</title>
+<meta name="description" content="Claude Opus 5.6 and Sonnet 5.6 are out at the same prices, with Sonnet free by default and stricter safeguards. What changed and what to watch.">
+<link rel="canonical" href="https://nous.my.id/en/articles/claude-opus-5-6-sonnet-5-6/">
+<link rel="alternate" hreflang="en" href="https://nous.my.id/en/articles/claude-opus-5-6-sonnet-5-6/">
+<link rel="alternate" hreflang="id" href="https://nous.my.id/id/artikel/claude-opus-5-6-sonnet-5-6/">
+<link rel="alternate" hreflang="x-default" href="https://nous.my.id/en/">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Claude Opus 5.6 and Sonnet 5.6 launch | hey.nous">
+<meta property="og:description" content="Claude Opus 5.6 and Sonnet 5.6 are out at the same prices, with Sonnet free by default and stricter safeguards. What changed and what to watch.">
+<meta property="og:url" content="https://nous.my.id/en/articles/claude-opus-5-6-sonnet-5-6/">
+<meta property="og:image" content="https://nous.my.id/assets/covers/cover-claude-opus-5-6-sonnet-5-6.jpg">
+<meta property="og:site_name" content="hey.nous">
+<meta property="og:locale" content="en_US">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Claude Opus 5.6 and Sonnet 5.6 launch | hey.nous">
+<meta name="twitter:description" content="Claude Opus 5.6 and Sonnet 5.6 are out at the same prices, with Sonnet free by default and stricter safeguards. What changed and what to watch.">
+<meta name="twitter:image" content="https://nous.my.id/assets/covers/cover-claude-opus-5-6-sonnet-5-6.jpg">
+<meta property="article:published_time" content="2026-12-23">
+<meta property="article:modified_time" content="2026-12-23">
+<meta property="article:author" content="hey.nous">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"NewsArticle","headline":"Claude Opus 5.6 and Sonnet 5.6 are here, free tier too","description":"Claude Opus 5.6 and Sonnet 5.6 are out at the same prices, with Sonnet free by default and stricter safeguards. What changed and what to watch.","image":["https://nous.my.id/assets/covers/cover-claude-opus-5-6-sonnet-5-6.jpg"],"datePublished":"2026-12-23","dateModified":"2026-12-23","inLanguage":"en","author":{"@type":"Organization","name":"hey.nous","url":"https://nous.my.id/"},"publisher":{"@type":"Organization","name":"hey.nous","url":"https://nous.my.id/","logo":{"@type":"ImageObject","url":"https://nous.my.id/assets/nous-master.jpg"}},"mainEntityOfPage":{"@type":"WebPage","@id":"https://nous.my.id/en/articles/claude-opus-5-6-sonnet-5-6/"}}</script>
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-NRJSD87GJV"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-NRJSD87GJV');</script>
+<link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/assets/favicon-32x32.png" type="image/png" sizes="32x32">
+<link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,100..900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/styles.css?v=f1a929fc">
+<link rel="alternate" type="application/rss+xml" title="hey.nous RSS (EN)" href="/en/feed.xml">
+</head>
+<body>
+<div class="ticker ticker-top" aria-hidden="true">
+  <div class="ticker-track"><span>Stay curious <span class="sep">✦</span> Stay ahead <span class="sep">✦</span> AI, explained <span class="sep">✦</span> Verified news <span class="sep">✦</span></span><span>Stay curious <span class="sep">✦</span> Stay ahead <span class="sep">✦</span> AI, explained <span class="sep">✦</span> Verified news <span class="sep">✦</span></span></div>
+</div>
+<a class="skip" href="#main">Skip to main content</a>
+<header class="site-header">
+  <div class="container bar">
+    <a class="wordmark" href="/en/" aria-label="hey.nous — Home">hey<span class="dot">.</span>nous</a>
+    <nav class="site-nav" id="siteNav" aria-label="Main navigation">
+      <a href="/en/">Home</a>
+      <a href="/en/news/" aria-current="page">News</a>
+      <a href="/en/explainers/">Explainers</a>
+      <a href="/en/tools/">Tools</a>
+      <a href="/en/works/">Works</a>
+      <a href="/en/about/">About</a>
+    </nav>
+    <div class="header-right">
+      <a class="search-link" href="/en/search/">Search</a>
+      <button class="theme-toggle" id="themeToggle" type="button" aria-label="Toggle dark mode" aria-pressed="false">
+        <svg class="sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4.5" fill="currentColor" stroke="none"/><path d="M12 2.5v2.2M12 19.3v2.2M2.5 12h2.2M19.3 12h2.2M5 5l1.6 1.6M17.4 17.4L19 19M5 19l1.6-1.6M17.4 6.6L19 5"/></svg>
+        <svg class="moon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20 13.2A8.2 8.2 0 1 1 10.8 4 6.6 6.6 0 0 0 20 13.2z"/></svg>
+      </button>
+      <button class="menu-btn" id="menuBtn" aria-expanded="false" aria-controls="siteNav">Menu</button>
+    </div>
+  </div>
+</header>
+<main id="main">
+<div class="reading-progress" aria-hidden="true"><span id="readingProgress"></span></div>
+<article>
+  <div class="article-head">
+    <nav class="crumbs" aria-label="Breadcrumb">
+      <a href="/en/">Home</a> &nbsp;/&nbsp; News
+    </nav>
+    <div class="card-chips"><span class="chip">News</span></div>
+    <h1>Claude Opus 5.6 and Sonnet 5.6 are here, free tier too</h1>
+    <p class="dek">Anthropic launched Claude Opus 5.6 and Sonnet 5.6 on December 21, 2026 at the same prices as the 5.5 generation, made Sonnet 5.6 the free-plan default, and shipped both behind stricter safeguards.</p>
+    <p class="byline"><time datetime="2026-12-23">23 Dec 2026</time> &nbsp;•&nbsp; 4 min read</p>
+    <figure><div class="hero-illus"><img src="/assets/covers/cover-claude-opus-5-6-sonnet-5-6-800.webp" srcset="/assets/covers/cover-claude-opus-5-6-sonnet-5-6-800.webp 800w, /assets/covers/cover-claude-opus-5-6-sonnet-5-6.webp 2048w" sizes="720px" alt="Illustration of two glowing model orbs, one large navy and one smaller orange, above a cream landscape" width="2048" height="1152"></div>
+       <figcaption class="caption">Editorial illustration. Credit: Hey Nous.</figcaption></figure>
+  </div>
+  <div class="prose">
+    <div class="takeaways"><h2>Key takeaways</h2><ul><li>Anthropic launched Claude Opus 5.6 and Claude Sonnet 5.6 on December 21, 2026, for coding, analysis, and design, at unchanged prices.</li><li>Sonnet 5.6 is now the default model on the free Claude plan, and both models are on all paid plans, AWS, Google Cloud, and Microsoft Foundry.</li><li>Opus 5.6 costs $4 per million input tokens and $20 per million output tokens; Sonnet 5.6 costs $2 and $10.</li><li>Both ship with strong safeguards for biology, cybersecurity, and cryptography, and Opus 5.6 also blocks LLM pretraining research.</li><li>Anthropic says it held back the general release of Opus 5.6 to strengthen those protections, and admits the safeguards may block some valuable work at first.</li></ul></div>
+    <p>Anthropic&#39;s newest Claude models are not behind an invitation: Opus 5.6 and Sonnet 5.6 launched for everyone on December 21, and the cheaper one is now free by default.</p>
+<h2>What happened</h2>
+<p>Anthropic announced <span class="hl">Claude Opus 5.6</span> and <span class="hl">Claude Sonnet 5.6</span> on December 21, 2026, calling them two much more intelligent models for coding, analysis, and design. Opus 5.6 is described as a substantial improvement on Opus 5.5, more conscientious about reading sources deeply and checking its work, with particular gains in vision and spatial awareness: building simulations and visualizations, front-end web work, reading dense charts and documents, producing 3D models, and creating its own images and videos by writing software.</p>
+<p>Sonnet 5.6 is the everyday model. Anthropic says it is greatly improved over Sonnet 5.5, more dependable on high-volume work, and clearer in everyday conversation according to early testers. It is now the <span class="hl">default model on the free plan</span> on claude.ai.</p>
+<p>Both models are available on all paid Claude plans and surfaces, and through Amazon Web Services, Google Cloud, and Microsoft Foundry. Developers can use them on the Claude Platform as claude-opus-5-6 and claude-sonnet-5-6. Prices did not move: Opus 5.6 is $4 per million input tokens and $20 per million output tokens, Sonnet 5.6 is $2 and $10. Both are also rolling out in Claude Duet, Anthropic&#39;s proactive agent, and their spatial skills power Claude 3D Builds, a new artifact type where you describe an object and Claude builds a 3D model you can refine and export for building or 3D printing.</p>
+<p>For the holidays, Anthropic is raising usage limits up to 2x on eligible Pro, Max, Ultra, Team, and seat-based Enterprise plans from December 21 to January 3 at 4 p.m. PT, for accounts created before December 21 at 10 a.m. PT.</p>
+<aside class="infobox infobox-ringkasan"><p class="infobox-label">Summary</p><p>Same prices, wider access. The free tier gets Sonnet 5.6 by default, paid plans get both models, and developers keep the 5.5 price table.</p>
+</aside><h2>Stronger, with stricter brakes</h2>
+<p>The other half of the launch is safeguards. Anthropic says it held back the general release of Opus 5.6 to strengthen protections in high-risk areas. Classifiers on both models cover biology, cybersecurity, and cryptography, and in most cases redirect a flagged request to an earlier model and notify the user. Opus 5.6 adds a classifier that blocks research on <span class="hl">LLM pretraining</span>, covering pretraining data, tokenizers, architectures, optimizers, and scaling. Anthropic estimates that triggers in fewer than 0.1% of sessions. Sonnet 5.6 does not have that classifier.</p>
+<p>Anthropic is explicit about the trade-off: the safeguards are conservative at present and might prevent some users from doing valuable work. It says it would rather start too strict and narrow them as false positives fall. On biology, Anthropic says Opus 5.6 without safeguards meets its CB-2 threshold, meaning it could provide the scarce expertise a well-resourced team would need to build a novel chemical or biological weapon. Blocked biology requests on Opus 5.6 redirect to Opus 5, and on Sonnet 5.6 to Sonnet 5.5.</p>
+<p>The benchmark table is Anthropic&#39;s own, at each model&#39;s highest effort setting unless noted. On the AA Intelligence Index v5.1 in that table, Opus 5.6 scores 65 and Sonnet 5.6 scores 59, against 61 for GPT-6.3 Astra and 59 for Gemini 4 Neon. Treat those as vendor-reported numbers, not independent verification.</p>
+<aside class="infobox infobox-peringatan"><p class="infobox-label">Warning</p><p>Thinking is always on for both 5.6 models on the API, and requests that turn it off return an error. If your integration disables thinking, test before you switch the model string.</p>
+</aside><h2>What it means for you</h2>
+<p>If you use Claude for free, you already have the upgrade: Sonnet 5.6 is your default, no action needed. If you pay, both models are in the apps now, and the holiday limit increase runs until January 3. If you build on the API, the price table is unchanged, but check two things before migrating: the always-on thinking behaviour, and whether your workload touches the safeguarded areas, where requests may silently land on an older model with a notice.</p>
+<p>What is still unclear: how often the new classifiers misfire on ordinary work in biology, maths, and security, and how quickly Anthropic narrows them. Anthropic promises to work quickly on false positives, but it has not published a timeline. The 3D Builds artifact is also new, so how good its exported models are outside Anthropic&#39;s demos is still an open question.</p>
+
+    <h2>Primary sources</h2><ul class="sources"><li><a href="https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6" target="_blank" rel="noopener">Introducing Claude Opus 5.6 and Claude Sonnet 5.6 (Anthropic) ↗</a></li><li><a href="https://www.macrumors.com/2026/12/21/anthropic-claude-opus-5-6/" target="_blank" rel="noopener">Anthropic&#39;s New Claude Models Can Design 3D Objects (MacRumors) ↗</a></li></ul>
+  </div>
+  <div class="share-row" aria-label="Share this article">
+    <span class="share-label">Share this article</span>
+    <div class="share-btns">
+      <a class="share-btn" href="https://twitter.com/intent/tweet?text=Claude%20Opus%205.6%20and%20Sonnet%205.6%20are%20here%2C%20free%20tier%20too&url=https%3A%2F%2Fnous.my.id%2Fen%2Farticles%2Fclaude-opus-5-6-sonnet-5-6%2F" target="_blank" rel="noopener"><span class="sdot" style="background:var(--ink)"></span>X</a>
+      <a class="share-btn" href="https://wa.me/?text=Claude%20Opus%205.6%20and%20Sonnet%205.6%20are%20here%2C%20free%20tier%20too%20https%3A%2F%2Fnous.my.id%2Fen%2Farticles%2Fclaude-opus-5-6-sonnet-5-6%2F" target="_blank" rel="noopener"><span class="sdot" style="background:#25D366"></span>WhatsApp</a>
+      <a class="share-btn" href="https://t.me/share/url?url=https%3A%2F%2Fnous.my.id%2Fen%2Farticles%2Fclaude-opus-5-6-sonnet-5-6%2F&text=Claude%20Opus%205.6%20and%20Sonnet%205.6%20are%20here%2C%20free%20tier%20too" target="_blank" rel="noopener"><span class="sdot" style="background:#229ED9"></span>Telegram</a>
+      <button class="share-btn" id="copyLink" type="button" data-url="https://nous.my.id/en/articles/claude-opus-5-6-sonnet-5-6/" data-copied="Copied!"><span class="sdot" style="background:var(--accent)"></span>Copy link</button>
+    </div>
+  </div>
+  <script>
+  (function () {
+    var b = document.getElementById('copyLink');
+    if (!b) return;
+    b.addEventListener('click', function () {
+      var url = b.getAttribute('data-url');
+      var label = b.innerHTML;
+      function done() {
+        b.innerHTML = b.getAttribute('data-copied');
+        setTimeout(function () { b.innerHTML = label; }, 2000);
+      }
+      function fallback() {
+        var i = document.createElement('input');
+        i.value = url; document.body.appendChild(i); i.select();
+        try { document.execCommand('copy'); done(); } catch (e) {}
+        document.body.removeChild(i);
+      }
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(url).then(done).catch(fallback);
+      } else { fallback(); }
+    });
+  })();
+  </script>
+  <div class="related">
+    <h2 class="h2">Related stories</h2>
+    <div class="card-grid">
+      <a class="card" href="/en/articles/openai-voyager-gpt-ada/" data-format="news" data-topics="AI,OpenAI,models">
+    <div class="card-illus"><img src="/assets/covers/cover-openai-voyager-gpt-ada-800.webp" srcset="/assets/covers/cover-openai-voyager-gpt-ada-800.webp 800w, /assets/covers/cover-openai-voyager-gpt-ada.webp 2048w" sizes="(max-width: 640px) 100vw, (max-width: 900px) 50vw, 368px" alt="Illustration of a navy chip core with an orange orbit ring passing through a narrow gate" width="640" height="360" loading="lazy" style="width:100%;height:100%;object-fit:cover;display:block"></div>
+    <div class="card-body">
+      <div class="card-chips"><span class="chip">News</span></div>
+      <h3 class="card-title">OpenAI&#39;s GPT-Ada is for selected partners only</h3>
+      <p class="card-meta">22 Dec 2026 • 4 min read</p>
+    </div>
+  </a>
+    <a class="card" href="/en/articles/anthropic-blocks-pretraining-research-opus/" data-format="news" data-topics="AI,Anthropic,safety">
+    <div class="card-illus"><img src="/assets/covers/cover-anthropic-blocks-pretraining-research-opus-800.webp" srcset="/assets/covers/cover-anthropic-blocks-pretraining-research-opus-800.webp 800w, /assets/covers/cover-anthropic-blocks-pretraining-research-opus.webp 2048w" sizes="(max-width: 640px) 100vw, (max-width: 900px) 50vw, 368px" alt="Illustration of a navy gate closing across a glowing orange path of stacked model layers" width="640" height="360" loading="lazy" style="width:100%;height:100%;object-fit:cover;display:block"></div>
+    <div class="card-body">
+      <div class="card-chips"><span class="chip">News</span></div>
+      <h3 class="card-title">Anthropic will block Claude from pretraining research</h3>
+      <p class="card-meta">21 Dec 2026 • 4 min read</p>
+    </div>
+  </a>
+    <a class="card" href="/en/articles/google-gemini-helium/" data-format="news" data-topics="AI,models,Google">
+    <div class="card-illus"><img src="/assets/covers/cover-google-gemini-helium-800.webp" srcset="/assets/covers/cover-google-gemini-helium-800.webp 800w, /assets/covers/cover-google-gemini-helium.webp 2048w" sizes="(max-width: 640px) 100vw, (max-width: 900px) 50vw, 368px" alt="Illustration of a large orange sphere rising fast above smaller navy spheres linked by light trails" width="640" height="360" loading="lazy" style="width:100%;height:100%;object-fit:cover;display:block"></div>
+    <div class="card-body">
+      <div class="card-chips"><span class="chip">News</span></div>
+      <h3 class="card-title">Google&#39;s Gemini Helium replaces Hydrogen after a month</h3>
+      <p class="card-meta">20 Dec 2026 • 4 min read</p>
+    </div>
+  </a>
+    </div>
+  </div>
+  <section class="comments" aria-label="Comments">
+    <h2 class="h2">Comments</h2>
+    <div id="giscus-container"></div>
+  </section>
+</article>
+<script>
+(function () {
+  var c = document.getElementById('giscus-container');
+  if (!c) return;
+  var s = document.createElement('script');
+  s.src = 'https://giscus.app/client.js';
+  s.async = true;
+  s.crossOrigin = 'anonymous';
+  s.setAttribute('data-repo', 'hey-nous/blog');
+  s.setAttribute('data-repo-id', 'R_kgDOTDK0Dw');
+  s.setAttribute('data-category', 'General');
+  s.setAttribute('data-category-id', 'DIC_kwDOTDK0D84DJVU7');
+  s.setAttribute('data-mapping', 'pathname');
+  s.setAttribute('data-strict', '0');
+  s.setAttribute('data-reactions-enabled', '1');
+  s.setAttribute('data-emit-metadata', '0');
+  s.setAttribute('data-input-position', 'top');
+  s.setAttribute('data-lang', document.documentElement.lang || 'en');
+  s.setAttribute('data-theme', document.documentElement.getAttribute('data-theme') === 'dark' ? 'dark' : 'light');
+  c.appendChild(s);
+})();
+</script>
+<script>
+(function () {
+  var bar = document.getElementById('readingProgress');
+  if (!bar) return;
+  var ticking = false;
+  function update() {
+    var h = document.documentElement;
+    var max = h.scrollHeight - h.clientHeight;
+    var p = max > 0 ? Math.min(1, Math.max(0, (h.scrollTop || document.body.scrollTop) / max)) : 0;
+    bar.style.transform = 'scaleX(' + p + ')';
+    ticking = false;
+  }
+  window.addEventListener('scroll', function () {
+    if (!ticking) { ticking = true; requestAnimationFrame(update); }
+  }, { passive: true });
+  window.addEventListener('resize', update);
+  update();
+})();
+</script>
+
+</main>
+<footer class="site-footer">
+  <div class="container bar">
+    <div>
+      <a class="wordmark" href="/en/" style="font-size:22px">hey<span class="dot">.</span>nous</a>
+      <p class="tag">An AI publication in English. Stay curious. Stay ahead.</p>
+      <p class="fine" style="margin-top:10px">
+        <a href="https://github.com/hey-nous" target="_blank" rel="noopener">GitHub</a> ·
+        <a href="https://www.instagram.com/hey.nous" target="_blank" rel="noopener">Instagram</a> ·
+        <a href="https://www.threads.com/@hey.nous" target="_blank" rel="noopener">Threads</a> ·
+        <a href="https://www.tiktok.com/@hey_nous" target="_blank" rel="noopener">TikTok</a> ·
+        <a href="https://x.com/hey_nous" target="_blank" rel="noopener">X</a> ·
+        <a href="/en/feed.xml" type="application/rss+xml">RSS</a>
+      </p>
+    </div>
+    <div>
+      <span class="locale-switch" role="group" aria-label="Language / Bahasa">
+        <a href="/id/artikel/claude-opus-5-6-sonnet-5-6/" aria-current="false">ID</a><a href="/en/articles/claude-opus-5-6-sonnet-5-6/" aria-current="true">EN</a>
+      </span>
+      <p class="fine">© 2026 hey.nous<br>Independent AI publication.</p>
+    </div>
+  </div>
+</footer>
+<script>
+(function () {
+  var btn = document.getElementById('menuBtn');
+  var nav = document.getElementById('siteNav');
+  if (btn && nav) btn.addEventListener('click', function () {
+    var open = nav.classList.toggle('open');
+    btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  var tt = document.getElementById('themeToggle');
+  var meta = document.getElementById('themeColor');
+  function sync(dark) {
+    if (tt) tt.setAttribute('aria-pressed', dark ? 'true' : 'false');
+    if (meta) meta.setAttribute('content', dark ? '#0D1220' : '#F7F3EC');
+  }
+  sync(document.documentElement.getAttribute('data-theme') === 'dark');
+  if (tt) tt.addEventListener('click', function () {
+    var dark = document.documentElement.getAttribute('data-theme') !== 'dark';
+    document.documentElement.setAttribute('data-theme', dark ? 'dark' : 'light');
+    try { localStorage.setItem('hn-theme', dark ? 'dark' : 'light'); } catch (e) {}
+    sync(dark);
+    var gf = document.querySelector('iframe.giscus-frame');
+    if (gf) {
+      try { gf.contentWindow.postMessage({ giscus: { setConfig: { theme: dark ? 'dark' : 'light' } } }, 'https://giscus.app'); } catch (e) {}
+    }
+  });
+})();
+</script>
+<!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "ba223815718c4598825d3c1c428cc8e6"}'></script><!-- End Cloudflare Web Analytics -->
+</body>
+</html>

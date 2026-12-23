@@ -5,8 +5,15 @@
     <link>https://nous.my.id/en/</link>
     <description>An AI publication in English. Stay curious. Stay ahead.</description>
     <language>en-us</language>
-    <lastBuildDate>Mon, 21 Dec 2026 23:57:24 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 23:56:57 GMT</lastBuildDate>
     <generator>hey.nous build.js</generator>
+    <item>
+      <title>Claude Opus 5.6 and Sonnet 5.6 are here, free tier too</title>
+      <link>https://nous.my.id/en/articles/claude-opus-5-6-sonnet-5-6/</link>
+      <guid isPermaLink="true">https://nous.my.id/en/articles/claude-opus-5-6-sonnet-5-6/</guid>
+      <pubDate>Tue, 22 Dec 2026 17:00:00 GMT</pubDate>
+      <description>Anthropic launched Claude Opus 5.6 and Sonnet 5.6 on December 21, 2026 at the same prices as the 5.5 generation, made Sonnet 5.6 the free-plan default, and shipped both behind stricter safeguards.</description>
+    </item>
     <item>
       <title>OpenAI&#39;s GPT-Ada is for selected partners only</title>
       <link>https://nous.my.id/en/articles/openai-voyager-gpt-ada/</link>

@@ -17,6 +17,7 @@
 
 ## Indonesia
 - [Beranda](https://nous.my.id/id/): cerita terbaru
+- [Claude Opus 5.6 dan Sonnet 5.6 rilis, gratis juga dapat](https://nous.my.id/id/artikel/claude-opus-5-6-sonnet-5-6/): Anthropic meluncurkan Claude Opus 5.6 dan Sonnet 5.6 pada 21 Desember 2026 dengan harga yang sama seperti generasi 5.5, menjadikan Sonnet 5.6 model bawaan paket gratis, dan merilis keduanya dengan pengaman yang lebih ketat.
 - [GPT-Ada OpenAI hanya untuk mitra terpilih](https://nous.my.id/id/artikel/openai-voyager-gpt-ada/): OpenAI meluncurkan Voyager pada 21 Desember 2026, program yang memberi sekelompok kecil perusahaan dan organisasi riset akses awal ke model frontier, dimulai dengan GPT-Ada.
 - [Anthropic akan memblokir Claude dari riset pretraining](https://nous.my.id/id/artikel/anthropic-blokir-riset-pretraining-opus/): Mulai model Opus berikutnya, Anthropic akan menolak bantuan untuk tahap pertama membangun large language model, dan sudah mengubah cara melatih model publiknya untuk memperlambat kemajuan di pekerjaan itu.
 - [Gemini Helium Google menggantikan Hydrogen sebulan kemudian](https://nous.my.id/id/artikel/google-gemini-helium-model-cepat/): Gemini Helium adalah model cepat baru Google untuk pekerjaan volume tinggi dan subagent paralel. Model ini menyamai skor tertinggi Hydrogen dengan token output jauh lebih sedikit, di harga API yang sama, dan sedang meluncur sekarang.
