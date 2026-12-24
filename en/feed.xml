@@ -5,8 +5,15 @@
     <link>https://nous.my.id/en/</link>
     <description>An AI publication in English. Stay curious. Stay ahead.</description>
     <language>en-us</language>
-    <lastBuildDate>Tue, 22 Dec 2026 23:56:57 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 23:57:41 GMT</lastBuildDate>
     <generator>hey.nous build.js</generator>
+    <item>
+      <title>Kimi K3.2 Flash keeps the 1M window, cuts the price</title>
+      <link>https://nous.my.id/en/articles/kimi-k3-2-flash/</link>
+      <guid isPermaLink="true">https://nous.my.id/en/articles/kimi-k3-2-flash/</guid>
+      <pubDate>Wed, 23 Dec 2026 17:00:00 GMT</pubDate>
+      <description>Moonshot AI launched Kimi K3.2 Flash on December 22, 2026, its first smaller, cheaper model, with a 1M context window and native image and video input. It is live in Kimi apps now; the API and open weights come in the coming weeks.</description>
+    </item>
     <item>
       <title>Claude Opus 5.6 and Sonnet 5.6 are here, free tier too</title>
       <link>https://nous.my.id/en/articles/claude-opus-5-6-sonnet-5-6/</link>

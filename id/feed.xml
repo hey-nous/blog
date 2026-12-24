@@ -5,8 +5,15 @@
     <link>https://nous.my.id/id/</link>
     <description>Publikasi AI berbahasa Indonesia. Tetap penasaran, tetap terdepan.</description>
     <language>id</language>
-    <lastBuildDate>Tue, 22 Dec 2026 23:56:57 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 23:57:41 GMT</lastBuildDate>
     <generator>hey.nous build.js</generator>
+    <item>
+      <title>Kimi K3.2 Flash pertahankan jendela 1M, harga turun</title>
+      <link>https://nous.my.id/id/artikel/kimi-k3-2-flash-model-cepat/</link>
+      <guid isPermaLink="true">https://nous.my.id/id/artikel/kimi-k3-2-flash-model-cepat/</guid>
+      <pubDate>Wed, 23 Dec 2026 17:00:00 GMT</pubDate>
+      <description>Moonshot AI meluncurkan Kimi K3.2 Flash pada 22 Desember 2026, model pertamanya yang lebih kecil dan murah, dengan jendela konteks 1M serta input gambar dan video native. Sudah live di aplikasi Kimi; API dan open weights menyusul dalam beberapa minggu ke depan.</description>
+    </item>
     <item>
       <title>Claude Opus 5.6 dan Sonnet 5.6 rilis, gratis juga dapat</title>
       <link>https://nous.my.id/id/artikel/claude-opus-5-6-sonnet-5-6/</link>
@@ -195,6 +202,13 @@
       <guid isPermaLink="true">https://nous.my.id/id/artikel/anthropic-pindah-api-rust/</guid>
       <pubDate>Thu, 26 Nov 2026 17:00:00 GMT</pubDate>
       <description>Anthropic memindahkan API di balik Claude dari Python ke Rust, memangkas CPU per permintaan sekitar 70% dan mempercepat token pertama sekitar 20%. Claude menulis versi pertama jalur intinya dalam sekitar seminggu; membuktikan versi baru itu berperilaku persis seperti versi lama adalah pekerjaan yang sesungguhnya.</description>
+    </item>
+    <item>
+      <title>Artifact Claude kini bisa jadi aplikasi desktop</title>
+      <link>https://nous.my.id/id/artikel/claude-artifact-jadi-aplikasi-desktop/</link>
+      <guid isPermaLink="true">https://nous.my.id/id/artikel/claude-artifact-jadi-aplikasi-desktop/</guid>
+      <pubDate>Wed, 25 Nov 2026 17:00:00 GMT</pubDate>
+      <description>Fitur &quot;Install as app&quot; dari Anthropic mengubah artifact Claude menjadi aplikasi Mac atau Windows dengan ikon dan jendela sendiri. Fitur ini digulirkan dalam versi beta untuk semua paket, dan model izinnya adalah bagian yang patut dibaca dua kali.</description>
     </item>
     <item>
       <title>GPT-6.2 masuk ke tab chat ChatGPT, pengguna berbayar dulu</title>
