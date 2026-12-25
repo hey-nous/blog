@@ -5,8 +5,15 @@
     <link>https://nous.my.id/en/</link>
     <description>An AI publication in English. Stay curious. Stay ahead.</description>
     <language>en-us</language>
-    <lastBuildDate>Wed, 23 Dec 2026 23:57:41 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 23:58:15 GMT</lastBuildDate>
     <generator>hey.nous build.js</generator>
+    <item>
+      <title>Tencent&#39;s Hy4.1 flash is open, cheap, and can use a PC</title>
+      <link>https://nous.my.id/en/articles/tencent-hy41-flash-open-weights/</link>
+      <guid isPermaLink="true">https://nous.my.id/en/articles/tencent-hy41-flash-open-weights/</guid>
+      <pubDate>Thu, 24 Dec 2026 17:00:00 GMT</pubDate>
+      <description>Tencent released Hy4.1 flash as open weights on December 24, 2026, a 220B multimodal model with only 12B active per token, a 1M context window, and the same API price as Hy4 flash. The catch is the licence and the hardware.</description>
+    </item>
     <item>
       <title>Kimi K3.2 Flash keeps the 1M window, cuts the price</title>
       <link>https://nous.my.id/en/articles/kimi-k3-2-flash/</link>
