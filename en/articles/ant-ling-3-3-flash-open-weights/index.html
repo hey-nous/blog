@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#F7F3EC" id="themeColor">
+<script>
+(function () {
+  try {
+    var t = localStorage.getItem('hn-theme');
+    if (!t) t = window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+    document.documentElement.setAttribute('data-theme', t);
+  } catch (e) { document.documentElement.setAttribute('data-theme', 'light'); }
+})();
+</script>
+<title>Ling-3.3-flash open weights under MIT | hey.nous</title>
+<meta name="description" content="Ant&#39;s Ling-3.3-flash is a 560B open-weights model with 25B active, 1M context, and an MIT license. The claimed scores, the caveats, and the hardware.">
+<link rel="canonical" href="https://nous.my.id/en/articles/ant-ling-3-3-flash-open-weights/">
+<link rel="alternate" hreflang="en" href="https://nous.my.id/en/articles/ant-ling-3-3-flash-open-weights/">
+<link rel="alternate" hreflang="id" href="https://nous.my.id/id/artikel/ant-ling-3-3-flash-model-terbuka/">
+<link rel="alternate" hreflang="x-default" href="https://nous.my.id/en/">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Ling-3.3-flash open weights under MIT | hey.nous">
+<meta property="og:description" content="Ant&#39;s Ling-3.3-flash is a 560B open-weights model with 25B active, 1M context, and an MIT license. The claimed scores, the caveats, and the hardware.">
+<meta property="og:url" content="https://nous.my.id/en/articles/ant-ling-3-3-flash-open-weights/">
+<meta property="og:image" content="https://nous.my.id/assets/covers/cover-ant-ling-3-3-flash-open-weights.jpg">
+<meta property="og:site_name" content="hey.nous">
+<meta property="og:locale" content="en_US">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Ling-3.3-flash open weights under MIT | hey.nous">
+<meta name="twitter:description" content="Ant&#39;s Ling-3.3-flash is a 560B open-weights model with 25B active, 1M context, and an MIT license. The claimed scores, the caveats, and the hardware.">
+<meta name="twitter:image" content="https://nous.my.id/assets/covers/cover-ant-ling-3-3-flash-open-weights.jpg">
+<meta property="article:published_time" content="2026-12-26">
+<meta property="article:modified_time" content="2026-12-26">
+<meta property="article:author" content="hey.nous">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"NewsArticle","headline":"Ant's Ling-3.3-flash is open under MIT, 1M context","description":"Ant&#39;s Ling-3.3-flash is a 560B open-weights model with 25B active, 1M context, and an MIT license. The claimed scores, the caveats, and the hardware.","image":["https://nous.my.id/assets/covers/cover-ant-ling-3-3-flash-open-weights.jpg"],"datePublished":"2026-12-26","dateModified":"2026-12-26","inLanguage":"en","author":{"@type":"Organization","name":"hey.nous","url":"https://nous.my.id/"},"publisher":{"@type":"Organization","name":"hey.nous","url":"https://nous.my.id/","logo":{"@type":"ImageObject","url":"https://nous.my.id/assets/nous-master.jpg"}},"mainEntityOfPage":{"@type":"WebPage","@id":"https://nous.my.id/en/articles/ant-ling-3-3-flash-open-weights/"}}</script>
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-NRJSD87GJV"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-NRJSD87GJV');</script>
+<link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/assets/favicon-32x32.png" type="image/png" sizes="32x32">
+<link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,100..900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/styles.css?v=f1a929fc">
+<link rel="alternate" type="application/rss+xml" title="hey.nous RSS (EN)" href="/en/feed.xml">
+</head>
+<body>
+<div class="ticker ticker-top" aria-hidden="true">
+  <div class="ticker-track"><span>Stay curious <span class="sep">✦</span> Stay ahead <span class="sep">✦</span> AI, explained <span class="sep">✦</span> Verified news <span class="sep">✦</span></span><span>Stay curious <span class="sep">✦</span> Stay ahead <span class="sep">✦</span> AI, explained <span class="sep">✦</span> Verified news <span class="sep">✦</span></span></div>
+</div>
+<a class="skip" href="#main">Skip to main content</a>
+<header class="site-header">
+  <div class="container bar">
+    <a class="wordmark" href="/en/" aria-label="hey.nous — Home">hey<span class="dot">.</span>nous</a>
+    <nav class="site-nav" id="siteNav" aria-label="Main navigation">
+      <a href="/en/">Home</a>
+      <a href="/en/news/" aria-current="page">News</a>
+      <a href="/en/explainers/">Explainers</a>
+      <a href="/en/tools/">Tools</a>
+      <a href="/en/works/">Works</a>
+      <a href="/en/about/">About</a>
+    </nav>
+    <div class="header-right">
+      <a class="search-link" href="/en/search/">Search</a>
+      <button class="theme-toggle" id="themeToggle" type="button" aria-label="Toggle dark mode" aria-pressed="false">
+        <svg class="sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4.5" fill="currentColor" stroke="none"/><path d="M12 2.5v2.2M12 19.3v2.2M2.5 12h2.2M19.3 12h2.2M5 5l1.6 1.6M17.4 17.4L19 19M5 19l1.6-1.6M17.4 6.6L19 5"/></svg>
+        <svg class="moon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20 13.2A8.2 8.2 0 1 1 10.8 4 6.6 6.6 0 0 0 20 13.2z"/></svg>
+      </button>
+      <button class="menu-btn" id="menuBtn" aria-expanded="false" aria-controls="siteNav">Menu</button>
+    </div>
+  </div>
+</header>
+<main id="main">
+<div class="reading-progress" aria-hidden="true"><span id="readingProgress"></span></div>
+<article>
+  <div class="article-head">
+    <nav class="crumbs" aria-label="Breadcrumb">
+      <a href="/en/">Home</a> &nbsp;/&nbsp; News
+    </nav>
+    <div class="card-chips"><span class="chip">News</span></div>
+    <h1>Ant&#39;s Ling-3.3-flash is open under MIT, 1M context</h1>
+    <p class="dek">Ant Group&#39;s inclusionAI posted Ling-3.3-flash to Hugging Face on December 24, 2026, a 560B multimodal model with 25B active per token and a 1M-token window, under a plain MIT license. The claimed 11-point jump needs a closer look.</p>
+    <p class="byline"><time datetime="2026-12-26">26 Dec 2026</time> &nbsp;•&nbsp; 4 min read</p>
+    <figure><div class="hero-illus"><img src="/assets/covers/cover-ant-ling-3-3-flash-open-weights-800.webp" srcset="/assets/covers/cover-ant-ling-3-3-flash-open-weights-800.webp 800w, /assets/covers/cover-ant-ling-3-3-flash-open-weights.webp 2048w" sizes="720px" alt="Illustration of a navy lattice sphere of connected nodes with a few glowing orange nodes on a cream background" width="2048" height="1152"></div>
+       <figcaption class="caption">Editorial illustration. Credit: Hey Nous.</figcaption></figure>
+  </div>
+  <div class="prose">
+    <div class="takeaways"><h2>Key takeaways</h2><ul><li>Ant Group&#39;s inclusionAI posted Ling-3.3-flash to Hugging Face on December 24, 2026, with the model card updated on December 25, under an MIT license.</li><li>The model has 560B total parameters with 25B active per token, takes text, image, and video input, and supports a 1M-token context window.</li><li>inclusionAI reports a score of 41 on the Artificial Analysis Intelligence Index v5.1.1, up 11 points from Ling-3.2-flash at the same parameter scale, but the numbers are self-reported.</li><li>Several benchmark suites were modified by the team itself, and only one listed result was evaluated by Artificial Analysis directly.</li><li>Serving the full context takes eight 141GB-class GPUs, so this is a server model, not a laptop model.</li></ul></div>
+    <p>Ant Group quietly gave away a frontier-sized model over Christmas: <span class="hl">Ling-3.3-flash</span> is downloadable under MIT, with a million-token window and text, image, and video input.</p>
+<h2>What happened</h2>
+<p>inclusionAI, Ant Group&#39;s artificial general intelligence initiative, posted Ling-3.3-flash to Hugging Face on December 24, 2026, with the model card updated on December 25. It is a native multimodal <span class="hl">mixture-of-experts</span> model: 560B total parameters, of which 25B are active for each token, across a 1M-token context window.</p>
+<p>The architecture is a hybrid-linear design with 72 layers, split between 63 KDA layers and 9 compressed sparse attention layers. A router picks 8 of 512 routed experts per token, plus one shared expert. The card ships serving recipes for both SGLang and vLLM, a companion DSpark draft model for speculative decoding, and a public training-content summary. Thinking mode is on by default and can be switched off per request.</p>
+<p>The headline claim is the jump. At the same parameter scale as Ling-3.2-flash, inclusionAI reports a score of 41 on the Artificial Analysis Intelligence Index v5.1.1, up 11 points from 30. It also reports Terminal-Bench-Science rising from 19.1% to 39.0%, AutomationBench-AA from 64.4 to 78.7, and the hallucination rate on AA-Omniscience falling from 34.7% to 20.8%, while accuracy there moved only from 31.8% to 34.0%.</p>
+<aside class="infobox infobox-ringkasan"><p class="infobox-label">Summary</p><p>Open weights under MIT, 560B total and 25B active, 1M context, text, image, and video in. The 41 is inclusionAI&#39;s own number, and the card itself explains why it needs independent checking.</p>
+</aside><h2>The license is the clean part, the scores are not</h2>
+<p>Start with what is solid. The weights carry a plain <span class="hl">MIT license</span>, with no revenue cap and no managed-service clause. That stands out this week: Tencent&#39;s Hy4.1 flash, released a day earlier, ships under a custom license with extra commercial terms for large model-as-a-service businesses. Ling-3.3-flash asks for none of that. If you can run it, you can build on it.</p>
+<p>The scores deserve more caution, and inclusionAI says so itself in the card&#39;s evaluation notes. Several coding and document benchmarks were run with Claude Code as the agent harness. The team also changed the tests: it improved 32 of the 87 SkillsBench tasks and 28 of the 108 Toolathlon tasks, refining rubrics, fixing environments, and adding anti-benchmark-hacking safeguards. Those changes may be fair fixes, but they mean the results are not directly comparable with runs on the original suites. Of the listed results, only FrontierCode-AA 2.0 was evaluated by Artificial Analysis directly. Everything else is self-reported, and independent reproductions had not appeared when this was written.</p>
+<aside class="infobox infobox-peringatan"><p class="infobox-label">Warning</p><p>Treat the 41 as a vendor claim, not a verified ranking. The model card benchmarks Ling-3.3-flash only against its own predecessor, on partly modified suites.</p>
+</aside><h2>What it means for you</h2>
+<p>For most readers, the practical question is hardware, and the answer is blunt. Serving the full 1M-token context takes eight 141GB-class GPUs, such as H200s or B200s, or a four-GPU GB300 setup, following inclusionAI&#39;s own recipes. This is not a model you run at home. It is a model a company with a GPU node, or a cloud budget, can now run without asking Ant for permission or paying per token.</p>
+<p>That still matters. An MIT-licensed model at this scale, with video input and a million-token window, gives teams a credible self-hosted option for long-document and multimodal work, and it pressures every lab still hiding behind custom licenses. The training-content summary is a smaller but real plus for teams that have to answer provenance questions.</p>
+<p>What is still unclear: there is no hosted API price in the model card, so anyone who cannot self-host has no official way to buy access yet. And until independent testers run the unmodified benchmarks, nobody outside Ant knows how much of that 11-point jump survives contact with someone else&#39;s harness.</p>
+
+    <h2>Primary sources</h2><ul class="sources"><li><a href="https://huggingface.co/inclusionAI/Ling-3.3-flash" target="_blank" rel="noopener">inclusionAI/Ling-3.3-flash model card (inclusionAI, Hugging Face) ↗</a></li><li><a href="https://chipdispatch.com/articles/ant-s-inclusionai-ships-ling-3-3-flash-560b-open-weights-1m-context" target="_blank" rel="noopener">Ant&#39;s inclusionAI ships Ling-3.3-flash: 560B open weights, 1M context (Chip Dispatch) ↗</a></li></ul>
+  </div>
+  <div class="share-row" aria-label="Share this article">
+    <span class="share-label">Share this article</span>
+    <div class="share-btns">
+      <a class="share-btn" href="https://twitter.com/intent/tweet?text=Ant's%20Ling-3.3-flash%20is%20open%20under%20MIT%2C%201M%20context&url=https%3A%2F%2Fnous.my.id%2Fen%2Farticles%2Fant-ling-3-3-flash-open-weights%2F" target="_blank" rel="noopener"><span class="sdot" style="background:var(--ink)"></span>X</a>
+      <a class="share-btn" href="https://wa.me/?text=Ant's%20Ling-3.3-flash%20is%20open%20under%20MIT%2C%201M%20context%20https%3A%2F%2Fnous.my.id%2Fen%2Farticles%2Fant-ling-3-3-flash-open-weights%2F" target="_blank" rel="noopener"><span class="sdot" style="background:#25D366"></span>WhatsApp</a>
+      <a class="share-btn" href="https://t.me/share/url?url=https%3A%2F%2Fnous.my.id%2Fen%2Farticles%2Fant-ling-3-3-flash-open-weights%2F&text=Ant's%20Ling-3.3-flash%20is%20open%20under%20MIT%2C%201M%20context" target="_blank" rel="noopener"><span class="sdot" style="background:#229ED9"></span>Telegram</a>
+      <button class="share-btn" id="copyLink" type="button" data-url="https://nous.my.id/en/articles/ant-ling-3-3-flash-open-weights/" data-copied="Copied!"><span class="sdot" style="background:var(--accent)"></span>Copy link</button>
+    </div>
+  </div>
+  <script>
+  (function () {
+    var b = document.getElementById('copyLink');
+    if (!b) return;
+    b.addEventListener('click', function () {
+      var url = b.getAttribute('data-url');
+      var label = b.innerHTML;
+      function done() {
+        b.innerHTML = b.getAttribute('data-copied');
+        setTimeout(function () { b.innerHTML = label; }, 2000);
+      }
+      function fallback() {
+        var i = document.createElement('input');
+        i.value = url; document.body.appendChild(i); i.select();
+        try { document.execCommand('copy'); done(); } catch (e) {}
+        document.body.removeChild(i);
+      }
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(url).then(done).catch(fallback);
+      } else { fallback(); }
+    });
+  })();
+  </script>
+  <div class="related">
+    <h2 class="h2">Related stories</h2>
+    <div class="card-grid">
+      <a class="card" href="/en/articles/tencent-hy41-flash-open-weights/" data-format="news" data-topics="AI,Tencent,models">
+    <div class="card-illus"><img src="/assets/covers/cover-tencent-hy41-flash-open-weights-800.webp" srcset="/assets/covers/cover-tencent-hy41-flash-open-weights-800.webp 800w, /assets/covers/cover-tencent-hy41-flash-open-weights.webp 2048w" sizes="(max-width: 640px) 100vw, (max-width: 900px) 50vw, 368px" alt="Illustration of a small orange sphere moving through a large navy lattice of connected nodes on a cream background" width="640" height="360" loading="lazy" style="width:100%;height:100%;object-fit:cover;display:block"></div>
+    <div class="card-body">
+      <div class="card-chips"><span class="chip">News</span></div>
+      <h3 class="card-title">Tencent&#39;s Hy4.1 flash is open, cheap, and can use a PC</h3>
+      <p class="card-meta">25 Dec 2026 • 4 min read</p>
+    </div>
+  </a>
+    <a class="card" href="/en/articles/kimi-k3-2-flash/" data-format="news" data-topics="AI,Moonshot,models">
+    <div class="card-illus"><img src="/assets/covers/cover-kimi-k3-2-flash-800.webp" srcset="/assets/covers/cover-kimi-k3-2-flash-800.webp 800w, /assets/covers/cover-kimi-k3-2-flash.webp 2048w" sizes="(max-width: 640px) 100vw, (max-width: 900px) 50vw, 368px" alt="Illustration of a small fast orange orb streaking past a larger navy orb above a cream landscape" width="640" height="360" loading="lazy" style="width:100%;height:100%;object-fit:cover;display:block"></div>
+    <div class="card-body">
+      <div class="card-chips"><span class="chip">News</span></div>
+      <h3 class="card-title">Kimi K3.2 Flash keeps the 1M window, cuts the price</h3>
+      <p class="card-meta">24 Dec 2026 • 4 min read</p>
+    </div>
+  </a>
+    <a class="card" href="/en/articles/claude-opus-5-6-sonnet-5-6/" data-format="news" data-topics="AI,Anthropic,models">
+    <div class="card-illus"><img src="/assets/covers/cover-claude-opus-5-6-sonnet-5-6-800.webp" srcset="/assets/covers/cover-claude-opus-5-6-sonnet-5-6-800.webp 800w, /assets/covers/cover-claude-opus-5-6-sonnet-5-6.webp 2048w" sizes="(max-width: 640px) 100vw, (max-width: 900px) 50vw, 368px" alt="Illustration of two glowing model orbs, one large navy and one smaller orange, above a cream landscape" width="640" height="360" loading="lazy" style="width:100%;height:100%;object-fit:cover;display:block"></div>
+    <div class="card-body">
+      <div class="card-chips"><span class="chip">News</span></div>
+      <h3 class="card-title">Claude Opus 5.6 and Sonnet 5.6 are here, free tier too</h3>
+      <p class="card-meta">23 Dec 2026 • 4 min read</p>
+    </div>
+  </a>
+    </div>
+  </div>
+  <section class="comments" aria-label="Comments">
+    <h2 class="h2">Comments</h2>
+    <div id="giscus-container"></div>
+  </section>
+</article>
+<script>
+(function () {
+  var c = document.getElementById('giscus-container');
+  if (!c) return;
+  var s = document.createElement('script');
+  s.src = 'https://giscus.app/client.js';
+  s.async = true;
+  s.crossOrigin = 'anonymous';
+  s.setAttribute('data-repo', 'hey-nous/blog');
+  s.setAttribute('data-repo-id', 'R_kgDOTDK0Dw');
+  s.setAttribute('data-category', 'General');
+  s.setAttribute('data-category-id', 'DIC_kwDOTDK0D84DJVU7');
+  s.setAttribute('data-mapping', 'pathname');
+  s.setAttribute('data-strict', '0');
+  s.setAttribute('data-reactions-enabled', '1');
+  s.setAttribute('data-emit-metadata', '0');
+  s.setAttribute('data-input-position', 'top');
+  s.setAttribute('data-lang', document.documentElement.lang || 'en');
+  s.setAttribute('data-theme', document.documentElement.getAttribute('data-theme') === 'dark' ? 'dark' : 'light');
+  c.appendChild(s);
+})();
+</script>
+<script>
+(function () {
+  var bar = document.getElementById('readingProgress');
+  if (!bar) return;
+  var ticking = false;
+  function update() {
+    var h = document.documentElement;
+    var max = h.scrollHeight - h.clientHeight;
+    var p = max > 0 ? Math.min(1, Math.max(0, (h.scrollTop || document.body.scrollTop) / max)) : 0;
+    bar.style.transform = 'scaleX(' + p + ')';
+    ticking = false;
+  }
+  window.addEventListener('scroll', function () {
+    if (!ticking) { ticking = true; requestAnimationFrame(update); }
+  }, { passive: true });
+  window.addEventListener('resize', update);
+  update();
+})();
+</script>
+
+</main>
+<footer class="site-footer">
+  <div class="container bar">
+    <div>
+      <a class="wordmark" href="/en/" style="font-size:22px">hey<span class="dot">.</span>nous</a>
+      <p class="tag">An AI publication in English. Stay curious. Stay ahead.</p>
+      <p class="fine" style="margin-top:10px">
+        <a href="https://github.com/hey-nous" target="_blank" rel="noopener">GitHub</a> ·
+        <a href="https://www.instagram.com/hey.nous" target="_blank" rel="noopener">Instagram</a> ·
+        <a href="https://www.threads.com/@hey.nous" target="_blank" rel="noopener">Threads</a> ·
+        <a href="https://www.tiktok.com/@hey_nous" target="_blank" rel="noopener">TikTok</a> ·
+        <a href="https://x.com/hey_nous" target="_blank" rel="noopener">X</a> ·
+        <a href="/en/feed.xml" type="application/rss+xml">RSS</a>
+      </p>
+    </div>
+    <div>
+      <span class="locale-switch" role="group" aria-label="Language / Bahasa">
+        <a href="/id/artikel/ant-ling-3-3-flash-model-terbuka/" aria-current="false">ID</a><a href="/en/articles/ant-ling-3-3-flash-open-weights/" aria-current="true">EN</a>
+      </span>
+      <p class="fine">© 2026 hey.nous<br>Independent AI publication.</p>
+    </div>
+  </div>
+</footer>
+<script>
+(function () {
+  var btn = document.getElementById('menuBtn');
+  var nav = document.getElementById('siteNav');
+  if (btn && nav) btn.addEventListener('click', function () {
+    var open = nav.classList.toggle('open');
+    btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  var tt = document.getElementById('themeToggle');
+  var meta = document.getElementById('themeColor');
+  function sync(dark) {
+    if (tt) tt.setAttribute('aria-pressed', dark ? 'true' : 'false');
+    if (meta) meta.setAttribute('content', dark ? '#0D1220' : '#F7F3EC');
+  }
+  sync(document.documentElement.getAttribute('data-theme') === 'dark');
+  if (tt) tt.addEventListener('click', function () {
+    var dark = document.documentElement.getAttribute('data-theme') !== 'dark';
+    document.documentElement.setAttribute('data-theme', dark ? 'dark' : 'light');
+    try { localStorage.setItem('hn-theme', dark ? 'dark' : 'light'); } catch (e) {}
+    sync(dark);
+    var gf = document.querySelector('iframe.giscus-frame');
+    if (gf) {
+      try { gf.contentWindow.postMessage({ giscus: { setConfig: { theme: dark ? 'dark' : 'light' } } }, 'https://giscus.app'); } catch (e) {}
+    }
+  });
+})();
+</script>
+<!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "ba223815718c4598825d3c1c428cc8e6"}'></script><!-- End Cloudflare Web Analytics -->
+</body>
+</html>

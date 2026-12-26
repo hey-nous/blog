@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#F7F3EC" id="themeColor">
+<script>
+(function () {
+  try {
+    var t = localStorage.getItem('hn-theme');
+    if (!t) t = window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+    document.documentElement.setAttribute('data-theme', t);
+  } catch (e) { document.documentElement.setAttribute('data-theme', 'light'); }
+})();
+</script>
+<title>Ling-3.3-flash open weights lisensi MIT | hey.nous</title>
+<meta name="description" content="Ling-3.3-flash Ant adalah model open weights 560B dengan 25B aktif, konteks 1M, dan lisensi MIT. Klaim skornya, catatannya, dan kebutuhan hardware.">
+<link rel="canonical" href="https://nous.my.id/id/artikel/ant-ling-3-3-flash-model-terbuka/">
+<link rel="alternate" hreflang="id" href="https://nous.my.id/id/artikel/ant-ling-3-3-flash-model-terbuka/">
+<link rel="alternate" hreflang="x-default" href="https://nous.my.id/en/">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Ling-3.3-flash open weights lisensi MIT | hey.nous">
+<meta property="og:description" content="Ling-3.3-flash Ant adalah model open weights 560B dengan 25B aktif, konteks 1M, dan lisensi MIT. Klaim skornya, catatannya, dan kebutuhan hardware.">
+<meta property="og:url" content="https://nous.my.id/id/artikel/ant-ling-3-3-flash-model-terbuka/">
+<meta property="og:image" content="https://nous.my.id/assets/covers/cover-ant-ling-3-3-flash-open-weights.jpg">
+<meta property="og:site_name" content="hey.nous">
+<meta property="og:locale" content="id_ID">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Ling-3.3-flash open weights lisensi MIT | hey.nous">
+<meta name="twitter:description" content="Ling-3.3-flash Ant adalah model open weights 560B dengan 25B aktif, konteks 1M, dan lisensi MIT. Klaim skornya, catatannya, dan kebutuhan hardware.">
+<meta name="twitter:image" content="https://nous.my.id/assets/covers/cover-ant-ling-3-3-flash-open-weights.jpg">
+<meta property="article:published_time" content="2026-12-26">
+<meta property="article:modified_time" content="2026-12-26">
+<meta property="article:author" content="hey.nous">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"NewsArticle","headline":"Ling-3.3-flash Ant terbuka dengan lisensi MIT","description":"Ling-3.3-flash Ant adalah model open weights 560B dengan 25B aktif, konteks 1M, dan lisensi MIT. Klaim skornya, catatannya, dan kebutuhan hardware.","image":["https://nous.my.id/assets/covers/cover-ant-ling-3-3-flash-open-weights.jpg"],"datePublished":"2026-12-26","dateModified":"2026-12-26","inLanguage":"id","author":{"@type":"Organization","name":"hey.nous","url":"https://nous.my.id/"},"publisher":{"@type":"Organization","name":"hey.nous","url":"https://nous.my.id/","logo":{"@type":"ImageObject","url":"https://nous.my.id/assets/nous-master.jpg"}},"mainEntityOfPage":{"@type":"WebPage","@id":"https://nous.my.id/id/artikel/ant-ling-3-3-flash-model-terbuka/"}}</script>
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-NRJSD87GJV"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-NRJSD87GJV');</script>
+<link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/assets/favicon-32x32.png" type="image/png" sizes="32x32">
+<link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,100..900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/styles.css?v=f1a929fc">
+<link rel="alternate" type="application/rss+xml" title="hey.nous RSS (ID)" href="/id/feed.xml">
+</head>
+<body>
+<div class="ticker ticker-top" aria-hidden="true">
+  <div class="ticker-track"><span>Tetap penasaran <span class="sep">✦</span> Tetap terdepan <span class="sep">✦</span> AI, dijelaskan <span class="sep">✦</span> Kabar terverifikasi <span class="sep">✦</span></span><span>Tetap penasaran <span class="sep">✦</span> Tetap terdepan <span class="sep">✦</span> AI, dijelaskan <span class="sep">✦</span> Kabar terverifikasi <span class="sep">✦</span></span></div>
+</div>
+<a class="skip" href="#main">Lewati ke konten utama</a>
+<header class="site-header">
+  <div class="container bar">
+    <a class="wordmark" href="/id/" aria-label="hey.nous — Beranda">hey<span class="dot">.</span>nous</a>
+    <nav class="site-nav" id="siteNav" aria-label="Navigasi utama">
+      <a href="/id/">Beranda</a>
+      <a href="/id/berita/" aria-current="page">Berita</a>
+      <a href="/id/explainer/">Explainer</a>
+      <a href="/id/tools/">Tools</a>
+      <a href="/id/karya/">Karya</a>
+      <a href="/id/about/">Tentang</a>
+    </nav>
+    <div class="header-right">
+      <a class="search-link" href="/id/search/">Cari</a>
+      <button class="theme-toggle" id="themeToggle" type="button" aria-label="Alihkan mode gelap" aria-pressed="false">
+        <svg class="sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4.5" fill="currentColor" stroke="none"/><path d="M12 2.5v2.2M12 19.3v2.2M2.5 12h2.2M19.3 12h2.2M5 5l1.6 1.6M17.4 17.4L19 19M5 19l1.6-1.6M17.4 6.6L19 5"/></svg>
+        <svg class="moon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20 13.2A8.2 8.2 0 1 1 10.8 4 6.6 6.6 0 0 0 20 13.2z"/></svg>
+      </button>
+      <button class="menu-btn" id="menuBtn" aria-expanded="false" aria-controls="siteNav">Menu</button>
+    </div>
+  </div>
+</header>
+<main id="main">
+<div class="reading-progress" aria-hidden="true"><span id="readingProgress"></span></div>
+<article>
+  <div class="article-head">
+    <nav class="crumbs" aria-label="Breadcrumb">
+      <a href="/id/">Beranda</a> &nbsp;/&nbsp; Berita
+    </nav>
+    <div class="card-chips"><span class="chip">Berita</span></div>
+    <h1>Ling-3.3-flash Ant terbuka dengan lisensi MIT</h1>
+    <p class="dek">inclusionAI milik Ant Group mengunggah Ling-3.3-flash ke Hugging Face pada 24 Desember 2026, model multimodal 560B dengan 25B aktif per token dan jendela 1M token, di bawah lisensi MIT biasa. Klaim lompatan 11 poinnya perlu dibaca lebih teliti.</p>
+    <p class="byline"><time datetime="2026-12-26">26 Des 2026</time> &nbsp;•&nbsp; 4 menit baca</p>
+    <figure><div class="hero-illus"><img src="/assets/covers/cover-ant-ling-3-3-flash-open-weights-800.webp" srcset="/assets/covers/cover-ant-ling-3-3-flash-open-weights-800.webp 800w, /assets/covers/cover-ant-ling-3-3-flash-open-weights.webp 2048w" sizes="720px" alt="Ilustrasi bola kisi navy berisi simpul-simpul terhubung dengan beberapa simpul oranye menyala di atas latar krem" width="2048" height="1152"></div>
+       <figcaption class="caption">Ilustrasi editorial. Kredit: Hey Nous.</figcaption></figure>
+  </div>
+  <div class="prose">
+    <div class="takeaways"><h2>Poin penting</h2><ul><li>inclusionAI milik Ant Group mengunggah Ling-3.3-flash ke Hugging Face pada 24 Desember 2026, dengan model card diperbarui 25 Desember, di bawah lisensi MIT.</li><li>Model ini punya 560B parameter total dengan 25B aktif per token, menerima input teks, gambar, dan video, dan mendukung jendela konteks 1M token.</li><li>inclusionAI melaporkan skor 41 di Artificial Analysis Intelligence Index v5.1.1, naik 11 poin dari Ling-3.2-flash di skala parameter yang sama, tapi angkanya laporan sendiri.</li><li>Beberapa suite benchmark diubah oleh timnya sendiri, dan hanya satu hasil yang tercantum dievaluasi langsung oleh Artificial Analysis.</li><li>Menjalankan konteks penuh butuh delapan GPU kelas 141GB, jadi ini model server, bukan model laptop.</li></ul></div>
+    <p>Ant Group diam-diam membagikan model sekelas frontier saat Natal: <span class="hl">Ling-3.3-flash</span> bisa diunduh di bawah lisensi MIT, dengan jendela sejuta token dan input teks, gambar, dan video.</p>
+<h2>Apa yang terjadi</h2>
+<p>inclusionAI, inisiatif artificial general intelligence milik Ant Group, mengunggah Ling-3.3-flash ke Hugging Face pada 24 Desember 2026, dengan model card diperbarui pada 25 Desember. Ini model <span class="hl">mixture-of-experts</span> multimodal native: 560B parameter total, dengan 25B aktif untuk setiap token, di jendela konteks 1M token.</p>
+<p>Arsitekturnya hybrid-linear dengan 72 layer, terbagi antara 63 layer KDA dan 9 layer compressed sparse attention. Router memilih 8 dari 512 routed expert per token, ditambah satu shared expert. Model card-nya menyertakan resep serving untuk SGLang dan vLLM, model draft pendamping DSpark untuk speculative decoding, dan ringkasan konten pelatihan yang publik. Mode thinking aktif secara default dan bisa dimatikan per request.</p>
+<p>Klaim utamanya adalah lompatannya. Di skala parameter yang sama dengan Ling-3.2-flash, inclusionAI melaporkan skor 41 di Artificial Analysis Intelligence Index v5.1.1, naik 11 poin dari 30. Mereka juga melaporkan Terminal-Bench-Science naik dari 19,1% ke 39,0%, AutomationBench-AA dari 64,4 ke 78,7, dan tingkat halusinasi di AA-Omniscience turun dari 34,7% ke 20,8%, sementara akurasi di sana hanya bergerak dari 31,8% ke 34,0%.</p>
+<aside class="infobox infobox-ringkasan"><p class="infobox-label">Ringkasan</p><p>Open weights di bawah MIT, 560B total dan 25B aktif, konteks 1M, input teks, gambar, dan video. Angka 41 adalah angka inclusionAI sendiri, dan model card-nya sendiri menjelaskan kenapa angka itu butuh pengecekan independen.</p>
+</aside><h2>Lisensinya bersih, skornya belum tentu</h2>
+<p>Mulai dari yang solid. Weights-nya memakai <span class="hl">lisensi MIT</span> biasa, tanpa batas pendapatan dan tanpa klausul managed-service. Itu menonjol minggu ini: Hy4.1 flash Tencent, yang rilis sehari sebelumnya, memakai lisensi custom dengan ketentuan komersial tambahan untuk bisnis model-as-a-service besar. Ling-3.3-flash tidak meminta itu semua. Kalau kamu bisa menjalankannya, kamu bisa membangun di atasnya.</p>
+<p>Skornya butuh lebih banyak kehati-hatian, dan inclusionAI mengatakannya sendiri di catatan evaluasi model card. Beberapa benchmark coding dan dokumen dijalankan dengan Claude Code sebagai agent harness. Timnya juga mengubah tesnya: mereka memperbaiki 32 dari 87 tugas SkillsBench dan 28 dari 108 tugas Toolathlon, menyempurnakan rubrik, memperbaiki environment, dan menambah pengaman anti-benchmark-hacking. Perubahan itu mungkin perbaikan yang adil, tapi artinya hasilnya tidak bisa dibandingkan langsung dengan run di suite aslinya. Dari hasil yang tercantum, hanya FrontierCode-AA 2.0 yang dievaluasi langsung oleh Artificial Analysis. Sisanya laporan sendiri, dan reproduksi independen belum muncul saat artikel ini ditulis.</p>
+<aside class="infobox infobox-peringatan"><p class="infobox-label">Perhatian</p><p>Perlakukan angka 41 sebagai klaim vendor, bukan peringkat terverifikasi. Model card-nya hanya membandingkan Ling-3.3-flash dengan pendahulunya sendiri, di suite yang sebagian diubah.</p>
+</aside><h2>Artinya buat kamu</h2>
+<p>Buat kebanyakan pembaca, pertanyaan praktisnya adalah hardware, dan jawabannya blak-blakan. Menjalankan konteks penuh 1M token butuh delapan GPU kelas 141GB, seperti H200 atau B200, atau setup empat GPU GB300, mengikuti resep inclusionAI sendiri. Ini bukan model yang kamu jalankan di rumah. Ini model yang bisa dijalankan perusahaan dengan node GPU, atau budget cloud, tanpa meminta izin Ant atau membayar per token.</p>
+<p>Itu tetap berarti. Model berlisensi MIT di skala ini, dengan input video dan jendela sejuta token, memberi tim opsi self-hosted yang kredibel untuk pekerjaan dokumen panjang dan multimodal, dan menekan setiap lab yang masih bersembunyi di balik lisensi custom. Ringkasan konten pelatihannya adalah nilai tambah yang lebih kecil tapi nyata buat tim yang harus menjawab pertanyaan provenans.</p>
+<p>Yang masih belum jelas: tidak ada harga API hosted di model card-nya, jadi siapa pun yang tidak bisa self-host belum punya cara resmi untuk membeli akses. Dan sampai penguji independen menjalankan benchmark yang tidak diubah, tidak ada orang di luar Ant yang tahu seberapa banyak lompatan 11 poin itu bertahan saat bertemu harness orang lain.</p>
+
+    <h2>Sumber utama</h2><ul class="sources"><li><a href="https://huggingface.co/inclusionAI/Ling-3.3-flash" target="_blank" rel="noopener">inclusionAI/Ling-3.3-flash model card (inclusionAI, Hugging Face) ↗</a></li><li><a href="https://chipdispatch.com/articles/ant-s-inclusionai-ships-ling-3-3-flash-560b-open-weights-1m-context" target="_blank" rel="noopener">Ant&#39;s inclusionAI ships Ling-3.3-flash: 560B open weights, 1M context (Chip Dispatch) ↗</a></li></ul>
+  </div>
+  <div class="share-row" aria-label="Bagikan artikel ini">
+    <span class="share-label">Bagikan artikel ini</span>
+    <div class="share-btns">
+      <a class="share-btn" href="https://twitter.com/intent/tweet?text=Ling-3.3-flash%20Ant%20terbuka%20dengan%20lisensi%20MIT&url=https%3A%2F%2Fnous.my.id%2Fid%2Fartikel%2Fant-ling-3-3-flash-model-terbuka%2F" target="_blank" rel="noopener"><span class="sdot" style="background:var(--ink)"></span>X</a>
+      <a class="share-btn" href="https://wa.me/?text=Ling-3.3-flash%20Ant%20terbuka%20dengan%20lisensi%20MIT%20https%3A%2F%2Fnous.my.id%2Fid%2Fartikel%2Fant-ling-3-3-flash-model-terbuka%2F" target="_blank" rel="noopener"><span class="sdot" style="background:#25D366"></span>WhatsApp</a>
+      <a class="share-btn" href="https://t.me/share/url?url=https%3A%2F%2Fnous.my.id%2Fid%2Fartikel%2Fant-ling-3-3-flash-model-terbuka%2F&text=Ling-3.3-flash%20Ant%20terbuka%20dengan%20lisensi%20MIT" target="_blank" rel="noopener"><span class="sdot" style="background:#229ED9"></span>Telegram</a>
+      <button class="share-btn" id="copyLink" type="button" data-url="https://nous.my.id/id/artikel/ant-ling-3-3-flash-model-terbuka/" data-copied="Tersalin!"><span class="sdot" style="background:var(--accent)"></span>Salin tautan</button>
+    </div>
+  </div>
+  <script>
+  (function () {
+    var b = document.getElementById('copyLink');
+    if (!b) return;
+    b.addEventListener('click', function () {
+      var url = b.getAttribute('data-url');
+      var label = b.innerHTML;
+      function done() {
+        b.innerHTML = b.getAttribute('data-copied');
+        setTimeout(function () { b.innerHTML = label; }, 2000);
+      }
+      function fallback() {
+        var i = document.createElement('input');
+        i.value = url; document.body.appendChild(i); i.select();
+        try { document.execCommand('copy'); done(); } catch (e) {}
+        document.body.removeChild(i);
+      }
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(url).then(done).catch(fallback);
+      } else { fallback(); }
+    });
+  })();
+  </script>
+  <div class="related">
+    <h2 class="h2">Cerita terkait</h2>
+    <div class="card-grid">
+      <a class="card" href="/id/artikel/tencent-hy41-flash-model-terbuka/" data-format="news" data-topics="AI,Tencent,models">
+    <div class="card-illus"><img src="/assets/covers/cover-tencent-hy41-flash-open-weights-800.webp" srcset="/assets/covers/cover-tencent-hy41-flash-open-weights-800.webp 800w, /assets/covers/cover-tencent-hy41-flash-open-weights.webp 2048w" sizes="(max-width: 640px) 100vw, (max-width: 900px) 50vw, 368px" alt="Ilustrasi bola oranye kecil yang bergerak melewati kisi navy besar berisi simpul-simpul terhubung di atas latar krem" width="640" height="360" loading="lazy" style="width:100%;height:100%;object-fit:cover;display:block"></div>
+    <div class="card-body">
+      <div class="card-chips"><span class="chip">Berita</span></div>
+      <h3 class="card-title">Hy4.1 flash Tencent terbuka, murah, bisa pakai komputer</h3>
+      <p class="card-meta">25 Des 2026 • 4 menit baca</p>
+    </div>
+  </a>
+    <a class="card" href="/id/artikel/kimi-k3-2-flash-model-cepat/" data-format="news" data-topics="AI,Moonshot,models">
+    <div class="card-illus"><img src="/assets/covers/cover-kimi-k3-2-flash-800.webp" srcset="/assets/covers/cover-kimi-k3-2-flash-800.webp 800w, /assets/covers/cover-kimi-k3-2-flash.webp 2048w" sizes="(max-width: 640px) 100vw, (max-width: 900px) 50vw, 368px" alt="Ilustrasi bola oranye kecil yang melesat melewati bola navy yang lebih besar di atas lanskap krem" width="640" height="360" loading="lazy" style="width:100%;height:100%;object-fit:cover;display:block"></div>
+    <div class="card-body">
+      <div class="card-chips"><span class="chip">Berita</span></div>
+      <h3 class="card-title">Kimi K3.2 Flash pertahankan jendela 1M, harga turun</h3>
+      <p class="card-meta">24 Des 2026 • 4 menit baca</p>
+    </div>
+  </a>
+    <a class="card" href="/id/artikel/claude-opus-5-6-sonnet-5-6/" data-format="news" data-topics="AI,Anthropic,model">
+    <div class="card-illus"><img src="/assets/covers/cover-claude-opus-5-6-sonnet-5-6-800.webp" srcset="/assets/covers/cover-claude-opus-5-6-sonnet-5-6-800.webp 800w, /assets/covers/cover-claude-opus-5-6-sonnet-5-6.webp 2048w" sizes="(max-width: 640px) 100vw, (max-width: 900px) 50vw, 368px" alt="Ilustrasi dua bola model bercahaya, satu besar navy dan satu lebih kecil oranye, di atas lanskap krem" width="640" height="360" loading="lazy" style="width:100%;height:100%;object-fit:cover;display:block"></div>
+    <div class="card-body">
+      <div class="card-chips"><span class="chip">Berita</span></div>
+      <h3 class="card-title">Claude Opus 5.6 dan Sonnet 5.6 rilis, gratis juga dapat</h3>
+      <p class="card-meta">23 Des 2026 • 4 menit baca</p>
+    </div>
+  </a>
+    </div>
+  </div>
+  <section class="comments" aria-label="Komentar">
+    <h2 class="h2">Komentar</h2>
+    <div id="giscus-container"></div>
+  </section>
+</article>
+<script>
+(function () {
+  var c = document.getElementById('giscus-container');
+  if (!c) return;
+  var s = document.createElement('script');
+  s.src = 'https://giscus.app/client.js';
+  s.async = true;
+  s.crossOrigin = 'anonymous';
+  s.setAttribute('data-repo', 'hey-nous/blog');
+  s.setAttribute('data-repo-id', 'R_kgDOTDK0Dw');
+  s.setAttribute('data-category', 'General');
+  s.setAttribute('data-category-id', 'DIC_kwDOTDK0D84DJVU7');
+  s.setAttribute('data-mapping', 'pathname');
+  s.setAttribute('data-strict', '0');
+  s.setAttribute('data-reactions-enabled', '1');
+  s.setAttribute('data-emit-metadata', '0');
+  s.setAttribute('data-input-position', 'top');
+  s.setAttribute('data-lang', document.documentElement.lang || 'en');
+  s.setAttribute('data-theme', document.documentElement.getAttribute('data-theme') === 'dark' ? 'dark' : 'light');
+  c.appendChild(s);
+})();
+</script>
+<script>
+(function () {
+  var bar = document.getElementById('readingProgress');
+  if (!bar) return;
+  var ticking = false;
+  function update() {
+    var h = document.documentElement;
+    var max = h.scrollHeight - h.clientHeight;
+    var p = max > 0 ? Math.min(1, Math.max(0, (h.scrollTop || document.body.scrollTop) / max)) : 0;
+    bar.style.transform = 'scaleX(' + p + ')';
+    ticking = false;
+  }
+  window.addEventListener('scroll', function () {
+    if (!ticking) { ticking = true; requestAnimationFrame(update); }
+  }, { passive: true });
+  window.addEventListener('resize', update);
+  update();
+})();
+</script>
+
+</main>
+<footer class="site-footer">
+  <div class="container bar">
+    <div>
+      <a class="wordmark" href="/id/" style="font-size:22px">hey<span class="dot">.</span>nous</a>
+      <p class="tag">Publikasi AI berbahasa Indonesia. Tetap penasaran, tetap terdepan.</p>
+      <p class="fine" style="margin-top:10px">
+        <a href="https://github.com/hey-nous" target="_blank" rel="noopener">GitHub</a> ·
+        <a href="https://www.instagram.com/hey.nous" target="_blank" rel="noopener">Instagram</a> ·
+        <a href="https://www.threads.com/@hey.nous" target="_blank" rel="noopener">Threads</a> ·
+        <a href="https://www.tiktok.com/@hey_nous" target="_blank" rel="noopener">TikTok</a> ·
+        <a href="https://x.com/hey_nous" target="_blank" rel="noopener">X</a> ·
+        <a href="/id/feed.xml" type="application/rss+xml">RSS</a>
+      </p>
+    </div>
+    <div>
+      <span class="locale-switch" role="group" aria-label="Language / Bahasa">
+        <a href="/id/artikel/ant-ling-3-3-flash-model-terbuka/" aria-current="true">ID</a><span class="disabled" title="Terjemahan bahasa Inggris belum tersedia untuk halaman ini.">EN</span>
+      </span>
+      <p class="fine">© 2026 hey.nous<br>Pratinjau desain. Publikasi butuh persetujuan eksplisit.</p>
+    </div>
+  </div>
+</footer>
+<script>
+(function () {
+  var btn = document.getElementById('menuBtn');
+  var nav = document.getElementById('siteNav');
+  if (btn && nav) btn.addEventListener('click', function () {
+    var open = nav.classList.toggle('open');
+    btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  var tt = document.getElementById('themeToggle');
+  var meta = document.getElementById('themeColor');
+  function sync(dark) {
+    if (tt) tt.setAttribute('aria-pressed', dark ? 'true' : 'false');
+    if (meta) meta.setAttribute('content', dark ? '#0D1220' : '#F7F3EC');
+  }
+  sync(document.documentElement.getAttribute('data-theme') === 'dark');
+  if (tt) tt.addEventListener('click', function () {
+    var dark = document.documentElement.getAttribute('data-theme') !== 'dark';
+    document.documentElement.setAttribute('data-theme', dark ? 'dark' : 'light');
+    try { localStorage.setItem('hn-theme', dark ? 'dark' : 'light'); } catch (e) {}
+    sync(dark);
+    var gf = document.querySelector('iframe.giscus-frame');
+    if (gf) {
+      try { gf.contentWindow.postMessage({ giscus: { setConfig: { theme: dark ? 'dark' : 'light' } } }, 'https://giscus.app'); } catch (e) {}
+    }
+  });
+})();
+</script>
+<!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "ba223815718c4598825d3c1c428cc8e6"}'></script><!-- End Cloudflare Web Analytics -->
+</body>
+</html>

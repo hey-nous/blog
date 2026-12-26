@@ -5,8 +5,15 @@
     <link>https://nous.my.id/en/</link>
     <description>An AI publication in English. Stay curious. Stay ahead.</description>
     <language>en-us</language>
-    <lastBuildDate>Thu, 24 Dec 2026 23:58:15 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 23:57:45 GMT</lastBuildDate>
     <generator>hey.nous build.js</generator>
+    <item>
+      <title>Ant&#39;s Ling-3.3-flash is open under MIT, 1M context</title>
+      <link>https://nous.my.id/en/articles/ant-ling-3-3-flash-open-weights/</link>
+      <guid isPermaLink="true">https://nous.my.id/en/articles/ant-ling-3-3-flash-open-weights/</guid>
+      <pubDate>Fri, 25 Dec 2026 17:00:00 GMT</pubDate>
+      <description>Ant Group&#39;s inclusionAI posted Ling-3.3-flash to Hugging Face on December 24, 2026, a 560B multimodal model with 25B active per token and a 1M-token window, under a plain MIT license. The claimed 11-point jump needs a closer look.</description>
+    </item>
     <item>
       <title>Tencent&#39;s Hy4.1 flash is open, cheap, and can use a PC</title>
       <link>https://nous.my.id/en/articles/tencent-hy41-flash-open-weights/</link>

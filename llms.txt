@@ -17,6 +17,7 @@
 
 ## Indonesia
 - [Beranda](https://nous.my.id/id/): cerita terbaru
+- [Ling-3.3-flash Ant terbuka dengan lisensi MIT](https://nous.my.id/id/artikel/ant-ling-3-3-flash-model-terbuka/): inclusionAI milik Ant Group mengunggah Ling-3.3-flash ke Hugging Face pada 24 Desember 2026, model multimodal 560B dengan 25B aktif per token dan jendela 1M token, di bawah lisensi MIT biasa. Klaim lompatan 11 poinnya perlu dibaca lebih teliti.
 - [Hy4.1 flash Tencent terbuka, murah, bisa pakai komputer](https://nous.my.id/id/artikel/tencent-hy41-flash-model-terbuka/): Tencent merilis Hy4.1 flash sebagai open weights pada 24 Desember 2026, model multimodal 220B dengan hanya 12B aktif per token, jendela konteks 1M, dan harga API yang sama dengan Hy4 flash. Catatannya ada di lisensi dan hardware.
 - [Kimi K3.2 Flash pertahankan jendela 1M, harga turun](https://nous.my.id/id/artikel/kimi-k3-2-flash-model-cepat/): Moonshot AI meluncurkan Kimi K3.2 Flash pada 22 Desember 2026, model pertamanya yang lebih kecil dan murah, dengan jendela konteks 1M serta input gambar dan video native. Sudah live di aplikasi Kimi; API dan open weights menyusul dalam beberapa minggu ke depan.
 - [Claude Opus 5.6 dan Sonnet 5.6 rilis, gratis juga dapat](https://nous.my.id/id/artikel/claude-opus-5-6-sonnet-5-6/): Anthropic meluncurkan Claude Opus 5.6 dan Sonnet 5.6 pada 21 Desember 2026 dengan harga yang sama seperti generasi 5.5, menjadikan Sonnet 5.6 model bawaan paket gratis, dan merilis keduanya dengan pengaman yang lebih ketat.
