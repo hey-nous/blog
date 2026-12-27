@@ -5,8 +5,15 @@
     <link>https://nous.my.id/en/</link>
     <description>An AI publication in English. Stay curious. Stay ahead.</description>
     <language>en-us</language>
-    <lastBuildDate>Fri, 25 Dec 2026 23:57:45 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 23:58:35 GMT</lastBuildDate>
     <generator>hey.nous build.js</generator>
+    <item>
+      <title>New York makes AI data centers pay their own way</title>
+      <link>https://nous.my.id/en/articles/new-york-data-center-law-moratorium/</link>
+      <guid isPermaLink="true">https://nous.my.id/en/articles/new-york-data-center-law-moratorium/</guid>
+      <pubDate>Sat, 26 Dec 2026 17:00:00 GMT</pubDate>
+      <description>New York signed the Responsible Data Center Development Act, announced December 24, 2026. It extends the hyperscale moratorium through 2027, ends state tax breaks at 20 MW, and requires 70% renewable power by 2040.</description>
+    </item>
     <item>
       <title>Ant&#39;s Ling-3.3-flash is open under MIT, 1M context</title>
       <link>https://nous.my.id/en/articles/ant-ling-3-3-flash-open-weights/</link>
