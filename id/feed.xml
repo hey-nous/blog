@@ -5,8 +5,15 @@
     <link>https://nous.my.id/id/</link>
     <description>Publikasi AI berbahasa Indonesia. Tetap penasaran, tetap terdepan.</description>
     <language>id</language>
-    <lastBuildDate>Sat, 26 Dec 2026 23:58:35 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 00:04:06 GMT</lastBuildDate>
     <generator>hey.nous build.js</generator>
+    <item>
+      <title>Google blokir Gemini dari membobol enkripsi</title>
+      <link>https://nous.my.id/id/artikel/google-gemini-pengaman-kriptanalisis/</link>
+      <guid isPermaLink="true">https://nous.my.id/id/artikel/google-gemini-pengaman-kriptanalisis/</guid>
+      <pubDate>Sun, 27 Dec 2026 17:00:00 GMT</pubDate>
+      <description>Google DeepMind mengumumkan pada 27 Desember 2026 bahwa pengaman mulai digulirkan di Gemini Carbon dan Neon untuk menghentikan model dipakai membobol kriptografi yang dipakai luas, sementara kerja defensif dan post-quantum tetap diizinkan.</description>
+    </item>
     <item>
       <title>New York bikin data center AI bayar sendiri</title>
       <link>https://nous.my.id/id/artikel/new-york-undang-data-center-moratorium/</link>

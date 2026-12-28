@@ -5,8 +5,15 @@
     <link>https://nous.my.id/en/</link>
     <description>An AI publication in English. Stay curious. Stay ahead.</description>
     <language>en-us</language>
-    <lastBuildDate>Sat, 26 Dec 2026 23:58:35 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 00:04:06 GMT</lastBuildDate>
     <generator>hey.nous build.js</generator>
+    <item>
+      <title>Google blocks Gemini from breaking encryption</title>
+      <link>https://nous.my.id/en/articles/google-gemini-cryptanalysis-safeguards/</link>
+      <guid isPermaLink="true">https://nous.my.id/en/articles/google-gemini-cryptanalysis-safeguards/</guid>
+      <pubDate>Sun, 27 Dec 2026 17:00:00 GMT</pubDate>
+      <description>Google DeepMind said on December 27, 2026 that safeguards are rolling out on Gemini Carbon and Neon to stop the models being used to break widely used cryptography, while defensive and post-quantum work stays allowed.</description>
+    </item>
     <item>
       <title>New York makes AI data centers pay their own way</title>
       <link>https://nous.my.id/en/articles/new-york-data-center-law-moratorium/</link>

@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#F7F3EC" id="themeColor">
+<script>
+(function () {
+  try {
+    var t = localStorage.getItem('hn-theme');
+    if (!t) t = window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+    document.documentElement.setAttribute('data-theme', t);
+  } catch (e) { document.documentElement.setAttribute('data-theme', 'light'); }
+})();
+</script>
+<title>Google blocks Gemini from breaking encryption | hey.nous</title>
+<meta name="description" content="DeepMind is rolling out cryptanalysis safeguards on Gemini Carbon and Neon. What is blocked, what stays allowed, and what is still unclear.">
+<link rel="canonical" href="https://nous.my.id/en/articles/google-gemini-cryptanalysis-safeguards/">
+<link rel="alternate" hreflang="en" href="https://nous.my.id/en/articles/google-gemini-cryptanalysis-safeguards/">
+<link rel="alternate" hreflang="id" href="https://nous.my.id/id/artikel/google-gemini-pengaman-kriptanalisis/">
+<link rel="alternate" hreflang="x-default" href="https://nous.my.id/en/">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Google blocks Gemini from breaking encryption | hey.nous">
+<meta property="og:description" content="DeepMind is rolling out cryptanalysis safeguards on Gemini Carbon and Neon. What is blocked, what stays allowed, and what is still unclear.">
+<meta property="og:url" content="https://nous.my.id/en/articles/google-gemini-cryptanalysis-safeguards/">
+<meta property="og:image" content="https://nous.my.id/assets/covers/cover-google-gemini-cryptanalysis-safeguards.jpg">
+<meta property="og:site_name" content="hey.nous">
+<meta property="og:locale" content="en_US">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Google blocks Gemini from breaking encryption | hey.nous">
+<meta name="twitter:description" content="DeepMind is rolling out cryptanalysis safeguards on Gemini Carbon and Neon. What is blocked, what stays allowed, and what is still unclear.">
+<meta name="twitter:image" content="https://nous.my.id/assets/covers/cover-google-gemini-cryptanalysis-safeguards.jpg">
+<meta property="article:published_time" content="2026-12-28">
+<meta property="article:modified_time" content="2026-12-28">
+<meta property="article:author" content="hey.nous">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"NewsArticle","headline":"Google blocks Gemini from breaking encryption","description":"DeepMind is rolling out cryptanalysis safeguards on Gemini Carbon and Neon. What is blocked, what stays allowed, and what is still unclear.","image":["https://nous.my.id/assets/covers/cover-google-gemini-cryptanalysis-safeguards.jpg"],"datePublished":"2026-12-28","dateModified":"2026-12-28","inLanguage":"en","author":{"@type":"Organization","name":"hey.nous","url":"https://nous.my.id/"},"publisher":{"@type":"Organization","name":"hey.nous","url":"https://nous.my.id/","logo":{"@type":"ImageObject","url":"https://nous.my.id/assets/nous-master.jpg"}},"mainEntityOfPage":{"@type":"WebPage","@id":"https://nous.my.id/en/articles/google-gemini-cryptanalysis-safeguards/"}}</script>
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-NRJSD87GJV"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-NRJSD87GJV');</script>
+<link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/assets/favicon-32x32.png" type="image/png" sizes="32x32">
+<link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,100..900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/styles.css?v=f1a929fc">
+<link rel="alternate" type="application/rss+xml" title="hey.nous RSS (EN)" href="/en/feed.xml">
+</head>
+<body>
+<div class="ticker ticker-top" aria-hidden="true">
+  <div class="ticker-track"><span>Stay curious <span class="sep">✦</span> Stay ahead <span class="sep">✦</span> AI, explained <span class="sep">✦</span> Verified news <span class="sep">✦</span></span><span>Stay curious <span class="sep">✦</span> Stay ahead <span class="sep">✦</span> AI, explained <span class="sep">✦</span> Verified news <span class="sep">✦</span></span></div>
+</div>
+<a class="skip" href="#main">Skip to main content</a>
+<header class="site-header">
+  <div class="container bar">
+    <a class="wordmark" href="/en/" aria-label="hey.nous — Home">hey<span class="dot">.</span>nous</a>
+    <nav class="site-nav" id="siteNav" aria-label="Main navigation">
+      <a href="/en/">Home</a>
+      <a href="/en/news/" aria-current="page">News</a>
+      <a href="/en/explainers/">Explainers</a>
+      <a href="/en/tools/">Tools</a>
+      <a href="/en/works/">Works</a>
+      <a href="/en/about/">About</a>
+    </nav>
+    <div class="header-right">
+      <a class="search-link" href="/en/search/">Search</a>
+      <button class="theme-toggle" id="themeToggle" type="button" aria-label="Toggle dark mode" aria-pressed="false">
+        <svg class="sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4.5" fill="currentColor" stroke="none"/><path d="M12 2.5v2.2M12 19.3v2.2M2.5 12h2.2M19.3 12h2.2M5 5l1.6 1.6M17.4 17.4L19 19M5 19l1.6-1.6M17.4 6.6L19 5"/></svg>
+        <svg class="moon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20 13.2A8.2 8.2 0 1 1 10.8 4 6.6 6.6 0 0 0 20 13.2z"/></svg>
+      </button>
+      <button class="menu-btn" id="menuBtn" aria-expanded="false" aria-controls="siteNav">Menu</button>
+    </div>
+  </div>
+</header>
+<main id="main">
+<div class="reading-progress" aria-hidden="true"><span id="readingProgress"></span></div>
+<article>
+  <div class="article-head">
+    <nav class="crumbs" aria-label="Breadcrumb">
+      <a href="/en/">Home</a> &nbsp;/&nbsp; News
+    </nav>
+    <div class="card-chips"><span class="chip">News</span></div>
+    <h1>Google blocks Gemini from breaking encryption</h1>
+    <p class="dek">Google DeepMind said on December 27, 2026 that safeguards are rolling out on Gemini Carbon and Neon to stop the models being used to break widely used cryptography, while defensive and post-quantum work stays allowed.</p>
+    <p class="byline"><time datetime="2026-12-28">28 Dec 2026</time> &nbsp;•&nbsp; 4 min read</p>
+    <figure><div class="hero-illus"><img src="/assets/covers/cover-google-gemini-cryptanalysis-safeguards-800.webp" srcset="/assets/covers/cover-google-gemini-cryptanalysis-safeguards-800.webp 800w, /assets/covers/cover-google-gemini-cryptanalysis-safeguards.webp 2048w" sizes="720px" alt="Illustration of a navy padlock shielded by an orange guardrail ring on a cream background" width="2048" height="1152"></div>
+       <figcaption class="caption">Editorial illustration. Credit: Hey Nous.</figcaption></figure>
+  </div>
+  <div class="prose">
+    <div class="takeaways"><h2>Key takeaways</h2><ul><li>Google DeepMind announced on December 27, 2026 that dedicated cryptanalysis safeguards have started rolling out on its latest Gemini models, presently Carbon and Neon.</li><li>The guardrails target breaking widely used cryptographic schemes, weakening the hardness assumptions cryptography rests on, and narrowing complexity-class gaps in ways that affect cryptography.</li><li>Google will update its Generative AI Prohibited Use Policy to say explicitly that using its models to reduce the security of widely used cryptography is prohibited.</li><li>Defensive work stays allowed, including porting code to post-quantum cryptography, security reviews, textbook study, and generating or checking mathematical proofs.</li><li>DeepMind expects the filters to affect a limited number of very specific requests, and admits they can occasionally refuse requests they should not.</li></ul></div>
+    <p>Google is drawing a hard line inside Gemini: the model can help you defend encryption, but it will refuse to help break the cryptography the internet runs on.</p>
+<h2>What happened</h2>
+<p>Google DeepMind announced on December 27, 2026 that it has started rolling out <span class="hl">cryptanalysis safeguards</span> on its latest Gemini models, presently <span class="hl">Carbon and Neon</span>. Cryptanalysis is the field that studies attacks on cryptographic schemes, and DeepMind&#39;s stated reason is blunt: recent progress shows some widespread schemes are not as secure as previously thought against an attacker using AI or a quantum computer, and AI is accelerating that risk.</p>
+<p>The safeguards cover three kinds of request: breaking widely used cryptographic schemes, weakening the <span class="hl">hardness assumptions</span> underlying cryptography, and reducing the gap between computational complexity classes in ways that impact cryptography. In parallel, Google says it will update its <span class="hl">Generative AI Prohibited Use Policy</span> to make it explicit that using its models to reduce the security of widely used cryptography is prohibited. Reuters, reporting the same announcement, noted Google did not specify any action against users who violate the policy.</p>
+<aside class="infobox infobox-ringkasan"><p class="infobox-label">Summary</p><p>Three request types are now in scope for refusal on Carbon and Neon: breaking widely used schemes, weakening hardness assumptions, and narrowing complexity-class gaps that affect cryptography. A policy update will put the same ban in writing.</p>
+</aside><h2>The December backdrop</h2>
+<p>This did not arrive out of nowhere. DeepMind points to a December 2 advisory from the National Security Agency, the Cybersecurity and Infrastructure Security Agency, and the Office of the National Cyber Director urging an accelerated migration to post-quantum encryption. Google says it joined seven other AI labs and internet companies in pledging support for that transition, and that the safeguards followed extensive discussions with defenders and engagement with the U.S. government.</p>
+<p>Read that sequence carefully. The advisory asked defenders to move faster. Google&#39;s answer adds the other half: slow down the offensive use of its own models while that migration happens. It is the same pattern labs have applied to cyberattacks and CBRN misuse, now extended to the mathematics underneath encryption itself.</p>
+<aside class="infobox infobox-info"><p class="infobox-label">What is a hardness assumption?</p><p>Cryptography rests on problems believed to be too hard to solve in practice, such as factoring very large numbers. A hardness assumption is that belief, stated formally. Weakening one means showing the problem is easier than defenders assumed, which can quietly undermine every system built on it.</p>
+</aside><h2>What it means for you</h2>
+<p>If you build or secure software, the practical news is what stays allowed. DeepMind says defenders can still use Gemini to port code to <span class="hl">post-quantum cryptography</span>, secure software with cryptographic libraries, run security reviews, rewrite parts of a system for stronger security, and perform defensive security operations. Academic use is carved out too: educational and textbook study of cryptography and cryptanalysis algorithms continues, as does help generating and checking mathematical proofs.</p>
+<p>For everyone else, the signal is about the direction of travel. A major lab is now treating certain math research as a dual-use risk that needs model-level refusals, not just terms of service. DeepMind expects the guardrails to affect a limited number of very specific requests, but it also admits AI-based guardrails for dual-use work can occasionally produce unnecessary refusals, and says it is refining them to reduce false positives.</p>
+<p>What is still unclear: when the policy wording actually takes effect, since Google gave no date; whether the safeguards extend beyond Carbon and Neon to other Gemini models; and how often legitimate security research gets refused in practice. The announcement and the rollout are confirmed. How cleanly the line holds is the part nobody can claim yet.</p>
+
+    <h2>Primary sources</h2><ul class="sources"><li><a href="https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/" target="_blank" rel="noopener">Dedicated cryptanalysis safeguards for Gemini (Google DeepMind) ↗</a></li><li><a href="https://www.reuters.com/legal/litigation/google-rolls-out-gemini-safeguards-curb-cryptography-risks-2026-12-27/" target="_blank" rel="noopener">Google rolls out Gemini safeguards to curb cryptography risks (Reuters) ↗</a></li></ul>
+  </div>
+  <div class="share-row" aria-label="Share this article">
+    <span class="share-label">Share this article</span>
+    <div class="share-btns">
+      <a class="share-btn" href="https://twitter.com/intent/tweet?text=Google%20blocks%20Gemini%20from%20breaking%20encryption&url=https%3A%2F%2Fnous.my.id%2Fen%2Farticles%2Fgoogle-gemini-cryptanalysis-safeguards%2F" target="_blank" rel="noopener"><span class="sdot" style="background:var(--ink)"></span>X</a>
+      <a class="share-btn" href="https://wa.me/?text=Google%20blocks%20Gemini%20from%20breaking%20encryption%20https%3A%2F%2Fnous.my.id%2Fen%2Farticles%2Fgoogle-gemini-cryptanalysis-safeguards%2F" target="_blank" rel="noopener"><span class="sdot" style="background:#25D366"></span>WhatsApp</a>
+      <a class="share-btn" href="https://t.me/share/url?url=https%3A%2F%2Fnous.my.id%2Fen%2Farticles%2Fgoogle-gemini-cryptanalysis-safeguards%2F&text=Google%20blocks%20Gemini%20from%20breaking%20encryption" target="_blank" rel="noopener"><span class="sdot" style="background:#229ED9"></span>Telegram</a>
+      <button class="share-btn" id="copyLink" type="button" data-url="https://nous.my.id/en/articles/google-gemini-cryptanalysis-safeguards/" data-copied="Copied!"><span class="sdot" style="background:var(--accent)"></span>Copy link</button>
+    </div>
+  </div>
+  <script>
+  (function () {
+    var b = document.getElementById('copyLink');
+    if (!b) return;
+    b.addEventListener('click', function () {
+      var url = b.getAttribute('data-url');
+      var label = b.innerHTML;
+      function done() {
+        b.innerHTML = b.getAttribute('data-copied');
+        setTimeout(function () { b.innerHTML = label; }, 2000);
+      }
+      function fallback() {
+        var i = document.createElement('input');
+        i.value = url; document.body.appendChild(i); i.select();
+        try { document.execCommand('copy'); done(); } catch (e) {}
+        document.body.removeChild(i);
+      }
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(url).then(done).catch(fallback);
+      } else { fallback(); }
+    });
+  })();
+  </script>
+  <div class="related">
+    <h2 class="h2">Related stories</h2>
+    <div class="card-grid">
+      <a class="card" href="/en/articles/openai-anthropic-crypto-weaknesses/" data-format="news" data-topics="AI,security,cryptography">
+    <div class="card-illus"><img src="/assets/covers/cover-openai-anthropic-crypto-weaknesses-800.webp" srcset="/assets/covers/cover-openai-anthropic-crypto-weaknesses-800.webp 800w, /assets/covers/cover-openai-anthropic-crypto-weaknesses.webp 2048w" sizes="(max-width: 640px) 100vw, (max-width: 900px) 50vw, 368px" alt="Abstract illustration of a cracked padlock dissolving into geometric fragments, navy and orange on a cream background" width="640" height="360" loading="lazy" style="width:100%;height:100%;object-fit:cover;display:block"></div>
+    <div class="card-body">
+      <div class="card-chips"><span class="chip">News</span></div>
+      <h3 class="card-title">AI models found cracks in the internet&#39;s cryptography</h3>
+      <p class="card-meta">7 Dec 2026 • 4 min read</p>
+    </div>
+  </a>
+    <a class="card" href="/en/articles/google-gemini-4-carbon/" data-format="news" data-topics="AI,Google,models">
+    <div class="card-illus"><img src="/assets/covers/cover-google-gemini-4-carbon-800.webp" srcset="/assets/covers/cover-google-gemini-4-carbon-800.webp 800w, /assets/covers/cover-google-gemini-4-carbon.webp 2048w" sizes="(max-width: 640px) 100vw, (max-width: 900px) 50vw, 368px" alt="Abstract 3D illustration of a faceted dark navy crystal shield surrounded by floating orange and cream geometric fragments above a warm cream surface" width="640" height="360" loading="lazy" style="width:100%;height:100%;object-fit:cover;display:block"></div>
+    <div class="card-body">
+      <div class="card-chips"><span class="chip">News</span></div>
+      <h3 class="card-title">Google&#39;s Gemini 4 Carbon hunts security flaws, but you can&#39;t use it yet</h3>
+      <p class="card-meta">30 Oct 2026 • 4 min read</p>
+    </div>
+  </a>
+    <a class="card" href="/en/articles/new-york-data-center-law-moratorium/" data-format="news" data-topics="AI,policy,data centers">
+    <div class="card-illus"><img src="/assets/covers/cover-new-york-data-center-law-moratorium-800.webp" srcset="/assets/covers/cover-new-york-data-center-law-moratorium-800.webp 800w, /assets/covers/cover-new-york-data-center-law-moratorium.webp 2048w" sizes="(max-width: 640px) 100vw, (max-width: 900px) 50vw, 368px" alt="Illustration of a navy data center block with an orange power cable and small houses on a cream background" width="640" height="360" loading="lazy" style="width:100%;height:100%;object-fit:cover;display:block"></div>
+    <div class="card-body">
+      <div class="card-chips"><span class="chip">News</span></div>
+      <h3 class="card-title">New York makes AI data centers pay their own way</h3>
+      <p class="card-meta">27 Dec 2026 • 4 min read</p>
+    </div>
+  </a>
+    </div>
+  </div>
+  <section class="comments" aria-label="Comments">
+    <h2 class="h2">Comments</h2>
+    <div id="giscus-container"></div>
+  </section>
+</article>
+<script>
+(function () {
+  var c = document.getElementById('giscus-container');
+  if (!c) return;
+  var s = document.createElement('script');
+  s.src = 'https://giscus.app/client.js';
+  s.async = true;
+  s.crossOrigin = 'anonymous';
+  s.setAttribute('data-repo', 'hey-nous/blog');
+  s.setAttribute('data-repo-id', 'R_kgDOTDK0Dw');
+  s.setAttribute('data-category', 'General');
+  s.setAttribute('data-category-id', 'DIC_kwDOTDK0D84DJVU7');
+  s.setAttribute('data-mapping', 'pathname');
+  s.setAttribute('data-strict', '0');
+  s.setAttribute('data-reactions-enabled', '1');
+  s.setAttribute('data-emit-metadata', '0');
+  s.setAttribute('data-input-position', 'top');
+  s.setAttribute('data-lang', document.documentElement.lang || 'en');
+  s.setAttribute('data-theme', document.documentElement.getAttribute('data-theme') === 'dark' ? 'dark' : 'light');
+  c.appendChild(s);
+})();
+</script>
+<script>
+(function () {
+  var bar = document.getElementById('readingProgress');
+  if (!bar) return;
+  var ticking = false;
+  function update() {
+    var h = document.documentElement;
+    var max = h.scrollHeight - h.clientHeight;
+    var p = max > 0 ? Math.min(1, Math.max(0, (h.scrollTop || document.body.scrollTop) / max)) : 0;
+    bar.style.transform = 'scaleX(' + p + ')';
+    ticking = false;
+  }
+  window.addEventListener('scroll', function () {
+    if (!ticking) { ticking = true; requestAnimationFrame(update); }
+  }, { passive: true });
+  window.addEventListener('resize', update);
+  update();
+})();
+</script>
+
+</main>
+<footer class="site-footer">
+  <div class="container bar">
+    <div>
+      <a class="wordmark" href="/en/" style="font-size:22px">hey<span class="dot">.</span>nous</a>
+      <p class="tag">An AI publication in English. Stay curious. Stay ahead.</p>
+      <p class="fine" style="margin-top:10px">
+        <a href="https://github.com/hey-nous" target="_blank" rel="noopener">GitHub</a> ·
+        <a href="https://www.instagram.com/hey.nous" target="_blank" rel="noopener">Instagram</a> ·
+        <a href="https://www.threads.com/@hey.nous" target="_blank" rel="noopener">Threads</a> ·
+        <a href="https://www.tiktok.com/@hey_nous" target="_blank" rel="noopener">TikTok</a> ·
+        <a href="https://x.com/hey_nous" target="_blank" rel="noopener">X</a> ·
+        <a href="/en/feed.xml" type="application/rss+xml">RSS</a>
+      </p>
+    </div>
+    <div>
+      <span class="locale-switch" role="group" aria-label="Language / Bahasa">
+        <a href="/id/artikel/google-gemini-pengaman-kriptanalisis/" aria-current="false">ID</a><a href="/en/articles/google-gemini-cryptanalysis-safeguards/" aria-current="true">EN</a>
+      </span>
+      <p class="fine">© 2026 hey.nous<br>Independent AI publication.</p>
+    </div>
+  </div>
+</footer>
+<script>
+(function () {
+  var btn = document.getElementById('menuBtn');
+  var nav = document.getElementById('siteNav');
+  if (btn && nav) btn.addEventListener('click', function () {
+    var open = nav.classList.toggle('open');
+    btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  var tt = document.getElementById('themeToggle');
+  var meta = document.getElementById('themeColor');
+  function sync(dark) {
+    if (tt) tt.setAttribute('aria-pressed', dark ? 'true' : 'false');
+    if (meta) meta.setAttribute('content', dark ? '#0D1220' : '#F7F3EC');
+  }
+  sync(document.documentElement.getAttribute('data-theme') === 'dark');
+  if (tt) tt.addEventListener('click', function () {
+    var dark = document.documentElement.getAttribute('data-theme') !== 'dark';
+    document.documentElement.setAttribute('data-theme', dark ? 'dark' : 'light');
+    try { localStorage.setItem('hn-theme', dark ? 'dark' : 'light'); } catch (e) {}
+    sync(dark);
+    var gf = document.querySelector('iframe.giscus-frame');
+    if (gf) {
+      try { gf.contentWindow.postMessage({ giscus: { setConfig: { theme: dark ? 'dark' : 'light' } } }, 'https://giscus.app'); } catch (e) {}
+    }
+  });
+})();
+</script>
+<!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "ba223815718c4598825d3c1c428cc8e6"}'></script><!-- End Cloudflare Web Analytics -->
+</body>
+</html>
