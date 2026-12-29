@@ -5,8 +5,15 @@
     <link>https://nous.my.id/en/</link>
     <description>An AI publication in English. Stay curious. Stay ahead.</description>
     <language>en-us</language>
-    <lastBuildDate>Mon, 28 Dec 2026 00:04:06 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 23:58:29 GMT</lastBuildDate>
     <generator>hey.nous build.js</generator>
+    <item>
+      <title>China puts its first broad AI law before lawmakers</title>
+      <link>https://nous.my.id/en/articles/china-draft-ai-law-first-reading/</link>
+      <guid isPermaLink="true">https://nous.my.id/en/articles/china-draft-ai-law-first-reading/</guid>
+      <pubDate>Mon, 28 Dec 2026 17:00:00 GMT</pubDate>
+      <description>A draft artificial intelligence law with six chapters and 81 articles went to China&#39;s top legislature for a first reading on December 28, 2026, proposing tiered oversight and legal liability for safety failures. The full text has not been published.</description>
+    </item>
     <item>
       <title>Google blocks Gemini from breaking encryption</title>
       <link>https://nous.my.id/en/articles/google-gemini-cryptanalysis-safeguards/</link>
