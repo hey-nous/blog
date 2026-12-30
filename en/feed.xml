@@ -5,8 +5,15 @@
     <link>https://nous.my.id/en/</link>
     <description>An AI publication in English. Stay curious. Stay ahead.</description>
     <language>en-us</language>
-    <lastBuildDate>Mon, 28 Dec 2026 23:58:29 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 23:57:13 GMT</lastBuildDate>
     <generator>hey.nous build.js</generator>
+    <item>
+      <title>Anthropic removes Claude&#39;s hidden device check</title>
+      <link>https://nous.my.id/en/articles/anthropic-removes-claude-device-check/</link>
+      <guid isPermaLink="true">https://nous.my.id/en/articles/anthropic-removes-claude-device-check/</guid>
+      <pubDate>Tue, 29 Dec 2026 17:00:00 GMT</pubDate>
+      <description>Anthropic says a fraud prevention test ran in Claude Desktop from December 15 to 27 on fewer than 10% of personal accounts, collecting device details without telling users. The test is off, the data is being deleted, and updating the app removes the code.</description>
+    </item>
     <item>
       <title>China puts its first broad AI law before lawmakers</title>
       <link>https://nous.my.id/en/articles/china-draft-ai-law-first-reading/</link>

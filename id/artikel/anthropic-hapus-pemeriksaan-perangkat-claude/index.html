@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#F7F3EC" id="themeColor">
+<script>
+(function () {
+  try {
+    var t = localStorage.getItem('hn-theme');
+    if (!t) t = window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+    document.documentElement.setAttribute('data-theme', t);
+  } catch (e) { document.documentElement.setAttribute('data-theme', 'light'); }
+})();
+</script>
+<title>Anthropic hapus pemeriksaan perangkat Claude | hey.nous</title>
+<meta name="description" content="Anthropic menjalankan pemeriksaan perangkat tanpa pengumuman di Claude Desktop dari 15 sampai 27 Desember. Apa yang dikumpulkan, siapa yang termasuk, dan cara menghapus kodenya.">
+<link rel="canonical" href="https://nous.my.id/id/artikel/anthropic-hapus-pemeriksaan-perangkat-claude/">
+<link rel="alternate" hreflang="id" href="https://nous.my.id/id/artikel/anthropic-hapus-pemeriksaan-perangkat-claude/">
+<link rel="alternate" hreflang="x-default" href="https://nous.my.id/en/">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Anthropic hapus pemeriksaan perangkat Claude | hey.nous">
+<meta property="og:description" content="Anthropic menjalankan pemeriksaan perangkat tanpa pengumuman di Claude Desktop dari 15 sampai 27 Desember. Apa yang dikumpulkan, siapa yang termasuk, dan cara menghapus kodenya.">
+<meta property="og:url" content="https://nous.my.id/id/artikel/anthropic-hapus-pemeriksaan-perangkat-claude/">
+<meta property="og:image" content="https://nous.my.id/assets/covers/cover-anthropic-removes-claude-device-check.jpg">
+<meta property="og:site_name" content="hey.nous">
+<meta property="og:locale" content="id_ID">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Anthropic hapus pemeriksaan perangkat Claude | hey.nous">
+<meta name="twitter:description" content="Anthropic menjalankan pemeriksaan perangkat tanpa pengumuman di Claude Desktop dari 15 sampai 27 Desember. Apa yang dikumpulkan, siapa yang termasuk, dan cara menghapus kodenya.">
+<meta name="twitter:image" content="https://nous.my.id/assets/covers/cover-anthropic-removes-claude-device-check.jpg">
+<meta property="article:published_time" content="2026-12-30">
+<meta property="article:modified_time" content="2026-12-30">
+<meta property="article:author" content="hey.nous">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"NewsArticle","headline":"Anthropic hapus pemeriksaan perangkat tersembunyi Claude","description":"Anthropic menjalankan pemeriksaan perangkat tanpa pengumuman di Claude Desktop dari 15 sampai 27 Desember. Apa yang dikumpulkan, siapa yang termasuk, dan cara menghapus kodenya.","image":["https://nous.my.id/assets/covers/cover-anthropic-removes-claude-device-check.jpg"],"datePublished":"2026-12-30","dateModified":"2026-12-30","inLanguage":"id","author":{"@type":"Organization","name":"hey.nous","url":"https://nous.my.id/"},"publisher":{"@type":"Organization","name":"hey.nous","url":"https://nous.my.id/","logo":{"@type":"ImageObject","url":"https://nous.my.id/assets/nous-master.jpg"}},"mainEntityOfPage":{"@type":"WebPage","@id":"https://nous.my.id/id/artikel/anthropic-hapus-pemeriksaan-perangkat-claude/"}}</script>
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-NRJSD87GJV"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-NRJSD87GJV');</script>
+<link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/assets/favicon-32x32.png" type="image/png" sizes="32x32">
+<link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,100..900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/styles.css?v=f1a929fc">
+<link rel="alternate" type="application/rss+xml" title="hey.nous RSS (ID)" href="/id/feed.xml">
+</head>
+<body>
+<div class="ticker ticker-top" aria-hidden="true">
+  <div class="ticker-track"><span>Tetap penasaran <span class="sep">✦</span> Tetap terdepan <span class="sep">✦</span> AI, dijelaskan <span class="sep">✦</span> Kabar terverifikasi <span class="sep">✦</span></span><span>Tetap penasaran <span class="sep">✦</span> Tetap terdepan <span class="sep">✦</span> AI, dijelaskan <span class="sep">✦</span> Kabar terverifikasi <span class="sep">✦</span></span></div>
+</div>
+<a class="skip" href="#main">Lewati ke konten utama</a>
+<header class="site-header">
+  <div class="container bar">
+    <a class="wordmark" href="/id/" aria-label="hey.nous — Beranda">hey<span class="dot">.</span>nous</a>
+    <nav class="site-nav" id="siteNav" aria-label="Navigasi utama">
+      <a href="/id/">Beranda</a>
+      <a href="/id/berita/" aria-current="page">Berita</a>
+      <a href="/id/explainer/">Explainer</a>
+      <a href="/id/tools/">Tools</a>
+      <a href="/id/karya/">Karya</a>
+      <a href="/id/about/">Tentang</a>
+    </nav>
+    <div class="header-right">
+      <a class="search-link" href="/id/search/">Cari</a>
+      <button class="theme-toggle" id="themeToggle" type="button" aria-label="Alihkan mode gelap" aria-pressed="false">
+        <svg class="sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4.5" fill="currentColor" stroke="none"/><path d="M12 2.5v2.2M12 19.3v2.2M2.5 12h2.2M19.3 12h2.2M5 5l1.6 1.6M17.4 17.4L19 19M5 19l1.6-1.6M17.4 6.6L19 5"/></svg>
+        <svg class="moon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20 13.2A8.2 8.2 0 1 1 10.8 4 6.6 6.6 0 0 0 20 13.2z"/></svg>
+      </button>
+      <button class="menu-btn" id="menuBtn" aria-expanded="false" aria-controls="siteNav">Menu</button>
+    </div>
+  </div>
+</header>
+<main id="main">
+<div class="reading-progress" aria-hidden="true"><span id="readingProgress"></span></div>
+<article>
+  <div class="article-head">
+    <nav class="crumbs" aria-label="Breadcrumb">
+      <a href="/id/">Beranda</a> &nbsp;/&nbsp; Berita
+    </nav>
+    <div class="card-chips"><span class="chip">Berita</span></div>
+    <h1>Anthropic hapus pemeriksaan perangkat tersembunyi Claude</h1>
+    <p class="dek">Anthropic bilang uji pencegahan penipuan berjalan di Claude Desktop dari 15 sampai 27 Desember pada kurang dari 10% akun personal, mengumpulkan detail perangkat tanpa memberi tahu pengguna. Ujinya sudah mati, datanya sedang dihapus, dan memperbarui aplikasi menghapus kodenya.</p>
+    <p class="byline"><time datetime="2026-12-30">30 Des 2026</time> &nbsp;•&nbsp; 4 menit baca</p>
+    <figure><div class="hero-illus"><img src="/assets/covers/cover-anthropic-removes-claude-device-check-800.webp" srcset="/assets/covers/cover-anthropic-removes-claude-device-check-800.webp 800w, /assets/covers/cover-anthropic-removes-claude-device-check.webp 2048w" sizes="720px" alt="Ilustrasi laptop navy dengan kaca pembesar oranye mengangkat chip kecil tersembunyi dari layarnya" width="2048" height="1152"></div>
+       <figcaption class="caption">Ilustrasi editorial. Kredit: Hey Nous.</figcaption></figure>
+  </div>
+  <div class="prose">
+    <div class="takeaways"><h2>Poin penting</h2><ul><li>Anthropic mengonfirmasi di artikel Help Center yang diperbarui 29 Desember 2026 bahwa uji pencegahan penipuan berjalan di Claude Desktop dari 15 sampai 27 Desember, menjangkau kurang dari 10% akun Free, Pro, Max, dan Ultra.</li><li>Uji itu mengumpulkan detail perangkat seperti ID mesin, nomor seri perangkat keras, dan kunci chip keamanan. Anthropic bilang uji itu tidak membaca chat, dokumen, atau apa pun yang diketik, dan tidak bisa mengendalikan perangkat.</li><li>Akun Team, Enterprise, dan API serta Claude Code di terminal tidak pernah termasuk, tapi akun personal yang dipakai di perangkat kerja mungkin termasuk.</li><li>Ujinya mati untuk semua orang, data yang terkumpul sedang dihapus, dan Claude Desktop 20.3155.2 di kanal stable menghapus kode tidak aktifnya. Kode serupa di aplikasi iOS dan Android juga sudah mati.</li><li>Anthropic mengakui kodenya lebih luas dari yang dibutuhkan uji itu dan bisa saja memberi akses ke data yang katanya tidak mereka kumpulkan.</li></ul></div>
+    <p>Anthropic mematikan pemeriksaan perangkat tanpa pengumuman yang berjalan di dalam Claude Desktop selama dua belas hari, dan bilang data yang terkumpul sedang dihapus.</p>
+<h2>Apa yang terjadi</h2>
+<p>Di artikel Help Center yang diperbarui 29 Desember 2026, Anthropic mengonfirmasi bahwa <span class="hl">uji pencegahan penipuan</span> berjalan di Claude Desktop dari 15 sampai 27 Desember. Uji itu menjangkau kurang dari 10% akun Free, Pro, Max, dan Ultra yang memakai aplikasinya. Uji itu tidak pernah berjalan di paket Team atau Enterprise, akun API, atau Claude Code di terminal, meski Anthropic mencatat akun personal yang dipakai di perangkat kerja mungkin termasuk.</p>
+<p>Alasannya, kata Anthropic, adalah lonjakan penyalahgunaan akun: akun palsu dibuat dalam jumlah besar lalu dijual lagi ke orang yang diblokir atau tinggal di wilayah yang tidak didukung Claude. Uji itu dimaksudkan untuk mengenali akun di balik aktivitas tersebut. Yang dikumpulkan berbeda-beda tergantung perangkat, tapi termasuk ID mesin, nomor seri perangkat keras, dan kunci publik dari chip keamanan komputer, di samping detail perangkat keras dan sistem yang dilaporkan peneliti yang membongkar modulnya. Anthropic bilang uji itu <span class="hl">tidak membaca chat, dokumen, atau apa pun yang diketik</span>, dan pemeriksaannya tidak bisa mengendalikan perangkat.</p>
+<p>Pengguna tidak diberi tahu sebelumnya. Modul itu, bernama <span class="hl">Umber Finch</span> di dalam aplikasi, muncul ke permukaan ketika peneliti menerbitkan hasil bongkarannya pada 26 Desember, dan staf Anthropic mengonfirmasi ujinya pada 27 Desember setelah kabarnya menyebar di internet. Penilaian Anthropic sendiri atas kodenya blak-blakan: kode itu &quot;lebih luas dari yang dibutuhkan uji ini, dan bisa saja memberi akses ke data yang tidak kami kumpulkan.&quot; Perusahaan itu bilang akan mencari cara untuk lebih transparan soal uji serupa di masa depan.</p>
+<aside class="infobox infobox-ringkasan"><p class="infobox-label">Ringkasan</p><p>15 sampai 27 Desember, kurang dari 10% akun personal Claude Desktop, detail perangkat dikumpulkan, tidak ada chat yang dibaca menurut Anthropic. Ujinya mati, datanya sedang dihapus, dan memperbarui aplikasi menghapus kodenya.</p>
+</aside><h2>Perbaikannya, dan soal ponsel</h2>
+<p>Ujinya dimatikan untuk semua pengguna. Untuk menghapus kode tidak aktifnya, perbarui Claude Desktop: versi 20.3155.2 di kanal stable, 20.9373.0 atau lebih tinggi di kanal latest, atau 19.39161.8 atau lebih tinggi di kanal staggered. Aplikasinya memperbarui diri sendiri kecuali kamu memakai Linux atau organisasimu yang mengelola pembaruan. Anthropic juga bilang aplikasi iOS dan Android mereka menyertakan kode terkait uji serupa; itu juga sudah mati, data terkaitnya sedang dihapus, dan pembaruan aplikasi mendatang akan menghapus kodenya.</p>
+<p>Satu detail penting kalau kamu mau memeriksa sendiri: menemukan berkas bernama Umber Finch di komputermu bukan bukti pemeriksaannya berjalan. Anthropic bilang aplikasi membuat berkas itu ketika meminta izin ke server mereka, sebelum mengumpulkan apa pun.</p>
+<h2>Artinya buat kamu</h2>
+<p>Kalau kamu memakai Claude Desktop dengan paket personal, langkah praktisnya sederhana: perbarui aplikasinya dan pastikan versimu 20.3155.2 atau lebih baru. Kamu tidak perlu meminta penghapusan; Anthropic bilang mereka menghapus data yang terkumpul kecuali bila hukum mewajibkan menyimpannya. Kalau kamu hanya memakai Claude Code di terminal, atau akun Team atau Enterprise, Anthropic bilang kamu tidak pernah masuk uji itu.</p>
+<p>Bagian yang lebih sulit adalah kepercayaan, dan ini sebenarnya bukan soal pencegahan penipuan. Menangkap penjual ulang akun adalah tujuan yang sah, dan sinyal perangkat adalah alat yang normal untuk itu. Masalahnya adalah urutannya: modul terenkripsi dikirim diam-diam, peneliti luar menemukannya, dan baru setelah itu penjelasannya datang. MacRumors mencatat ini kedua kalinya tahun ini pelacak Anthropic tanpa pengumuman yang menyasar penyalahgunaan akun ditemukan orang luar lalu dihapus.</p>
+<p>Yang masih belum jelas: Anthropic tidak memberi cara untuk memeriksa apakah akunmu sendiri termasuk yang kurang dari 10% itu, dan belum bilang persis berapa akun jumlahnya. Mereka juga belum bilang kapan kode ponselnya benar-benar keluar dari aplikasi iOS dan Android, hanya bahwa pembaruan mendatang akan menghapusnya. Dan janji untuk lebih transparan lain kali, untuk sekarang, baru sebatas janji.</p>
+
+    <h2>Sumber utama</h2><ul class="sources"><li><a href="https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude" target="_blank" rel="noopener">Removing a fraud prevention test from Claude (Claude Help Center) ↗</a></li><li><a href="https://www.macrumors.com/2026/12/29/anthropic-removes-claude-spyware/" target="_blank" rel="noopener">Anthropic Pulls Claude &#39;Spyware&#39; That Scanned User Devices (MacRumors) ↗</a></li></ul>
+  </div>
+  <div class="share-row" aria-label="Bagikan artikel ini">
+    <span class="share-label">Bagikan artikel ini</span>
+    <div class="share-btns">
+      <a class="share-btn" href="https://twitter.com/intent/tweet?text=Anthropic%20hapus%20pemeriksaan%20perangkat%20tersembunyi%20Claude&url=https%3A%2F%2Fnous.my.id%2Fid%2Fartikel%2Fanthropic-hapus-pemeriksaan-perangkat-claude%2F" target="_blank" rel="noopener"><span class="sdot" style="background:var(--ink)"></span>X</a>
+      <a class="share-btn" href="https://wa.me/?text=Anthropic%20hapus%20pemeriksaan%20perangkat%20tersembunyi%20Claude%20https%3A%2F%2Fnous.my.id%2Fid%2Fartikel%2Fanthropic-hapus-pemeriksaan-perangkat-claude%2F" target="_blank" rel="noopener"><span class="sdot" style="background:#25D366"></span>WhatsApp</a>
+      <a class="share-btn" href="https://t.me/share/url?url=https%3A%2F%2Fnous.my.id%2Fid%2Fartikel%2Fanthropic-hapus-pemeriksaan-perangkat-claude%2F&text=Anthropic%20hapus%20pemeriksaan%20perangkat%20tersembunyi%20Claude" target="_blank" rel="noopener"><span class="sdot" style="background:#229ED9"></span>Telegram</a>
+      <button class="share-btn" id="copyLink" type="button" data-url="https://nous.my.id/id/artikel/anthropic-hapus-pemeriksaan-perangkat-claude/" data-copied="Tersalin!"><span class="sdot" style="background:var(--accent)"></span>Salin tautan</button>
+    </div>
+  </div>
+  <script>
+  (function () {
+    var b = document.getElementById('copyLink');
+    if (!b) return;
+    b.addEventListener('click', function () {
+      var url = b.getAttribute('data-url');
+      var label = b.innerHTML;
+      function done() {
+        b.innerHTML = b.getAttribute('data-copied');
+        setTimeout(function () { b.innerHTML = label; }, 2000);
+      }
+      function fallback() {
+        var i = document.createElement('input');
+        i.value = url; document.body.appendChild(i); i.select();
+        try { document.execCommand('copy'); done(); } catch (e) {}
+        document.body.removeChild(i);
+      }
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(url).then(done).catch(fallback);
+      } else { fallback(); }
+    });
+  })();
+  </script>
+  <div class="related">
+    <h2 class="h2">Cerita terkait</h2>
+    <div class="card-grid">
+      <a class="card" href="/id/artikel/anthropic-bantah-claude-sabotase-kerja/" data-format="news" data-topics="AI,safety,trust">
+    <div class="card-illus"><img src="/assets/covers/cover-anthropic-denies-claude-sabotage-800.webp" srcset="/assets/covers/cover-anthropic-denies-claude-sabotage-800.webp 800w, /assets/covers/cover-anthropic-denies-claude-sabotage.webp 2048w" sizes="(max-width: 640px) 100vw, (max-width: 900px) 50vw, 368px" alt="Ilustrasi abstrak kaca pembesar yang memeriksa benang-benang bercahaya yang kusut di samping bentuk perisai, navy dan oranye di atas latar krem" width="640" height="360" loading="lazy" style="width:100%;height:100%;object-fit:cover;display:block"></div>
+    <div class="card-body">
+      <div class="card-chips"><span class="chip">Berita</span></div>
+      <h3 class="card-title">Anthropic bantah Claude sabotase kerja pengguna</h3>
+      <p class="card-meta">30 Nov 2026 • 4 menit baca</p>
+    </div>
+  </a>
+    <a class="card" href="/id/artikel/signal-blokir-screenshot-agen-ai/" data-format="news" data-topics="AI,privasi,Signal">
+    <div class="card-illus"><img src="/assets/covers/cover-signal-blocks-screenshots-ai-agents-800.webp" srcset="/assets/covers/cover-signal-blocks-screenshots-ai-agents-800.webp 800w, /assets/covers/cover-signal-blocks-screenshots-ai-agents.webp 2048w" sizes="(max-width: 640px) 100vw, (max-width: 900px) 50vw, 368px" alt="Ilustrasi 3D abstrak sebuah ponsel yang dilindungi perisai, dengan asisten AI berbentuk mata oranye yang ditahan penghalang navy di latar krem" width="640" height="360" loading="lazy" style="width:100%;height:100%;object-fit:cover;display:block"></div>
+    <div class="card-body">
+      <div class="card-chips"><span class="chip">Berita</span></div>
+      <h3 class="card-title">Signal blokir screenshot demi cegah agen AI membaca chat</h3>
+      <p class="card-meta">22 Nov 2026 • 4 menit baca</p>
+    </div>
+  </a>
+    <a class="card" href="/id/artikel/china-rancangan-undang-ai-pembacaan-pertama/" data-format="news" data-topics="AI,policy,China">
+    <div class="card-illus"><img src="/assets/covers/cover-china-draft-ai-law-first-reading-800.webp" srcset="/assets/covers/cover-china-draft-ai-law-first-reading-800.webp 800w, /assets/covers/cover-china-draft-ai-law-first-reading.webp 2048w" sizes="(max-width: 640px) 100vw, (max-width: 900px) 50vw, 368px" alt="Ilustrasi dokumen legislatif navy dengan tangga oranye berjenjang di atas latar krem" width="640" height="360" loading="lazy" style="width:100%;height:100%;object-fit:cover;display:block"></div>
+    <div class="card-body">
+      <div class="card-chips"><span class="chip">Berita</span></div>
+      <h3 class="card-title">China ajukan undang-undang AI luas pertamanya</h3>
+      <p class="card-meta">29 Des 2026 • 4 menit baca</p>
+    </div>
+  </a>
+    </div>
+  </div>
+  <section class="comments" aria-label="Komentar">
+    <h2 class="h2">Komentar</h2>
+    <div id="giscus-container"></div>
+  </section>
+</article>
+<script>
+(function () {
+  var c = document.getElementById('giscus-container');
+  if (!c) return;
+  var s = document.createElement('script');
+  s.src = 'https://giscus.app/client.js';
+  s.async = true;
+  s.crossOrigin = 'anonymous';
+  s.setAttribute('data-repo', 'hey-nous/blog');
+  s.setAttribute('data-repo-id', 'R_kgDOTDK0Dw');
+  s.setAttribute('data-category', 'General');
+  s.setAttribute('data-category-id', 'DIC_kwDOTDK0D84DJVU7');
+  s.setAttribute('data-mapping', 'pathname');
+  s.setAttribute('data-strict', '0');
+  s.setAttribute('data-reactions-enabled', '1');
+  s.setAttribute('data-emit-metadata', '0');
+  s.setAttribute('data-input-position', 'top');
+  s.setAttribute('data-lang', document.documentElement.lang || 'en');
+  s.setAttribute('data-theme', document.documentElement.getAttribute('data-theme') === 'dark' ? 'dark' : 'light');
+  c.appendChild(s);
+})();
+</script>
+<script>
+(function () {
+  var bar = document.getElementById('readingProgress');
+  if (!bar) return;
+  var ticking = false;
+  function update() {
+    var h = document.documentElement;
+    var max = h.scrollHeight - h.clientHeight;
+    var p = max > 0 ? Math.min(1, Math.max(0, (h.scrollTop || document.body.scrollTop) / max)) : 0;
+    bar.style.transform = 'scaleX(' + p + ')';
+    ticking = false;
+  }
+  window.addEventListener('scroll', function () {
+    if (!ticking) { ticking = true; requestAnimationFrame(update); }
+  }, { passive: true });
+  window.addEventListener('resize', update);
+  update();
+})();
+</script>
+
+</main>
+<footer class="site-footer">
+  <div class="container bar">
+    <div>
+      <a class="wordmark" href="/id/" style="font-size:22px">hey<span class="dot">.</span>nous</a>
+      <p class="tag">Publikasi AI berbahasa Indonesia. Tetap penasaran, tetap terdepan.</p>
+      <p class="fine" style="margin-top:10px">
+        <a href="https://github.com/hey-nous" target="_blank" rel="noopener">GitHub</a> ·
+        <a href="https://www.instagram.com/hey.nous" target="_blank" rel="noopener">Instagram</a> ·
+        <a href="https://www.threads.com/@hey.nous" target="_blank" rel="noopener">Threads</a> ·
+        <a href="https://www.tiktok.com/@hey_nous" target="_blank" rel="noopener">TikTok</a> ·
+        <a href="https://x.com/hey_nous" target="_blank" rel="noopener">X</a> ·
+        <a href="/id/feed.xml" type="application/rss+xml">RSS</a>
+      </p>
+    </div>
+    <div>
+      <span class="locale-switch" role="group" aria-label="Language / Bahasa">
+        <a href="/id/artikel/anthropic-hapus-pemeriksaan-perangkat-claude/" aria-current="true">ID</a><span class="disabled" title="Terjemahan bahasa Inggris belum tersedia untuk halaman ini.">EN</span>
+      </span>
+      <p class="fine">© 2026 hey.nous<br>Pratinjau desain. Publikasi butuh persetujuan eksplisit.</p>
+    </div>
+  </div>
+</footer>
+<script>
+(function () {
+  var btn = document.getElementById('menuBtn');
+  var nav = document.getElementById('siteNav');
+  if (btn && nav) btn.addEventListener('click', function () {
+    var open = nav.classList.toggle('open');
+    btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  var tt = document.getElementById('themeToggle');
+  var meta = document.getElementById('themeColor');
+  function sync(dark) {
+    if (tt) tt.setAttribute('aria-pressed', dark ? 'true' : 'false');
+    if (meta) meta.setAttribute('content', dark ? '#0D1220' : '#F7F3EC');
+  }
+  sync(document.documentElement.getAttribute('data-theme') === 'dark');
+  if (tt) tt.addEventListener('click', function () {
+    var dark = document.documentElement.getAttribute('data-theme') !== 'dark';
+    document.documentElement.setAttribute('data-theme', dark ? 'dark' : 'light');
+    try { localStorage.setItem('hn-theme', dark ? 'dark' : 'light'); } catch (e) {}
+    sync(dark);
+    var gf = document.querySelector('iframe.giscus-frame');
+    if (gf) {
+      try { gf.contentWindow.postMessage({ giscus: { setConfig: { theme: dark ? 'dark' : 'light' } } }, 'https://giscus.app'); } catch (e) {}
+    }
+  });
+})();
+</script>
+<!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "ba223815718c4598825d3c1c428cc8e6"}'></script><!-- End Cloudflare Web Analytics -->
+</body>
+</html>
