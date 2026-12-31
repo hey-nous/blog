@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#F7F3EC" id="themeColor">
+<script>
+(function () {
+  try {
+    var t = localStorage.getItem('hn-theme');
+    if (!t) t = window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+    document.documentElement.setAttribute('data-theme', t);
+  } catch (e) { document.documentElement.setAttribute('data-theme', 'light'); }
+})();
+</script>
+<title>Hacker stole Gemini 4 code from Google | hey.nous</title>
+<meta name="description" content="An attacker copied Gemini 4 Hydrogen and Carbon code from a Google testing environment on December 24 and 25. What Google confirmed, and what it has not said.">
+<link rel="canonical" href="https://nous.my.id/en/articles/google-gemini-4-code-stolen-christmas/">
+<link rel="alternate" hreflang="en" href="https://nous.my.id/en/articles/google-gemini-4-code-stolen-christmas/">
+<link rel="alternate" hreflang="id" href="https://nous.my.id/id/artikel/google-kode-gemini-4-dicuri-natal/">
+<link rel="alternate" hreflang="x-default" href="https://nous.my.id/en/">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Hacker stole Gemini 4 code from Google | hey.nous">
+<meta property="og:description" content="An attacker copied Gemini 4 Hydrogen and Carbon code from a Google testing environment on December 24 and 25. What Google confirmed, and what it has not said.">
+<meta property="og:url" content="https://nous.my.id/en/articles/google-gemini-4-code-stolen-christmas/">
+<meta property="og:image" content="https://nous.my.id/assets/covers/cover-google-gemini-4-code-stolen-christmas.jpg">
+<meta property="og:site_name" content="hey.nous">
+<meta property="og:locale" content="en_US">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Hacker stole Gemini 4 code from Google | hey.nous">
+<meta name="twitter:description" content="An attacker copied Gemini 4 Hydrogen and Carbon code from a Google testing environment on December 24 and 25. What Google confirmed, and what it has not said.">
+<meta name="twitter:image" content="https://nous.my.id/assets/covers/cover-google-gemini-4-code-stolen-christmas.jpg">
+<meta property="article:published_time" content="2026-12-31">
+<meta property="article:modified_time" content="2026-12-31">
+<meta property="article:author" content="hey.nous">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"NewsArticle","headline":"A hacker stole Gemini 4 code from Google over Christmas","description":"An attacker copied Gemini 4 Hydrogen and Carbon code from a Google testing environment on December 24 and 25. What Google confirmed, and what it has not said.","image":["https://nous.my.id/assets/covers/cover-google-gemini-4-code-stolen-christmas.jpg"],"datePublished":"2026-12-31","dateModified":"2026-12-31","inLanguage":"en","author":{"@type":"Organization","name":"hey.nous","url":"https://nous.my.id/"},"publisher":{"@type":"Organization","name":"hey.nous","url":"https://nous.my.id/","logo":{"@type":"ImageObject","url":"https://nous.my.id/assets/nous-master.jpg"}},"mainEntityOfPage":{"@type":"WebPage","@id":"https://nous.my.id/en/articles/google-gemini-4-code-stolen-christmas/"}}</script>
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-NRJSD87GJV"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-NRJSD87GJV');</script>
+<link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/assets/favicon-32x32.png" type="image/png" sizes="32x32">
+<link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,100..900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/styles.css?v=f1a929fc">
+<link rel="alternate" type="application/rss+xml" title="hey.nous RSS (EN)" href="/en/feed.xml">
+</head>
+<body>
+<div class="ticker ticker-top" aria-hidden="true">
+  <div class="ticker-track"><span>Stay curious <span class="sep">✦</span> Stay ahead <span class="sep">✦</span> AI, explained <span class="sep">✦</span> Verified news <span class="sep">✦</span></span><span>Stay curious <span class="sep">✦</span> Stay ahead <span class="sep">✦</span> AI, explained <span class="sep">✦</span> Verified news <span class="sep">✦</span></span></div>
+</div>
+<a class="skip" href="#main">Skip to main content</a>
+<header class="site-header">
+  <div class="container bar">
+    <a class="wordmark" href="/en/" aria-label="hey.nous — Home">hey<span class="dot">.</span>nous</a>
+    <nav class="site-nav" id="siteNav" aria-label="Main navigation">
+      <a href="/en/">Home</a>
+      <a href="/en/news/" aria-current="page">News</a>
+      <a href="/en/explainers/">Explainers</a>
+      <a href="/en/tools/">Tools</a>
+      <a href="/en/works/">Works</a>
+      <a href="/en/about/">About</a>
+    </nav>
+    <div class="header-right">
+      <a class="search-link" href="/en/search/">Search</a>
+      <button class="theme-toggle" id="themeToggle" type="button" aria-label="Toggle dark mode" aria-pressed="false">
+        <svg class="sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4.5" fill="currentColor" stroke="none"/><path d="M12 2.5v2.2M12 19.3v2.2M2.5 12h2.2M19.3 12h2.2M5 5l1.6 1.6M17.4 17.4L19 19M5 19l1.6-1.6M17.4 6.6L19 5"/></svg>
+        <svg class="moon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20 13.2A8.2 8.2 0 1 1 10.8 4 6.6 6.6 0 0 0 20 13.2z"/></svg>
+      </button>
+      <button class="menu-btn" id="menuBtn" aria-expanded="false" aria-controls="siteNav">Menu</button>
+    </div>
+  </div>
+</header>
+<main id="main">
+<div class="reading-progress" aria-hidden="true"><span id="readingProgress"></span></div>
+<article>
+  <div class="article-head">
+    <nav class="crumbs" aria-label="Breadcrumb">
+      <a href="/en/">Home</a> &nbsp;/&nbsp; News
+    </nav>
+    <div class="card-chips"><span class="chip">News</span></div>
+    <h1>A hacker stole Gemini 4 code from Google over Christmas</h1>
+    <p class="dek">Google says an attacker used a vulnerability involving an employee credential to copy code from Gemini 4 Hydrogen and Carbon on December 24 and 25. No user data was touched, Google says, but it has not said whether model weights were taken.</p>
+    <p class="byline"><time datetime="2026-12-31">31 Dec 2026</time> &nbsp;•&nbsp; 4 min read</p>
+    <figure><div class="hero-illus"><img src="/assets/covers/cover-google-gemini-4-code-stolen-christmas-800.webp" srcset="/assets/covers/cover-google-gemini-4-code-stolen-christmas-800.webp 800w, /assets/covers/cover-google-gemini-4-code-stolen-christmas.webp 2048w" sizes="720px" alt="Illustration of a navy vault door ajar with orange light spilling out and two glowing model orbs inside" width="2048" height="1152"></div>
+       <figcaption class="caption">Editorial illustration. Credit: Hey Nous.</figcaption></figure>
+  </div>
+  <div class="prose">
+    <div class="takeaways"><h2>Key takeaways</h2><ul><li>Google disclosed on December 29, 2026 that an attacker broke into a standalone cloud testing environment on December 24 and 25 and copied code from versions of Gemini 4 Hydrogen and Gemini 4 Carbon.</li><li>The attacker exploited a vulnerability involving an employee credential. Google says its security teams have blocked the access and it is working with law enforcement to identify the attacker.</li><li>Google says there are no signs of model tampering, insider involvement, or unauthorized access to customer, user, or training data, and no indication other models, including unreleased ones, were accessed.</li><li>Alphabet reported the incident to the US Securities and Exchange Commission as a material cybersecurity incident, according to Reuters and other reports of the filing.</li><li>Neither Google nor the filing says how much code was taken or whether it included model weights, which experts say is the detail that decides how serious the theft is.</li></ul></div>
+    <p>Google has confirmed that an attacker copied code from two of its newest Gemini models over Christmas, in what experts call the first disclosed theft of its kind from a major AI lab.</p>
+<h2>What happened</h2>
+<p>In a post published on December 29, 2026, Google said that on December 24 and 25 it experienced a <span class="hl">cyber intrusion</span> into a standalone cloud testing environment hosting Gemini models. The attacker, Google said, &quot;exploited a vulnerability involving an employee credential&quot; to obtain copies of code from versions of <span class="hl">Gemini 4 Hydrogen</span> and <span class="hl">Gemini 4 Carbon</span>, two models it describes as widely available.</p>
+<p>Google says its security teams blocked the attacker&#39;s access to the testing environment. It says there are <span class="hl">no signs of model tampering, insider involvement, or unauthorized access to customer, user, or training data</span>, and no indication the attacker reached its other models, including unreleased next-generation ones. Products and operations continue normally, and Google says it is working with law enforcement to identify the attacker.</p>
+<p>Alphabet, Google&#39;s parent, also reported the incident to the US Securities and Exchange Commission under the rules for material cybersecurity incidents, Reuters reported on December 30. That filing matters because companies do not file it for routine break-ins. It signals Alphabet judged the incident material, even though it gave no cost estimate.</p>
+<aside class="infobox infobox-ringkasan"><p class="infobox-label">Summary</p><p>December 24 and 25, a standalone testing environment, an employee credential vulnerability, and code copied from Gemini 4 Hydrogen and Carbon. Google says no user, customer, or training data was accessed, and the attacker is now locked out.</p>
+</aside><h2>Why the missing detail matters</h2>
+<p>The word Google keeps using is &quot;code&quot;, and it has not said more than that. Reuters quoted Juan Andres Guerrero-Saade of SentinelOne making the distinction plain: if the stolen material is the software that runs a trained model, the theft is not all that worrying. If it includes <span class="hl">model weights</span>, the trained numbers that define how a model behaves, it is a different level of concern altogether. With weights, an attacker could potentially run a full copy of a model, retrain it cheaply to remove its refusals, sell it, leak it, or study it for flaws.</p>
+<p>That is speculation about a possibility, not a finding. Google has not said weights were taken, and it has not said they were not. It also has not said how much code left, which versions were involved, when the intrusion was detected, or who the attacker is. Isaac Evans of Semgrep told Reuters this is the first publicly known theft of code from a leading AI company, and suggested Google may simply be better than rivals at detecting such a leak.</p>
+<p>The timing adds context without proving a link. Google&#39;s disclosure came two days after Mistral reported a security incident affecting its own testing environments, and Reuters said it could not determine whether the two were related. Google itself said it has seen a number of attempts to access, distill, or exfiltrate model code from Google and other AI companies, and pointed to its Secure AI Framework and anti-distillation measures as the counter.</p>
+<h2>What it means for you</h2>
+<p>If you use Gemini, Google&#39;s statement is reassuring on the point that touches you directly: no sign your data, chats, or account were accessed, and nothing about the models you use was tampered with. There is no password to change and no setting to check based on what Google has disclosed.</p>
+<p>The wider lesson is about where AI value now sits. A frontier model is expensive to train and, apparently, valuable enough to steal during a holiday week through one employee credential. For companies building on Gemini, the practical question is not panic, it is whether their own testing environments and credentials are separated from production the way Google says this one was.</p>
+<p>What is still unclear is almost everything that would size the damage: whether weights were included, how complete the copied code is, who did it, and whether the Mistral incident is connected. Until Google or investigators say more, the confirmed story is a real break-in with a carefully bounded disclosure, and the bound is exactly where the uncertainty lives.</p>
+
+    <h2>Primary sources</h2><ul class="sources"><li><a href="https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/" target="_blank" rel="noopener">Unauthorized exfiltration from a testing environment (Google) ↗</a></li><li><a href="https://www.reuters.com/business/what-we-know-about-hack-that-hit-googles-ai-models-2026-12-30/" target="_blank" rel="noopener">What we know about the hack that hit Google&#39;s AI models (Reuters) ↗</a></li></ul>
+  </div>
+  <div class="share-row" aria-label="Share this article">
+    <span class="share-label">Share this article</span>
+    <div class="share-btns">
+      <a class="share-btn" href="https://twitter.com/intent/tweet?text=A%20hacker%20stole%20Gemini%204%20code%20from%20Google%20over%20Christmas&url=https%3A%2F%2Fnous.my.id%2Fen%2Farticles%2Fgoogle-gemini-4-code-stolen-christmas%2F" target="_blank" rel="noopener"><span class="sdot" style="background:var(--ink)"></span>X</a>
+      <a class="share-btn" href="https://wa.me/?text=A%20hacker%20stole%20Gemini%204%20code%20from%20Google%20over%20Christmas%20https%3A%2F%2Fnous.my.id%2Fen%2Farticles%2Fgoogle-gemini-4-code-stolen-christmas%2F" target="_blank" rel="noopener"><span class="sdot" style="background:#25D366"></span>WhatsApp</a>
+      <a class="share-btn" href="https://t.me/share/url?url=https%3A%2F%2Fnous.my.id%2Fen%2Farticles%2Fgoogle-gemini-4-code-stolen-christmas%2F&text=A%20hacker%20stole%20Gemini%204%20code%20from%20Google%20over%20Christmas" target="_blank" rel="noopener"><span class="sdot" style="background:#229ED9"></span>Telegram</a>
+      <button class="share-btn" id="copyLink" type="button" data-url="https://nous.my.id/en/articles/google-gemini-4-code-stolen-christmas/" data-copied="Copied!"><span class="sdot" style="background:var(--accent)"></span>Copy link</button>
+    </div>
+  </div>
+  <script>
+  (function () {
+    var b = document.getElementById('copyLink');
+    if (!b) return;
+    b.addEventListener('click', function () {
+      var url = b.getAttribute('data-url');
+      var label = b.innerHTML;
+      function done() {
+        b.innerHTML = b.getAttribute('data-copied');
+        setTimeout(function () { b.innerHTML = label; }, 2000);
+      }
+      function fallback() {
+        var i = document.createElement('input');
+        i.value = url; document.body.appendChild(i); i.select();
+        try { document.execCommand('copy'); done(); } catch (e) {}
+        document.body.removeChild(i);
+      }
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(url).then(done).catch(fallback);
+      } else { fallback(); }
+    });
+  })();
+  </script>
+  <div class="related">
+    <h2 class="h2">Related stories</h2>
+    <div class="card-grid">
+      <a class="card" href="/en/articles/google-gemini-cryptanalysis-safeguards/" data-format="news" data-topics="AI,security,Google">
+    <div class="card-illus"><img src="/assets/covers/cover-google-gemini-cryptanalysis-safeguards-800.webp" srcset="/assets/covers/cover-google-gemini-cryptanalysis-safeguards-800.webp 800w, /assets/covers/cover-google-gemini-cryptanalysis-safeguards.webp 2048w" sizes="(max-width: 640px) 100vw, (max-width: 900px) 50vw, 368px" alt="Illustration of a navy padlock shielded by an orange guardrail ring on a cream background" width="640" height="360" loading="lazy" style="width:100%;height:100%;object-fit:cover;display:block"></div>
+    <div class="card-body">
+      <div class="card-chips"><span class="chip">News</span></div>
+      <h3 class="card-title">Google blocks Gemini from breaking encryption</h3>
+      <p class="card-meta">28 Dec 2026 • 4 min read</p>
+    </div>
+  </a>
+    <a class="card" href="/en/articles/google-gemini-helium/" data-format="news" data-topics="AI,models,Google">
+    <div class="card-illus"><img src="/assets/covers/cover-google-gemini-helium-800.webp" srcset="/assets/covers/cover-google-gemini-helium-800.webp 800w, /assets/covers/cover-google-gemini-helium.webp 2048w" sizes="(max-width: 640px) 100vw, (max-width: 900px) 50vw, 368px" alt="Illustration of a large orange sphere rising fast above smaller navy spheres linked by light trails" width="640" height="360" loading="lazy" style="width:100%;height:100%;object-fit:cover;display:block"></div>
+    <div class="card-body">
+      <div class="card-chips"><span class="chip">News</span></div>
+      <h3 class="card-title">Google&#39;s Gemini Helium replaces Hydrogen after a month</h3>
+      <p class="card-meta">20 Dec 2026 • 4 min read</p>
+    </div>
+  </a>
+    <a class="card" href="/en/articles/anthropic-removes-claude-device-check/" data-format="news" data-topics="AI,Anthropic,privacy">
+    <div class="card-illus"><img src="/assets/covers/cover-anthropic-removes-claude-device-check-800.webp" srcset="/assets/covers/cover-anthropic-removes-claude-device-check-800.webp 800w, /assets/covers/cover-anthropic-removes-claude-device-check.webp 2048w" sizes="(max-width: 640px) 100vw, (max-width: 900px) 50vw, 368px" alt="Illustration of a navy laptop with an orange magnifying glass lifting a small hidden chip out of its screen" width="640" height="360" loading="lazy" style="width:100%;height:100%;object-fit:cover;display:block"></div>
+    <div class="card-body">
+      <div class="card-chips"><span class="chip">News</span></div>
+      <h3 class="card-title">Anthropic removes Claude&#39;s hidden device check</h3>
+      <p class="card-meta">30 Dec 2026 • 4 min read</p>
+    </div>
+  </a>
+    </div>
+  </div>
+  <section class="comments" aria-label="Comments">
+    <h2 class="h2">Comments</h2>
+    <div id="giscus-container"></div>
+  </section>
+</article>
+<script>
+(function () {
+  var c = document.getElementById('giscus-container');
+  if (!c) return;
+  var s = document.createElement('script');
+  s.src = 'https://giscus.app/client.js';
+  s.async = true;
+  s.crossOrigin = 'anonymous';
+  s.setAttribute('data-repo', 'hey-nous/blog');
+  s.setAttribute('data-repo-id', 'R_kgDOTDK0Dw');
+  s.setAttribute('data-category', 'General');
+  s.setAttribute('data-category-id', 'DIC_kwDOTDK0D84DJVU7');
+  s.setAttribute('data-mapping', 'pathname');
+  s.setAttribute('data-strict', '0');
+  s.setAttribute('data-reactions-enabled', '1');
+  s.setAttribute('data-emit-metadata', '0');
+  s.setAttribute('data-input-position', 'top');
+  s.setAttribute('data-lang', document.documentElement.lang || 'en');
+  s.setAttribute('data-theme', document.documentElement.getAttribute('data-theme') === 'dark' ? 'dark' : 'light');
+  c.appendChild(s);
+})();
+</script>
+<script>
+(function () {
+  var bar = document.getElementById('readingProgress');
+  if (!bar) return;
+  var ticking = false;
+  function update() {
+    var h = document.documentElement;
+    var max = h.scrollHeight - h.clientHeight;
+    var p = max > 0 ? Math.min(1, Math.max(0, (h.scrollTop || document.body.scrollTop) / max)) : 0;
+    bar.style.transform = 'scaleX(' + p + ')';
+    ticking = false;
+  }
+  window.addEventListener('scroll', function () {
+    if (!ticking) { ticking = true; requestAnimationFrame(update); }
+  }, { passive: true });
+  window.addEventListener('resize', update);
+  update();
+})();
+</script>
+
+</main>
+<footer class="site-footer">
+  <div class="container bar">
+    <div>
+      <a class="wordmark" href="/en/" style="font-size:22px">hey<span class="dot">.</span>nous</a>
+      <p class="tag">An AI publication in English. Stay curious. Stay ahead.</p>
+      <p class="fine" style="margin-top:10px">
+        <a href="https://github.com/hey-nous" target="_blank" rel="noopener">GitHub</a> ·
+        <a href="https://www.instagram.com/hey.nous" target="_blank" rel="noopener">Instagram</a> ·
+        <a href="https://www.threads.com/@hey.nous" target="_blank" rel="noopener">Threads</a> ·
+        <a href="https://www.tiktok.com/@hey_nous" target="_blank" rel="noopener">TikTok</a> ·
+        <a href="https://x.com/hey_nous" target="_blank" rel="noopener">X</a> ·
+        <a href="/en/feed.xml" type="application/rss+xml">RSS</a>
+      </p>
+    </div>
+    <div>
+      <span class="locale-switch" role="group" aria-label="Language / Bahasa">
+        <a href="/id/artikel/google-kode-gemini-4-dicuri-natal/" aria-current="false">ID</a><a href="/en/articles/google-gemini-4-code-stolen-christmas/" aria-current="true">EN</a>
+      </span>
+      <p class="fine">© 2026 hey.nous<br>Independent AI publication.</p>
+    </div>
+  </div>
+</footer>
+<script>
+(function () {
+  var btn = document.getElementById('menuBtn');
+  var nav = document.getElementById('siteNav');
+  if (btn && nav) btn.addEventListener('click', function () {
+    var open = nav.classList.toggle('open');
+    btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  var tt = document.getElementById('themeToggle');
+  var meta = document.getElementById('themeColor');
+  function sync(dark) {
+    if (tt) tt.setAttribute('aria-pressed', dark ? 'true' : 'false');
+    if (meta) meta.setAttribute('content', dark ? '#0D1220' : '#F7F3EC');
+  }
+  sync(document.documentElement.getAttribute('data-theme') === 'dark');
+  if (tt) tt.addEventListener('click', function () {
+    var dark = document.documentElement.getAttribute('data-theme') !== 'dark';
+    document.documentElement.setAttribute('data-theme', dark ? 'dark' : 'light');
+    try { localStorage.setItem('hn-theme', dark ? 'dark' : 'light'); } catch (e) {}
+    sync(dark);
+    var gf = document.querySelector('iframe.giscus-frame');
+    if (gf) {
+      try { gf.contentWindow.postMessage({ giscus: { setConfig: { theme: dark ? 'dark' : 'light' } } }, 'https://giscus.app'); } catch (e) {}
+    }
+  });
+})();
+</script>
+<!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "ba223815718c4598825d3c1c428cc8e6"}'></script><!-- End Cloudflare Web Analytics -->
+</body>
+</html>

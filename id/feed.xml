@@ -5,8 +5,15 @@
     <link>https://nous.my.id/id/</link>
     <description>Publikasi AI berbahasa Indonesia. Tetap penasaran, tetap terdepan.</description>
     <language>id</language>
-    <lastBuildDate>Tue, 29 Dec 2026 23:57:13 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 23:57:20 GMT</lastBuildDate>
     <generator>hey.nous build.js</generator>
+    <item>
+      <title>Peretas mencuri kode Gemini 4 dari Google saat Natal</title>
+      <link>https://nous.my.id/id/artikel/google-kode-gemini-4-dicuri-natal/</link>
+      <guid isPermaLink="true">https://nous.my.id/id/artikel/google-kode-gemini-4-dicuri-natal/</guid>
+      <pubDate>Wed, 30 Dec 2026 17:00:00 GMT</pubDate>
+      <description>Google bilang penyerang memakai celah yang melibatkan kredensial karyawan untuk menyalin kode Gemini 4 Hydrogen dan Carbon pada 24 dan 25 Desember. Data pengguna tidak tersentuh, kata Google, tapi mereka belum bilang apakah bobot modelnya ikut diambil.</description>
+    </item>
     <item>
       <title>Anthropic hapus pemeriksaan perangkat tersembunyi Claude</title>
       <link>https://nous.my.id/id/artikel/anthropic-hapus-pemeriksaan-perangkat-claude/</link>

@@ -5,8 +5,15 @@
     <link>https://nous.my.id/en/</link>
     <description>An AI publication in English. Stay curious. Stay ahead.</description>
     <language>en-us</language>
-    <lastBuildDate>Tue, 29 Dec 2026 23:57:13 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 23:57:20 GMT</lastBuildDate>
     <generator>hey.nous build.js</generator>
+    <item>
+      <title>A hacker stole Gemini 4 code from Google over Christmas</title>
+      <link>https://nous.my.id/en/articles/google-gemini-4-code-stolen-christmas/</link>
+      <guid isPermaLink="true">https://nous.my.id/en/articles/google-gemini-4-code-stolen-christmas/</guid>
+      <pubDate>Wed, 30 Dec 2026 17:00:00 GMT</pubDate>
+      <description>Google says an attacker used a vulnerability involving an employee credential to copy code from Gemini 4 Hydrogen and Carbon on December 24 and 25. No user data was touched, Google says, but it has not said whether model weights were taken.</description>
+    </item>
     <item>
       <title>Anthropic removes Claude&#39;s hidden device check</title>
       <link>https://nous.my.id/en/articles/anthropic-removes-claude-device-check/</link>

@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#F7F3EC" id="themeColor">
+<script>
+(function () {
+  try {
+    var t = localStorage.getItem('hn-theme');
+    if (!t) t = window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+    document.documentElement.setAttribute('data-theme', t);
+  } catch (e) { document.documentElement.setAttribute('data-theme', 'light'); }
+})();
+</script>
+<title>Kode Gemini 4 dicuri dari Google | hey.nous</title>
+<meta name="description" content="Penyerang menyalin kode Gemini 4 Hydrogen dan Carbon dari lingkungan pengujian Google pada 24 dan 25 Desember. Yang dikonfirmasi Google, dan yang belum mereka katakan.">
+<link rel="canonical" href="https://nous.my.id/id/artikel/google-kode-gemini-4-dicuri-natal/">
+<link rel="alternate" hreflang="id" href="https://nous.my.id/id/artikel/google-kode-gemini-4-dicuri-natal/">
+<link rel="alternate" hreflang="x-default" href="https://nous.my.id/en/">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Kode Gemini 4 dicuri dari Google | hey.nous">
+<meta property="og:description" content="Penyerang menyalin kode Gemini 4 Hydrogen dan Carbon dari lingkungan pengujian Google pada 24 dan 25 Desember. Yang dikonfirmasi Google, dan yang belum mereka katakan.">
+<meta property="og:url" content="https://nous.my.id/id/artikel/google-kode-gemini-4-dicuri-natal/">
+<meta property="og:image" content="https://nous.my.id/assets/covers/cover-google-gemini-4-code-stolen-christmas.jpg">
+<meta property="og:site_name" content="hey.nous">
+<meta property="og:locale" content="id_ID">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Kode Gemini 4 dicuri dari Google | hey.nous">
+<meta name="twitter:description" content="Penyerang menyalin kode Gemini 4 Hydrogen dan Carbon dari lingkungan pengujian Google pada 24 dan 25 Desember. Yang dikonfirmasi Google, dan yang belum mereka katakan.">
+<meta name="twitter:image" content="https://nous.my.id/assets/covers/cover-google-gemini-4-code-stolen-christmas.jpg">
+<meta property="article:published_time" content="2026-12-31">
+<meta property="article:modified_time" content="2026-12-31">
+<meta property="article:author" content="hey.nous">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"NewsArticle","headline":"Peretas mencuri kode Gemini 4 dari Google saat Natal","description":"Penyerang menyalin kode Gemini 4 Hydrogen dan Carbon dari lingkungan pengujian Google pada 24 dan 25 Desember. Yang dikonfirmasi Google, dan yang belum mereka katakan.","image":["https://nous.my.id/assets/covers/cover-google-gemini-4-code-stolen-christmas.jpg"],"datePublished":"2026-12-31","dateModified":"2026-12-31","inLanguage":"id","author":{"@type":"Organization","name":"hey.nous","url":"https://nous.my.id/"},"publisher":{"@type":"Organization","name":"hey.nous","url":"https://nous.my.id/","logo":{"@type":"ImageObject","url":"https://nous.my.id/assets/nous-master.jpg"}},"mainEntityOfPage":{"@type":"WebPage","@id":"https://nous.my.id/id/artikel/google-kode-gemini-4-dicuri-natal/"}}</script>
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-NRJSD87GJV"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-NRJSD87GJV');</script>
+<link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/assets/favicon-32x32.png" type="image/png" sizes="32x32">
+<link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,100..900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/styles.css?v=f1a929fc">
+<link rel="alternate" type="application/rss+xml" title="hey.nous RSS (ID)" href="/id/feed.xml">
+</head>
+<body>
+<div class="ticker ticker-top" aria-hidden="true">
+  <div class="ticker-track"><span>Tetap penasaran <span class="sep">✦</span> Tetap terdepan <span class="sep">✦</span> AI, dijelaskan <span class="sep">✦</span> Kabar terverifikasi <span class="sep">✦</span></span><span>Tetap penasaran <span class="sep">✦</span> Tetap terdepan <span class="sep">✦</span> AI, dijelaskan <span class="sep">✦</span> Kabar terverifikasi <span class="sep">✦</span></span></div>
+</div>
+<a class="skip" href="#main">Lewati ke konten utama</a>
+<header class="site-header">
+  <div class="container bar">
+    <a class="wordmark" href="/id/" aria-label="hey.nous — Beranda">hey<span class="dot">.</span>nous</a>
+    <nav class="site-nav" id="siteNav" aria-label="Navigasi utama">
+      <a href="/id/">Beranda</a>
+      <a href="/id/berita/" aria-current="page">Berita</a>
+      <a href="/id/explainer/">Explainer</a>
+      <a href="/id/tools/">Tools</a>
+      <a href="/id/karya/">Karya</a>
+      <a href="/id/about/">Tentang</a>
+    </nav>
+    <div class="header-right">
+      <a class="search-link" href="/id/search/">Cari</a>
+      <button class="theme-toggle" id="themeToggle" type="button" aria-label="Alihkan mode gelap" aria-pressed="false">
+        <svg class="sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4.5" fill="currentColor" stroke="none"/><path d="M12 2.5v2.2M12 19.3v2.2M2.5 12h2.2M19.3 12h2.2M5 5l1.6 1.6M17.4 17.4L19 19M5 19l1.6-1.6M17.4 6.6L19 5"/></svg>
+        <svg class="moon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20 13.2A8.2 8.2 0 1 1 10.8 4 6.6 6.6 0 0 0 20 13.2z"/></svg>
+      </button>
+      <button class="menu-btn" id="menuBtn" aria-expanded="false" aria-controls="siteNav">Menu</button>
+    </div>
+  </div>
+</header>
+<main id="main">
+<div class="reading-progress" aria-hidden="true"><span id="readingProgress"></span></div>
+<article>
+  <div class="article-head">
+    <nav class="crumbs" aria-label="Breadcrumb">
+      <a href="/id/">Beranda</a> &nbsp;/&nbsp; Berita
+    </nav>
+    <div class="card-chips"><span class="chip">Berita</span></div>
+    <h1>Peretas mencuri kode Gemini 4 dari Google saat Natal</h1>
+    <p class="dek">Google bilang penyerang memakai celah yang melibatkan kredensial karyawan untuk menyalin kode Gemini 4 Hydrogen dan Carbon pada 24 dan 25 Desember. Data pengguna tidak tersentuh, kata Google, tapi mereka belum bilang apakah bobot modelnya ikut diambil.</p>
+    <p class="byline"><time datetime="2026-12-31">31 Des 2026</time> &nbsp;•&nbsp; 4 menit baca</p>
+    <figure><div class="hero-illus"><img src="/assets/covers/cover-google-gemini-4-code-stolen-christmas-800.webp" srcset="/assets/covers/cover-google-gemini-4-code-stolen-christmas-800.webp 800w, /assets/covers/cover-google-gemini-4-code-stolen-christmas.webp 2048w" sizes="720px" alt="Ilustrasi pintu brankas navy yang terbuka sedikit dengan cahaya oranye keluar dan dua bola model bercahaya di dalamnya" width="2048" height="1152"></div>
+       <figcaption class="caption">Ilustrasi editorial. Kredit: Hey Nous.</figcaption></figure>
+  </div>
+  <div class="prose">
+    <div class="takeaways"><h2>Poin penting</h2><ul><li>Google mengumumkan pada 29 Desember 2026 bahwa penyerang masuk ke lingkungan pengujian cloud terpisah pada 24 dan 25 Desember dan menyalin kode dari versi Gemini 4 Hydrogen dan Gemini 4 Carbon.</li><li>Penyerang memanfaatkan celah yang melibatkan kredensial karyawan. Google bilang tim keamanannya sudah memblokir akses itu dan mereka bekerja dengan penegak hukum untuk mengidentifikasi penyerangnya.</li><li>Google bilang tidak ada tanda model diutak-atik, keterlibatan orang dalam, atau akses tanpa izin ke data pelanggan, pengguna, atau pelatihan, dan tidak ada indikasi model lain, termasuk yang belum rilis, ikut diakses.</li><li>Alphabet melaporkan insiden itu ke Komisi Sekuritas dan Bursa AS sebagai insiden keamanan siber material, menurut Reuters dan laporan lain soal pengajuan tersebut.</li><li>Baik Google maupun pengajuan itu tidak bilang berapa banyak kode yang diambil atau apakah termasuk bobot model, detail yang menurut para ahli menentukan seberapa serius pencurian ini.</li></ul></div>
+    <p>Google mengonfirmasi penyerang menyalin kode dari dua model Gemini terbarunya saat Natal, dalam kejadian yang disebut para ahli sebagai pencurian pertama sejenisnya yang diumumkan dari lab AI besar.</p>
+<h2>Apa yang terjadi</h2>
+<p>Dalam unggahan yang diterbitkan 29 Desember 2026, Google bilang pada 24 dan 25 Desember mereka mengalami <span class="hl">serangan siber</span> ke lingkungan pengujian cloud terpisah yang menampung model Gemini. Penyerangnya, kata Google, &quot;memanfaatkan celah yang melibatkan kredensial karyawan&quot; untuk mendapatkan salinan kode dari versi <span class="hl">Gemini 4 Hydrogen</span> dan <span class="hl">Gemini 4 Carbon</span>, dua model yang mereka sebut tersedia luas.</p>
+<p>Google bilang tim keamanannya sudah memblokir akses penyerang ke lingkungan pengujian itu. Mereka bilang <span class="hl">tidak ada tanda model diutak-atik, keterlibatan orang dalam, atau akses tanpa izin ke data pelanggan, pengguna, atau pelatihan</span>, dan tidak ada indikasi penyerang mencapai model mereka yang lain, termasuk generasi berikutnya yang belum rilis. Produk dan operasional berjalan normal, dan Google bilang mereka bekerja dengan penegak hukum untuk mengidentifikasi penyerangnya.</p>
+<p>Alphabet, induk Google, juga melaporkan insiden itu ke Komisi Sekuritas dan Bursa AS di bawah aturan insiden keamanan siber material, lapor Reuters pada 30 Desember. Pengajuan itu penting karena perusahaan tidak mengajukannya untuk peretasan biasa. Itu menandakan Alphabet menilai insidennya material, meski mereka tidak memberi perkiraan biaya.</p>
+<aside class="infobox infobox-ringkasan"><p class="infobox-label">Ringkasan</p><p>24 dan 25 Desember, lingkungan pengujian terpisah, celah kredensial karyawan, dan kode yang disalin dari Gemini 4 Hydrogen dan Carbon. Google bilang data pengguna, pelanggan, atau pelatihan tidak diakses, dan penyerangnya kini sudah dikunci di luar.</p>
+</aside><h2>Kenapa detail yang hilang itu penting</h2>
+<p>Kata yang terus dipakai Google adalah &quot;kode&quot;, dan mereka tidak bilang lebih dari itu. Reuters mengutip Juan Andres Guerrero-Saade dari SentinelOne yang menjelaskan bedanya dengan gamblang: kalau yang dicuri adalah perangkat lunak yang menjalankan model terlatih, pencuriannya tidak terlalu mengkhawatirkan. Kalau termasuk <span class="hl">bobot model</span>, angka hasil pelatihan yang menentukan perilaku model, tingkat kekhawatirannya sama sekali berbeda. Dengan bobot, penyerang berpotensi menjalankan salinan penuh sebuah model, melatih ulangnya dengan murah untuk menghapus penolakannya, menjualnya, membocorkannya, atau mempelajarinya untuk mencari celah.</p>
+<p>Itu spekulasi soal kemungkinan, bukan temuan. Google tidak bilang bobotnya diambil, dan tidak bilang bobotnya tidak diambil. Mereka juga belum bilang berapa banyak kode yang keluar, versi mana yang terlibat, kapan serangannya terdeteksi, atau siapa penyerangnya. Isaac Evans dari Semgrep bilang ke Reuters ini pencurian kode pertama yang diketahui publik dari perusahaan AI terkemuka, dan menyarankan Google mungkin memang lebih baik dari pesaingnya dalam mendeteksi kebocoran semacam itu.</p>
+<p>Waktunya memberi konteks tanpa membuktikan kaitan. Pengumuman Google datang dua hari setelah Mistral melaporkan insiden keamanan yang memengaruhi lingkungan pengujiannya sendiri, dan Reuters bilang mereka tidak bisa menentukan apakah keduanya terkait. Google sendiri bilang mereka melihat sejumlah upaya mengakses, mendistilasi, atau mengeluarkan kode model dari Google dan perusahaan AI lain, dan menunjuk Secure AI Framework serta langkah anti-distilasi mereka sebagai lawannya.</p>
+<h2>Artinya buat kamu</h2>
+<p>Kalau kamu memakai Gemini, pernyataan Google menenangkan di titik yang langsung menyentuhmu: tidak ada tanda data, chat, atau akunmu diakses, dan tidak ada yang diutak-atik dari model yang kamu pakai. Tidak ada kata sandi yang perlu diganti dan tidak ada pengaturan yang perlu dicek berdasarkan yang diumumkan Google.</p>
+<p>Pelajaran yang lebih luas adalah soal di mana nilai AI kini berada. Model frontier mahal dilatih dan, tampaknya, cukup berharga untuk dicuri di minggu liburan lewat satu kredensial karyawan. Buat perusahaan yang membangun di atas Gemini, pertanyaan praktisnya bukan panik, melainkan apakah lingkungan pengujian dan kredensial mereka sendiri terpisah dari produksi seperti kata Google lingkungan ini terpisah.</p>
+<p>Yang masih belum jelas adalah hampir semua yang bisa mengukur kerusakannya: apakah bobot ikut termasuk, seberapa lengkap kode yang disalin, siapa pelakunya, dan apakah insiden Mistral terkait. Sampai Google atau penyidik bilang lebih banyak, cerita yang terkonfirmasi adalah peretasan nyata dengan pengumuman yang dibatasi hati-hati, dan batas itulah tempat ketidakpastiannya berada.</p>
+
+    <h2>Sumber utama</h2><ul class="sources"><li><a href="https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/" target="_blank" rel="noopener">Unauthorized exfiltration from a testing environment (Google) ↗</a></li><li><a href="https://www.reuters.com/business/what-we-know-about-hack-that-hit-googles-ai-models-2026-12-30/" target="_blank" rel="noopener">What we know about the hack that hit Google&#39;s AI models (Reuters) ↗</a></li></ul>
+  </div>
+  <div class="share-row" aria-label="Bagikan artikel ini">
+    <span class="share-label">Bagikan artikel ini</span>
+    <div class="share-btns">
+      <a class="share-btn" href="https://twitter.com/intent/tweet?text=Peretas%20mencuri%20kode%20Gemini%204%20dari%20Google%20saat%20Natal&url=https%3A%2F%2Fnous.my.id%2Fid%2Fartikel%2Fgoogle-kode-gemini-4-dicuri-natal%2F" target="_blank" rel="noopener"><span class="sdot" style="background:var(--ink)"></span>X</a>
+      <a class="share-btn" href="https://wa.me/?text=Peretas%20mencuri%20kode%20Gemini%204%20dari%20Google%20saat%20Natal%20https%3A%2F%2Fnous.my.id%2Fid%2Fartikel%2Fgoogle-kode-gemini-4-dicuri-natal%2F" target="_blank" rel="noopener"><span class="sdot" style="background:#25D366"></span>WhatsApp</a>
+      <a class="share-btn" href="https://t.me/share/url?url=https%3A%2F%2Fnous.my.id%2Fid%2Fartikel%2Fgoogle-kode-gemini-4-dicuri-natal%2F&text=Peretas%20mencuri%20kode%20Gemini%204%20dari%20Google%20saat%20Natal" target="_blank" rel="noopener"><span class="sdot" style="background:#229ED9"></span>Telegram</a>
+      <button class="share-btn" id="copyLink" type="button" data-url="https://nous.my.id/id/artikel/google-kode-gemini-4-dicuri-natal/" data-copied="Tersalin!"><span class="sdot" style="background:var(--accent)"></span>Salin tautan</button>
+    </div>
+  </div>
+  <script>
+  (function () {
+    var b = document.getElementById('copyLink');
+    if (!b) return;
+    b.addEventListener('click', function () {
+      var url = b.getAttribute('data-url');
+      var label = b.innerHTML;
+      function done() {
+        b.innerHTML = b.getAttribute('data-copied');
+        setTimeout(function () { b.innerHTML = label; }, 2000);
+      }
+      function fallback() {
+        var i = document.createElement('input');
+        i.value = url; document.body.appendChild(i); i.select();
+        try { document.execCommand('copy'); done(); } catch (e) {}
+        document.body.removeChild(i);
+      }
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(url).then(done).catch(fallback);
+      } else { fallback(); }
+    });
+  })();
+  </script>
+  <div class="related">
+    <h2 class="h2">Cerita terkait</h2>
+    <div class="card-grid">
+      <a class="card" href="/id/artikel/google-gemini-pengaman-kriptanalisis/" data-format="news" data-topics="AI,security,Google">
+    <div class="card-illus"><img src="/assets/covers/cover-google-gemini-cryptanalysis-safeguards-800.webp" srcset="/assets/covers/cover-google-gemini-cryptanalysis-safeguards-800.webp 800w, /assets/covers/cover-google-gemini-cryptanalysis-safeguards.webp 2048w" sizes="(max-width: 640px) 100vw, (max-width: 900px) 50vw, 368px" alt="Ilustrasi gembok navy yang dilindungi cincin pagar oranye di atas latar krem" width="640" height="360" loading="lazy" style="width:100%;height:100%;object-fit:cover;display:block"></div>
+    <div class="card-body">
+      <div class="card-chips"><span class="chip">Berita</span></div>
+      <h3 class="card-title">Google blokir Gemini dari membobol enkripsi</h3>
+      <p class="card-meta">28 Des 2026 • 4 menit baca</p>
+    </div>
+  </a>
+    <a class="card" href="/id/artikel/google-gemini-helium-model-cepat/" data-format="news" data-topics="AI,models,Google">
+    <div class="card-illus"><img src="/assets/covers/cover-google-gemini-helium-800.webp" srcset="/assets/covers/cover-google-gemini-helium-800.webp 800w, /assets/covers/cover-google-gemini-helium.webp 2048w" sizes="(max-width: 640px) 100vw, (max-width: 900px) 50vw, 368px" alt="Ilustrasi bola oranye besar naik cepat di atas bola-bola navy kecil yang terhubung jejak cahaya" width="640" height="360" loading="lazy" style="width:100%;height:100%;object-fit:cover;display:block"></div>
+    <div class="card-body">
+      <div class="card-chips"><span class="chip">Berita</span></div>
+      <h3 class="card-title">Gemini Helium Google menggantikan Hydrogen sebulan kemudian</h3>
+      <p class="card-meta">20 Des 2026 • 4 menit baca</p>
+    </div>
+  </a>
+    <a class="card" href="/id/artikel/anthropic-hapus-pemeriksaan-perangkat-claude/" data-format="news" data-topics="AI,Anthropic,privasi">
+    <div class="card-illus"><img src="/assets/covers/cover-anthropic-removes-claude-device-check-800.webp" srcset="/assets/covers/cover-anthropic-removes-claude-device-check-800.webp 800w, /assets/covers/cover-anthropic-removes-claude-device-check.webp 2048w" sizes="(max-width: 640px) 100vw, (max-width: 900px) 50vw, 368px" alt="Ilustrasi laptop navy dengan kaca pembesar oranye mengangkat chip kecil tersembunyi dari layarnya" width="640" height="360" loading="lazy" style="width:100%;height:100%;object-fit:cover;display:block"></div>
+    <div class="card-body">
+      <div class="card-chips"><span class="chip">Berita</span></div>
+      <h3 class="card-title">Anthropic hapus pemeriksaan perangkat tersembunyi Claude</h3>
+      <p class="card-meta">30 Des 2026 • 4 menit baca</p>
+    </div>
+  </a>
+    </div>
+  </div>
+  <section class="comments" aria-label="Komentar">
+    <h2 class="h2">Komentar</h2>
+    <div id="giscus-container"></div>
+  </section>
+</article>
+<script>
+(function () {
+  var c = document.getElementById('giscus-container');
+  if (!c) return;
+  var s = document.createElement('script');
+  s.src = 'https://giscus.app/client.js';
+  s.async = true;
+  s.crossOrigin = 'anonymous';
+  s.setAttribute('data-repo', 'hey-nous/blog');
+  s.setAttribute('data-repo-id', 'R_kgDOTDK0Dw');
+  s.setAttribute('data-category', 'General');
+  s.setAttribute('data-category-id', 'DIC_kwDOTDK0D84DJVU7');
+  s.setAttribute('data-mapping', 'pathname');
+  s.setAttribute('data-strict', '0');
+  s.setAttribute('data-reactions-enabled', '1');
+  s.setAttribute('data-emit-metadata', '0');
+  s.setAttribute('data-input-position', 'top');
+  s.setAttribute('data-lang', document.documentElement.lang || 'en');
+  s.setAttribute('data-theme', document.documentElement.getAttribute('data-theme') === 'dark' ? 'dark' : 'light');
+  c.appendChild(s);
+})();
+</script>
+<script>
+(function () {
+  var bar = document.getElementById('readingProgress');
+  if (!bar) return;
+  var ticking = false;
+  function update() {
+    var h = document.documentElement;
+    var max = h.scrollHeight - h.clientHeight;
+    var p = max > 0 ? Math.min(1, Math.max(0, (h.scrollTop || document.body.scrollTop) / max)) : 0;
+    bar.style.transform = 'scaleX(' + p + ')';
+    ticking = false;
+  }
+  window.addEventListener('scroll', function () {
+    if (!ticking) { ticking = true; requestAnimationFrame(update); }
+  }, { passive: true });
+  window.addEventListener('resize', update);
+  update();
+})();
+</script>
+
+</main>
+<footer class="site-footer">
+  <div class="container bar">
+    <div>
+      <a class="wordmark" href="/id/" style="font-size:22px">hey<span class="dot">.</span>nous</a>
+      <p class="tag">Publikasi AI berbahasa Indonesia. Tetap penasaran, tetap terdepan.</p>
+      <p class="fine" style="margin-top:10px">
+        <a href="https://github.com/hey-nous" target="_blank" rel="noopener">GitHub</a> ·
+        <a href="https://www.instagram.com/hey.nous" target="_blank" rel="noopener">Instagram</a> ·
+        <a href="https://www.threads.com/@hey.nous" target="_blank" rel="noopener">Threads</a> ·
+        <a href="https://www.tiktok.com/@hey_nous" target="_blank" rel="noopener">TikTok</a> ·
+        <a href="https://x.com/hey_nous" target="_blank" rel="noopener">X</a> ·
+        <a href="/id/feed.xml" type="application/rss+xml">RSS</a>
+      </p>
+    </div>
+    <div>
+      <span class="locale-switch" role="group" aria-label="Language / Bahasa">
+        <a href="/id/artikel/google-kode-gemini-4-dicuri-natal/" aria-current="true">ID</a><span class="disabled" title="Terjemahan bahasa Inggris belum tersedia untuk halaman ini.">EN</span>
+      </span>
+      <p class="fine">© 2026 hey.nous<br>Pratinjau desain. Publikasi butuh persetujuan eksplisit.</p>
+    </div>
+  </div>
+</footer>
+<script>
+(function () {
+  var btn = document.getElementById('menuBtn');
+  var nav = document.getElementById('siteNav');
+  if (btn && nav) btn.addEventListener('click', function () {
+    var open = nav.classList.toggle('open');
+    btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  var tt = document.getElementById('themeToggle');
+  var meta = document.getElementById('themeColor');
+  function sync(dark) {
+    if (tt) tt.setAttribute('aria-pressed', dark ? 'true' : 'false');
+    if (meta) meta.setAttribute('content', dark ? '#0D1220' : '#F7F3EC');
+  }
+  sync(document.documentElement.getAttribute('data-theme') === 'dark');
+  if (tt) tt.addEventListener('click', function () {
+    var dark = document.documentElement.getAttribute('data-theme') !== 'dark';
+    document.documentElement.setAttribute('data-theme', dark ? 'dark' : 'light');
+    try { localStorage.setItem('hn-theme', dark ? 'dark' : 'light'); } catch (e) {}
+    sync(dark);
+    var gf = document.querySelector('iframe.giscus-frame');
+    if (gf) {
+      try { gf.contentWindow.postMessage({ giscus: { setConfig: { theme: dark ? 'dark' : 'light' } } }, 'https://giscus.app'); } catch (e) {}
+    }
+  });
+})();
+</script>
+<!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "ba223815718c4598825d3c1c428cc8e6"}'></script><!-- End Cloudflare Web Analytics -->
+</body>
+</html>
