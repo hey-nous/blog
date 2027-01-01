@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#F7F3EC" id="themeColor">
+<script>
+(function () {
+  try {
+    var t = localStorage.getItem('hn-theme');
+    if (!t) t = window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+    document.documentElement.setAttribute('data-theme', t);
+  } catch (e) { document.documentElement.setAttribute('data-theme', 'light'); }
+})();
+</script>
+<title>Qwen-Image-3.5: 100 edits, no drift | hey.nous</title>
+<meta name="description" content="Alibaba&#39;s Qwen-Image-3.5 promises pixel-level consistency through 100+ image edits, 10 reference images, and native transparency. What launched and what it costs.">
+<link rel="canonical" href="https://nous.my.id/en/articles/qwen-image-3-5/">
+<link rel="alternate" hreflang="en" href="https://nous.my.id/en/articles/qwen-image-3-5/">
+<link rel="alternate" hreflang="id" href="https://nous.my.id/id/artikel/qwen-image-3-5-edit-100-kali/">
+<link rel="alternate" hreflang="x-default" href="https://nous.my.id/en/">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Qwen-Image-3.5: 100 edits, no drift | hey.nous">
+<meta property="og:description" content="Alibaba&#39;s Qwen-Image-3.5 promises pixel-level consistency through 100+ image edits, 10 reference images, and native transparency. What launched and what it costs.">
+<meta property="og:url" content="https://nous.my.id/en/articles/qwen-image-3-5/">
+<meta property="og:image" content="https://nous.my.id/assets/covers/cover-qwen-image-3-5.jpg">
+<meta property="og:site_name" content="hey.nous">
+<meta property="og:locale" content="en_US">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Qwen-Image-3.5: 100 edits, no drift | hey.nous">
+<meta name="twitter:description" content="Alibaba&#39;s Qwen-Image-3.5 promises pixel-level consistency through 100+ image edits, 10 reference images, and native transparency. What launched and what it costs.">
+<meta name="twitter:image" content="https://nous.my.id/assets/covers/cover-qwen-image-3-5.jpg">
+<meta property="article:published_time" content="2027-01-01">
+<meta property="article:modified_time" content="2027-01-01">
+<meta property="article:author" content="hey.nous">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"NewsArticle","headline":"Qwen-Image-3.5 edits the same picture 100 times","description":"Alibaba&#39;s Qwen-Image-3.5 promises pixel-level consistency through 100+ image edits, 10 reference images, and native transparency. What launched and what it costs.","image":["https://nous.my.id/assets/covers/cover-qwen-image-3-5.jpg"],"datePublished":"2027-01-01","dateModified":"2027-01-01","inLanguage":"en","author":{"@type":"Organization","name":"hey.nous","url":"https://nous.my.id/"},"publisher":{"@type":"Organization","name":"hey.nous","url":"https://nous.my.id/","logo":{"@type":"ImageObject","url":"https://nous.my.id/assets/nous-master.jpg"}},"mainEntityOfPage":{"@type":"WebPage","@id":"https://nous.my.id/en/articles/qwen-image-3-5/"}}</script>
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-NRJSD87GJV"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-NRJSD87GJV');</script>
+<link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/assets/favicon-32x32.png" type="image/png" sizes="32x32">
+<link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,100..900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/styles.css?v=f1a929fc">
+<link rel="alternate" type="application/rss+xml" title="hey.nous RSS (EN)" href="/en/feed.xml">
+</head>
+<body>
+<div class="ticker ticker-top" aria-hidden="true">
+  <div class="ticker-track"><span>Stay curious <span class="sep">✦</span> Stay ahead <span class="sep">✦</span> AI, explained <span class="sep">✦</span> Verified news <span class="sep">✦</span></span><span>Stay curious <span class="sep">✦</span> Stay ahead <span class="sep">✦</span> AI, explained <span class="sep">✦</span> Verified news <span class="sep">✦</span></span></div>
+</div>
+<a class="skip" href="#main">Skip to main content</a>
+<header class="site-header">
+  <div class="container bar">
+    <a class="wordmark" href="/en/" aria-label="hey.nous — Home">hey<span class="dot">.</span>nous</a>
+    <nav class="site-nav" id="siteNav" aria-label="Main navigation">
+      <a href="/en/">Home</a>
+      <a href="/en/news/" aria-current="page">News</a>
+      <a href="/en/explainers/">Explainers</a>
+      <a href="/en/tools/">Tools</a>
+      <a href="/en/works/">Works</a>
+      <a href="/en/about/">About</a>
+    </nav>
+    <div class="header-right">
+      <a class="search-link" href="/en/search/">Search</a>
+      <button class="theme-toggle" id="themeToggle" type="button" aria-label="Toggle dark mode" aria-pressed="false">
+        <svg class="sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4.5" fill="currentColor" stroke="none"/><path d="M12 2.5v2.2M12 19.3v2.2M2.5 12h2.2M19.3 12h2.2M5 5l1.6 1.6M17.4 17.4L19 19M5 19l1.6-1.6M17.4 6.6L19 5"/></svg>
+        <svg class="moon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20 13.2A8.2 8.2 0 1 1 10.8 4 6.6 6.6 0 0 0 20 13.2z"/></svg>
+      </button>
+      <button class="menu-btn" id="menuBtn" aria-expanded="false" aria-controls="siteNav">Menu</button>
+    </div>
+  </div>
+</header>
+<main id="main">
+<div class="reading-progress" aria-hidden="true"><span id="readingProgress"></span></div>
+<article>
+  <div class="article-head">
+    <nav class="crumbs" aria-label="Breadcrumb">
+      <a href="/en/">Home</a> &nbsp;/&nbsp; News
+    </nav>
+    <div class="card-chips"><span class="chip">News</span></div>
+    <h1>Qwen-Image-3.5 edits the same picture 100 times</h1>
+    <p class="dek">Alibaba&#39;s new image model promises to change only what you ask for, through more than 100 rounds of edits, with up to 10 reference images and native transparency.</p>
+    <p class="byline"><time datetime="2027-01-01">1 Jan 2027</time> &nbsp;•&nbsp; 4 min read</p>
+    <figure><div class="hero-illus"><img src="/assets/covers/cover-qwen-image-3-5-800.webp" srcset="/assets/covers/cover-qwen-image-3-5-800.webp 800w, /assets/covers/cover-qwen-image-3-5.webp 2048w" sizes="720px" alt="Soft 3D editorial illustration of one framed picture being edited in small steps while the rest stays unchanged" width="2048" height="1152"></div>
+       <figcaption class="caption">Editorial illustration. Credit: Hey Nous.</figcaption></figure>
+  </div>
+  <div class="prose">
+    <div class="takeaways"><h2>Key takeaways</h2><ul><li>Alibaba introduced Qwen-Image-3.5 on December 30, 2026, one model for text-to-image, image-to-image, and multi-turn editing.</li><li>Qwen says it confines each change to the requested area and preserves pixel-level consistency elsewhere for more than 100 rounds.</li><li>It accepts up to 10 reference images in one request, outputs native RGBA transparency, and renders text in dozens of languages.</li><li>It is hosted on Alibaba Cloud Model Studio and QwenCloud, with no open weights announced; international pricing starts at $0.012 per 1K output image.</li></ul></div>
+    <p>Alibaba&#39;s Qwen-Image-3.5 is built for the edit after the edit, promising that the parts of a picture you did not touch stay exactly as they were.</p>
+<h2>What happened</h2>
+<p>Alibaba ATH introduced <span class="hl">Qwen-Image-3.5</span> on December 30, 2026, in a launch post titled &quot;From Generation to the 100th Edit&quot;. One model handles text-to-image generation, image-to-image generation, and <span class="hl">multi-turn editing</span>. Qwen says it generates faster than its predecessor, follows instructions more closely, and better preserves the parts of an image you want to keep.</p>
+<p>The headline claim is <span class="hl">consistent editing</span>. Qwen notes that in the past, three to five edits could be enough for a face to change or lettering to blur. The new model is said to confine changes to the requested area, preserving pixel-level consistency elsewhere for more than a hundred rounds. Its demos lean into that: a handwritten letter built one character at a time, a calendar turning through every day of 2026 in a fixed composition, and the Mona Lisa through 500 wardrobe changes while her smile and folded hands stay put.</p>
+<p>Three other capabilities round out the release. A single request accepts up to <span class="hl">10 reference images</span>, so a person, wardrobe, accessories, and setting can each come from a separate source. The model outputs RGBA images directly, so transparent assets drop into a poster, slide deck, or game engine without a separate background-removal step. And it renders text in dozens of languages, including Chinese, English, Japanese, Korean, Spanish, Portuguese, German, French, Arabic, and Hindi, with agent mode able to search the web for scene context.</p>
+<aside class="infobox infobox-ringkasan"><p class="infobox-label">Summary</p><p>Qwen-Image-3.5 is one hosted model for generating and repeatedly editing images. The pitch is stability: change one detail many times without the rest of the picture drifting.</p>
+</aside><h2>Why consistency is the hard part</h2>
+<p>Generating a good first image is now the easy half of image AI. Commercial work is revision: swap the coat, move the logo, localize the headline, keep everything else. Each regeneration that quietly redraws the whole frame forces you to re-check faces, hands, and text you already approved. A model that truly edits in place turns that loop into something closer to working in layers, even without a layer file.</p>
+<p>That is also why the demos matter more than a benchmark table here. Long edit chains are exactly where drift shows up, and Qwen chose to show chains of 42 to 500 edits rather than single hero images.</p>
+<h2>What it means for you</h2>
+<p>If you make product photos, ads, storyboards, or social visuals, this is a practical tool to test, not just a demo. It is live on Alibaba Cloud Model Studio and QwenCloud under the model ID qwen-image-3-5. International pricing reported at launch is $0.008 per input image, $0.012 per 1K output image, and $0.024 per 2K output image, so a long revision chain is cheap enough to run and compare against your current workflow.</p>
+<p>Two cautions. First, this is a hosted, closed model: no open weights were announced, so your images go through Alibaba&#39;s cloud. Second, the 100-round figure is Qwen&#39;s own claim from its own sequences. Alibaba published no independent benchmark table with the release, so treat consistency as something to verify on your own hardest image, ideally one with a face and small text, before you rebuild a pipeline around it.</p>
+<p>What is still unclear: how the model holds up on photorealistic faces over long chains outside vendor demos, and whether open weights follow later, as they have for some earlier Qwen releases. Neither was addressed at launch.</p>
+
+    <h2>Primary sources</h2><ul class="sources"><li><a href="https://qwen.ai/blog?id=qwen-image-3.5" target="_blank" rel="noopener">Qwen-Image-3.5: From Generation to the 100th Edit (Qwen Team) ↗</a></li><li><a href="https://themodelatlas.com/blog/qwen-image-3-5-explained/" target="_blank" rel="noopener">Qwen-Image-3.5 explained: 100-round image editing (The Model Atlas) ↗</a></li></ul>
+  </div>
+  <div class="share-row" aria-label="Share this article">
+    <span class="share-label">Share this article</span>
+    <div class="share-btns">
+      <a class="share-btn" href="https://twitter.com/intent/tweet?text=Qwen-Image-3.5%20edits%20the%20same%20picture%20100%20times&url=https%3A%2F%2Fnous.my.id%2Fen%2Farticles%2Fqwen-image-3-5%2F" target="_blank" rel="noopener"><span class="sdot" style="background:var(--ink)"></span>X</a>
+      <a class="share-btn" href="https://wa.me/?text=Qwen-Image-3.5%20edits%20the%20same%20picture%20100%20times%20https%3A%2F%2Fnous.my.id%2Fen%2Farticles%2Fqwen-image-3-5%2F" target="_blank" rel="noopener"><span class="sdot" style="background:#25D366"></span>WhatsApp</a>
+      <a class="share-btn" href="https://t.me/share/url?url=https%3A%2F%2Fnous.my.id%2Fen%2Farticles%2Fqwen-image-3-5%2F&text=Qwen-Image-3.5%20edits%20the%20same%20picture%20100%20times" target="_blank" rel="noopener"><span class="sdot" style="background:#229ED9"></span>Telegram</a>
+      <button class="share-btn" id="copyLink" type="button" data-url="https://nous.my.id/en/articles/qwen-image-3-5/" data-copied="Copied!"><span class="sdot" style="background:var(--accent)"></span>Copy link</button>
+    </div>
+  </div>
+  <script>
+  (function () {
+    var b = document.getElementById('copyLink');
+    if (!b) return;
+    b.addEventListener('click', function () {
+      var url = b.getAttribute('data-url');
+      var label = b.innerHTML;
+      function done() {
+        b.innerHTML = b.getAttribute('data-copied');
+        setTimeout(function () { b.innerHTML = label; }, 2000);
+      }
+      function fallback() {
+        var i = document.createElement('input');
+        i.value = url; document.body.appendChild(i); i.select();
+        try { document.execCommand('copy'); done(); } catch (e) {}
+        document.body.removeChild(i);
+      }
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(url).then(done).catch(fallback);
+      } else { fallback(); }
+    });
+  })();
+  </script>
+  <div class="related">
+    <h2 class="h2">Related stories</h2>
+    <div class="card-grid">
+      <a class="card" href="/en/articles/google-nano-banana-3/" data-format="news" data-topics="AI,image generation,Google">
+    <div class="card-illus"><img src="/assets/covers/cover-google-nano-banana-3-800.webp" srcset="/assets/covers/cover-google-nano-banana-3-800.webp 800w, /assets/covers/cover-google-nano-banana-3.webp 2048w" sizes="(max-width: 640px) 100vw, (max-width: 900px) 50vw, 368px" alt="Abstract soft-3D editorial illustration of a flat picture peeling into separate floating layers of background, object, and text on a cream background" width="640" height="360" loading="lazy" style="width:100%;height:100%;object-fit:cover;display:block"></div>
+    <div class="card-body">
+      <div class="card-chips"><span class="chip">News</span></div>
+      <h3 class="card-title">Nano Banana 3 turns image generation into editing</h3>
+      <p class="card-meta">10 Dec 2026 • 4 min read</p>
+    </div>
+  </a>
+    <a class="card" href="/en/articles/google-flow-five-artist-tools/" data-format="news" data-topics="AI,video,creativity">
+    <div class="card-illus"><img src="/assets/covers/cover-google-flow-five-artist-tools-800.webp" srcset="/assets/covers/cover-google-flow-five-artist-tools-800.webp 800w, /assets/covers/cover-google-flow-five-artist-tools.webp 2048w" sizes="(max-width: 640px) 100vw, (max-width: 900px) 50vw, 368px" alt="Abstract soft-3D illustration of a film camera beside a character sheet showing the same face at different ages, with warm orange light passing through glass prisms" width="640" height="360" loading="lazy" style="width:100%;height:100%;object-fit:cover;display:block"></div>
+    <div class="card-body">
+      <div class="card-chips"><span class="chip">News</span></div>
+      <h3 class="card-title">Google Flow adds five artist-built tools for video creators</h3>
+      <p class="card-meta">16 Nov 2026 • 4 min read</p>
+    </div>
+  </a>
+    <a class="card" href="/en/articles/google-gemini-4-code-stolen-christmas/" data-format="news" data-topics="AI,Google,security">
+    <div class="card-illus"><img src="/assets/covers/cover-google-gemini-4-code-stolen-christmas-800.webp" srcset="/assets/covers/cover-google-gemini-4-code-stolen-christmas-800.webp 800w, /assets/covers/cover-google-gemini-4-code-stolen-christmas.webp 2048w" sizes="(max-width: 640px) 100vw, (max-width: 900px) 50vw, 368px" alt="Illustration of a navy vault door ajar with orange light spilling out and two glowing model orbs inside" width="640" height="360" loading="lazy" style="width:100%;height:100%;object-fit:cover;display:block"></div>
+    <div class="card-body">
+      <div class="card-chips"><span class="chip">News</span></div>
+      <h3 class="card-title">A hacker stole Gemini 4 code from Google over Christmas</h3>
+      <p class="card-meta">31 Dec 2026 • 4 min read</p>
+    </div>
+  </a>
+    </div>
+  </div>
+  <section class="comments" aria-label="Comments">
+    <h2 class="h2">Comments</h2>
+    <div id="giscus-container"></div>
+  </section>
+</article>
+<script>
+(function () {
+  var c = document.getElementById('giscus-container');
+  if (!c) return;
+  var s = document.createElement('script');
+  s.src = 'https://giscus.app/client.js';
+  s.async = true;
+  s.crossOrigin = 'anonymous';
+  s.setAttribute('data-repo', 'hey-nous/blog');
+  s.setAttribute('data-repo-id', 'R_kgDOTDK0Dw');
+  s.setAttribute('data-category', 'General');
+  s.setAttribute('data-category-id', 'DIC_kwDOTDK0D84DJVU7');
+  s.setAttribute('data-mapping', 'pathname');
+  s.setAttribute('data-strict', '0');
+  s.setAttribute('data-reactions-enabled', '1');
+  s.setAttribute('data-emit-metadata', '0');
+  s.setAttribute('data-input-position', 'top');
+  s.setAttribute('data-lang', document.documentElement.lang || 'en');
+  s.setAttribute('data-theme', document.documentElement.getAttribute('data-theme') === 'dark' ? 'dark' : 'light');
+  c.appendChild(s);
+})();
+</script>
+<script>
+(function () {
+  var bar = document.getElementById('readingProgress');
+  if (!bar) return;
+  var ticking = false;
+  function update() {
+    var h = document.documentElement;
+    var max = h.scrollHeight - h.clientHeight;
+    var p = max > 0 ? Math.min(1, Math.max(0, (h.scrollTop || document.body.scrollTop) / max)) : 0;
+    bar.style.transform = 'scaleX(' + p + ')';
+    ticking = false;
+  }
+  window.addEventListener('scroll', function () {
+    if (!ticking) { ticking = true; requestAnimationFrame(update); }
+  }, { passive: true });
+  window.addEventListener('resize', update);
+  update();
+})();
+</script>
+
+</main>
+<footer class="site-footer">
+  <div class="container bar">
+    <div>
+      <a class="wordmark" href="/en/" style="font-size:22px">hey<span class="dot">.</span>nous</a>
+      <p class="tag">An AI publication in English. Stay curious. Stay ahead.</p>
+      <p class="fine" style="margin-top:10px">
+        <a href="https://github.com/hey-nous" target="_blank" rel="noopener">GitHub</a> ·
+        <a href="https://www.instagram.com/hey.nous" target="_blank" rel="noopener">Instagram</a> ·
+        <a href="https://www.threads.com/@hey.nous" target="_blank" rel="noopener">Threads</a> ·
+        <a href="https://www.tiktok.com/@hey_nous" target="_blank" rel="noopener">TikTok</a> ·
+        <a href="https://x.com/hey_nous" target="_blank" rel="noopener">X</a> ·
+        <a href="/en/feed.xml" type="application/rss+xml">RSS</a>
+      </p>
+    </div>
+    <div>
+      <span class="locale-switch" role="group" aria-label="Language / Bahasa">
+        <a href="/id/artikel/qwen-image-3-5-edit-100-kali/" aria-current="false">ID</a><a href="/en/articles/qwen-image-3-5/" aria-current="true">EN</a>
+      </span>
+      <p class="fine">© 2026 hey.nous<br>Independent AI publication.</p>
+    </div>
+  </div>
+</footer>
+<script>
+(function () {
+  var btn = document.getElementById('menuBtn');
+  var nav = document.getElementById('siteNav');
+  if (btn && nav) btn.addEventListener('click', function () {
+    var open = nav.classList.toggle('open');
+    btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  var tt = document.getElementById('themeToggle');
+  var meta = document.getElementById('themeColor');
+  function sync(dark) {
+    if (tt) tt.setAttribute('aria-pressed', dark ? 'true' : 'false');
+    if (meta) meta.setAttribute('content', dark ? '#0D1220' : '#F7F3EC');
+  }
+  sync(document.documentElement.getAttribute('data-theme') === 'dark');
+  if (tt) tt.addEventListener('click', function () {
+    var dark = document.documentElement.getAttribute('data-theme') !== 'dark';
+    document.documentElement.setAttribute('data-theme', dark ? 'dark' : 'light');
+    try { localStorage.setItem('hn-theme', dark ? 'dark' : 'light'); } catch (e) {}
+    sync(dark);
+    var gf = document.querySelector('iframe.giscus-frame');
+    if (gf) {
+      try { gf.contentWindow.postMessage({ giscus: { setConfig: { theme: dark ? 'dark' : 'light' } } }, 'https://giscus.app'); } catch (e) {}
+    }
+  });
+})();
+</script>
+<!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "ba223815718c4598825d3c1c428cc8e6"}'></script><!-- End Cloudflare Web Analytics -->
+</body>
+</html>
