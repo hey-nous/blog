@@ -17,6 +17,7 @@
 
 ## Indonesia
 - [Beranda](https://nous.my.id/id/): cerita terbaru
+- [Grok 5 masuk beta, dekat di belakang Claude dan GPT](https://nous.my.id/id/artikel/grok-5-beta-akses-terbatas/): SpaceX Super Intelligence membuka Grok 5 dalam beta terbatas pada 31 Desember, dengan skor independen 60 yang menempatkannya tepat di belakang model Claude dan GPT terbaik.
 - [Qwen-Image-3.5 mengedit gambar yang sama 100 kali](https://nous.my.id/id/artikel/qwen-image-3-5-edit-100-kali/): Model gambar baru Alibaba berjanji hanya mengubah bagian yang Anda minta, sampai lebih dari 100 putaran edit, dengan hingga 10 gambar referensi dan transparansi bawaan.
 - [Peretas mencuri kode Gemini 4 dari Google saat Natal](https://nous.my.id/id/artikel/google-kode-gemini-4-dicuri-natal/): Google bilang penyerang memakai celah yang melibatkan kredensial karyawan untuk menyalin kode Gemini 4 Hydrogen dan Carbon pada 24 dan 25 Desember. Data pengguna tidak tersentuh, kata Google, tapi mereka belum bilang apakah bobot modelnya ikut diambil.
 - [Anthropic hapus pemeriksaan perangkat tersembunyi Claude](https://nous.my.id/id/artikel/anthropic-hapus-pemeriksaan-perangkat-claude/): Anthropic bilang uji pencegahan penipuan berjalan di Claude Desktop dari 15 sampai 27 Desember pada kurang dari 10% akun personal, mengumpulkan detail perangkat tanpa memberi tahu pengguna. Ujinya sudah mati, datanya sedang dihapus, dan memperbarui aplikasi menghapus kodenya.
