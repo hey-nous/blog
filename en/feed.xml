@@ -5,8 +5,15 @@
     <link>https://nous.my.id/en/</link>
     <description>An AI publication in English. Stay curious. Stay ahead.</description>
     <language>en-us</language>
-    <lastBuildDate>Thu, 31 Dec 2026 23:56:58 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 23:56:25 GMT</lastBuildDate>
     <generator>hey.nous build.js</generator>
+    <item>
+      <title>Grok 5 is in beta, close behind Claude and GPT</title>
+      <link>https://nous.my.id/en/articles/grok-5-beta/</link>
+      <guid isPermaLink="true">https://nous.my.id/en/articles/grok-5-beta/</guid>
+      <pubDate>Fri, 01 Jan 2027 17:00:00 GMT</pubDate>
+      <description>SpaceX Super Intelligence opened Grok 5 in a limited beta on December 31, with an independent score of 60 that puts it just behind the best Claude and GPT models.</description>
+    </item>
     <item>
       <title>Qwen-Image-3.5 edits the same picture 100 times</title>
       <link>https://nous.my.id/en/articles/qwen-image-3-5/</link>
