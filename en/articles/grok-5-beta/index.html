@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#F7F3EC" id="themeColor">
+<script>
+(function () {
+  try {
+    var t = localStorage.getItem('hn-theme');
+    if (!t) t = window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+    document.documentElement.setAttribute('data-theme', t);
+  } catch (e) { document.documentElement.setAttribute('data-theme', 'light'); }
+})();
+</script>
+<title>Grok 5 beta scores 60, near the frontier | hey.nous</title>
+<meta name="description" content="Grok 5 opened in limited beta on December 31. It scores 60 on the Artificial Analysis index, close behind Claude Opus 5.6 and GPT-6.3 Astra, at half-price API rates.">
+<link rel="canonical" href="https://nous.my.id/en/articles/grok-5-beta/">
+<link rel="alternate" hreflang="en" href="https://nous.my.id/en/articles/grok-5-beta/">
+<link rel="alternate" hreflang="id" href="https://nous.my.id/id/artikel/grok-5-beta-akses-terbatas/">
+<link rel="alternate" hreflang="x-default" href="https://nous.my.id/en/">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Grok 5 beta scores 60, near the frontier | hey.nous">
+<meta property="og:description" content="Grok 5 opened in limited beta on December 31. It scores 60 on the Artificial Analysis index, close behind Claude Opus 5.6 and GPT-6.3 Astra, at half-price API rates.">
+<meta property="og:url" content="https://nous.my.id/en/articles/grok-5-beta/">
+<meta property="og:image" content="https://nous.my.id/assets/covers/cover-grok-5-beta.jpg">
+<meta property="og:site_name" content="hey.nous">
+<meta property="og:locale" content="en_US">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Grok 5 beta scores 60, near the frontier | hey.nous">
+<meta name="twitter:description" content="Grok 5 opened in limited beta on December 31. It scores 60 on the Artificial Analysis index, close behind Claude Opus 5.6 and GPT-6.3 Astra, at half-price API rates.">
+<meta name="twitter:image" content="https://nous.my.id/assets/covers/cover-grok-5-beta.jpg">
+<meta property="article:published_time" content="2027-01-02">
+<meta property="article:modified_time" content="2027-01-02">
+<meta property="article:author" content="hey.nous">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"NewsArticle","headline":"Grok 5 is in beta, close behind Claude and GPT","description":"Grok 5 opened in limited beta on December 31. It scores 60 on the Artificial Analysis index, close behind Claude Opus 5.6 and GPT-6.3 Astra, at half-price API rates.","image":["https://nous.my.id/assets/covers/cover-grok-5-beta.jpg"],"datePublished":"2027-01-02","dateModified":"2027-01-02","inLanguage":"en","author":{"@type":"Organization","name":"hey.nous","url":"https://nous.my.id/"},"publisher":{"@type":"Organization","name":"hey.nous","url":"https://nous.my.id/","logo":{"@type":"ImageObject","url":"https://nous.my.id/assets/nous-master.jpg"}},"mainEntityOfPage":{"@type":"WebPage","@id":"https://nous.my.id/en/articles/grok-5-beta/"}}</script>
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-NRJSD87GJV"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-NRJSD87GJV');</script>
+<link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/assets/favicon-32x32.png" type="image/png" sizes="32x32">
+<link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,100..900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/styles.css?v=f1a929fc">
+<link rel="alternate" type="application/rss+xml" title="hey.nous RSS (EN)" href="/en/feed.xml">
+</head>
+<body>
+<div class="ticker ticker-top" aria-hidden="true">
+  <div class="ticker-track"><span>Stay curious <span class="sep">✦</span> Stay ahead <span class="sep">✦</span> AI, explained <span class="sep">✦</span> Verified news <span class="sep">✦</span></span><span>Stay curious <span class="sep">✦</span> Stay ahead <span class="sep">✦</span> AI, explained <span class="sep">✦</span> Verified news <span class="sep">✦</span></span></div>
+</div>
+<a class="skip" href="#main">Skip to main content</a>
+<header class="site-header">
+  <div class="container bar">
+    <a class="wordmark" href="/en/" aria-label="hey.nous — Home">hey<span class="dot">.</span>nous</a>
+    <nav class="site-nav" id="siteNav" aria-label="Main navigation">
+      <a href="/en/">Home</a>
+      <a href="/en/news/" aria-current="page">News</a>
+      <a href="/en/explainers/">Explainers</a>
+      <a href="/en/tools/">Tools</a>
+      <a href="/en/works/">Works</a>
+      <a href="/en/about/">About</a>
+    </nav>
+    <div class="header-right">
+      <a class="search-link" href="/en/search/">Search</a>
+      <button class="theme-toggle" id="themeToggle" type="button" aria-label="Toggle dark mode" aria-pressed="false">
+        <svg class="sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4.5" fill="currentColor" stroke="none"/><path d="M12 2.5v2.2M12 19.3v2.2M2.5 12h2.2M19.3 12h2.2M5 5l1.6 1.6M17.4 17.4L19 19M5 19l1.6-1.6M17.4 6.6L19 5"/></svg>
+        <svg class="moon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20 13.2A8.2 8.2 0 1 1 10.8 4 6.6 6.6 0 0 0 20 13.2z"/></svg>
+      </button>
+      <button class="menu-btn" id="menuBtn" aria-expanded="false" aria-controls="siteNav">Menu</button>
+    </div>
+  </div>
+</header>
+<main id="main">
+<div class="reading-progress" aria-hidden="true"><span id="readingProgress"></span></div>
+<article>
+  <div class="article-head">
+    <nav class="crumbs" aria-label="Breadcrumb">
+      <a href="/en/">Home</a> &nbsp;/&nbsp; News
+    </nav>
+    <div class="card-chips"><span class="chip">News</span></div>
+    <h1>Grok 5 is in beta, close behind Claude and GPT</h1>
+    <p class="dek">SpaceX Super Intelligence opened Grok 5 in a limited beta on December 31, with an independent score of 60 that puts it just behind the best Claude and GPT models.</p>
+    <p class="byline"><time datetime="2027-01-02">2 Jan 2027</time> &nbsp;•&nbsp; 4 min read</p>
+    <figure><div class="hero-illus"><img src="/assets/covers/cover-grok-5-beta-800.webp" srcset="/assets/covers/cover-grok-5-beta-800.webp 800w, /assets/covers/cover-grok-5-beta.webp 2048w" sizes="720px" alt="Soft 3D editorial illustration of a large looping ribbon of light rising toward a small rocket silhouette" width="2048" height="1152"></div>
+       <figcaption class="caption">Editorial illustration. Credit: Hey Nous.</figcaption></figure>
+  </div>
+  <div class="prose">
+    <div class="takeaways"><h2>Key takeaways</h2><ul><li>SpaceX Super Intelligence launched Grok 5 in beta on December 31, 2026, for coding, engineering, and knowledge work.</li><li>Artificial Analysis scores it 60 on its Intelligence Index, up from 34 for Grok 4.7 and behind Claude Opus 5.6 at 65 and GPT-6.3 Astra at 61.</li><li>The company says Grok 5 is a 1.8 trillion parameter looped transformer trained on 100 trillion tokens on 220,000 NVIDIA GPUs in 11 days.</li><li>Access is by application, with API pricing at $2 per million input tokens and $6 per million output, half price during the beta. No general release date was given.</li></ul></div>
+    <p>Grok 5 is finally here, but only as a <span class="hl">closed beta</span>, and its best independent score still leaves it chasing Anthropic and OpenAI.</p>
+<h2>What happened</h2>
+<p>SpaceX Super Intelligence, the company formerly known as xAI, launched <span class="hl">Grok 5</span> in beta on December 31, 2026. It pitches the model at coding, engineering, and knowledge work, including chip design, flight software, and vehicle simulation. Access is by application, enterprise customers are told to contact their account team, and no general release date was announced.</p>
+<p>The headline number comes from outside the company. Artificial Analysis gives Grok 5 a score of <span class="hl">60 on its Intelligence Index</span>, up sharply from 34 for Grok 4.7. That still trails Claude Opus 5.6 at 65 and GPT-6.3 Astra at 61 in the comparison table SpaceX published, with Claude Fable 5.2 also reported ahead at 62.</p>
+<p>SpaceX&#39;s own claims go further. It says Grok 5 exceeds all publicly available models on real-world SpaceX and Tesla engineering benchmarks, sets a record on its TeslaBench test at 85.3 percent, and costs far less per task than rivals on several knowledge-work tests. Those engineering tasks are internal, so readers cannot rerun them. Treat them as vendor results, separate from the independent index score.</p>
+<p>Under the hood, the company describes a <span class="hl">1.8 trillion parameter looped transformer</span> trained on 100 trillion tokens. It was the first model on a new C++ training stack, run across 220,000 NVIDIA GPUs in 11 days, and it is served by a new in-house inference engine. A detailed safety model card is still to come.</p>
+<aside class="infobox infobox-ringkasan"><p class="infobox-label">Summary</p><p>Grok 5 is a real jump over Grok 4.7 and close to the frontier, but it is not yet the leader on the independent score its own launch cites, and most people cannot use it yet.</p>
+</aside><h2>Why the gap matters</h2>
+<p>For a year the frontier has been a two-horse race in most public rankings. A third model within a point of GPT-6.3 Astra changes the negotiating table for API buyers, even in beta, because price is where Grok 5 looks strongest. List pricing is $2 per million input tokens and $6 per million output tokens, with $0.20 cached input, and the beta halves API prices while raising usage limits. Long context of 1 million tokens is promised after the beta at three times the standard price.</p>
+<p>That combination, near-frontier quality at a lower listed price, is the real pressure point. It does not need to beat Opus 5.6 outright to force rivals to answer on cost per finished task, which is exactly the metric SpaceX chose to highlight.</p>
+<h2>What it means for you</h2>
+<p>If you build with APIs, apply for the beta and test it on your own hardest coding or document task, comparing cost per successful result, not just price per token. The developer documentation lists the model as grok-5-beta with a 576,000-token context window, limited to selected enterprise teams during the beta, so access is not guaranteed.</p>
+<p>If you just use chatbots, nothing changes today. There is no general release, no announced subscription change, and no independent hands-on consensus yet. Wait for the model card and wider access before switching workflows based on launch charts.</p>
+<p>What is still unclear: when Grok 5 opens to everyone, how it performs outside SpaceX and Tesla&#39;s own engineering tests, and what the upcoming model card says about safety. None of those had answers at launch.</p>
+
+    <h2>Primary sources</h2><ul class="sources"><li><a href="https://spacexsi.com/news/grok-5" target="_blank" rel="noopener">Introducing Grok 5 (SpaceX Super Intelligence) ↗</a></li><li><a href="https://tsnmedia.org/grok-5-beta-launch/" target="_blank" rel="noopener">Grok 5 Enters Limited Beta for Enterprise Teams (TSN) ↗</a></li></ul>
+  </div>
+  <div class="share-row" aria-label="Share this article">
+    <span class="share-label">Share this article</span>
+    <div class="share-btns">
+      <a class="share-btn" href="https://twitter.com/intent/tweet?text=Grok%205%20is%20in%20beta%2C%20close%20behind%20Claude%20and%20GPT&url=https%3A%2F%2Fnous.my.id%2Fen%2Farticles%2Fgrok-5-beta%2F" target="_blank" rel="noopener"><span class="sdot" style="background:var(--ink)"></span>X</a>
+      <a class="share-btn" href="https://wa.me/?text=Grok%205%20is%20in%20beta%2C%20close%20behind%20Claude%20and%20GPT%20https%3A%2F%2Fnous.my.id%2Fen%2Farticles%2Fgrok-5-beta%2F" target="_blank" rel="noopener"><span class="sdot" style="background:#25D366"></span>WhatsApp</a>
+      <a class="share-btn" href="https://t.me/share/url?url=https%3A%2F%2Fnous.my.id%2Fen%2Farticles%2Fgrok-5-beta%2F&text=Grok%205%20is%20in%20beta%2C%20close%20behind%20Claude%20and%20GPT" target="_blank" rel="noopener"><span class="sdot" style="background:#229ED9"></span>Telegram</a>
+      <button class="share-btn" id="copyLink" type="button" data-url="https://nous.my.id/en/articles/grok-5-beta/" data-copied="Copied!"><span class="sdot" style="background:var(--accent)"></span>Copy link</button>
+    </div>
+  </div>
+  <script>
+  (function () {
+    var b = document.getElementById('copyLink');
+    if (!b) return;
+    b.addEventListener('click', function () {
+      var url = b.getAttribute('data-url');
+      var label = b.innerHTML;
+      function done() {
+        b.innerHTML = b.getAttribute('data-copied');
+        setTimeout(function () { b.innerHTML = label; }, 2000);
+      }
+      function fallback() {
+        var i = document.createElement('input');
+        i.value = url; document.body.appendChild(i); i.select();
+        try { document.execCommand('copy'); done(); } catch (e) {}
+        document.body.removeChild(i);
+      }
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(url).then(done).catch(fallback);
+      } else { fallback(); }
+    });
+  })();
+  </script>
+  <div class="related">
+    <h2 class="h2">Related stories</h2>
+    <div class="card-grid">
+      <a class="card" href="/en/articles/claude-opus-5-6-sonnet-5-6/" data-format="news" data-topics="AI,Anthropic,models">
+    <div class="card-illus"><img src="/assets/covers/cover-claude-opus-5-6-sonnet-5-6-800.webp" srcset="/assets/covers/cover-claude-opus-5-6-sonnet-5-6-800.webp 800w, /assets/covers/cover-claude-opus-5-6-sonnet-5-6.webp 2048w" sizes="(max-width: 640px) 100vw, (max-width: 900px) 50vw, 368px" alt="Illustration of two glowing model orbs, one large navy and one smaller orange, above a cream landscape" width="640" height="360" loading="lazy" style="width:100%;height:100%;object-fit:cover;display:block"></div>
+    <div class="card-body">
+      <div class="card-chips"><span class="chip">News</span></div>
+      <h3 class="card-title">Claude Opus 5.6 and Sonnet 5.6 are here, free tier too</h3>
+      <p class="card-meta">23 Dec 2026 • 4 min read</p>
+    </div>
+  </a>
+    <a class="card" href="/en/articles/openai-gpt-63-astra/" data-format="news" data-topics="AI,models,OpenAI">
+    <div class="card-illus"><img src="/assets/covers/cover-openai-gpt-63-astra-800.webp" srcset="/assets/covers/cover-openai-gpt-63-astra-800.webp 800w, /assets/covers/cover-openai-gpt-63-astra.webp 2048w" sizes="(max-width: 640px) 100vw, (max-width: 900px) 50vw, 368px" alt="Abstract soft-3D editorial illustration of a glowing model orb listening to sound waves and watching video frames on a cream background" width="640" height="360" loading="lazy" style="width:100%;height:100%;object-fit:cover;display:block"></div>
+    <div class="card-body">
+      <div class="card-chips"><span class="chip">News</span></div>
+      <h3 class="card-title">OpenAI&#39;s GPT-6.3 Astra can hear, see, and work for a day</h3>
+      <p class="card-meta">12 Dec 2026 • 4 min read</p>
+    </div>
+  </a>
+    <a class="card" href="/en/articles/qwen-image-3-5/" data-format="news" data-topics="AI,image generation,Alibaba">
+    <div class="card-illus"><img src="/assets/covers/cover-qwen-image-3-5-800.webp" srcset="/assets/covers/cover-qwen-image-3-5-800.webp 800w, /assets/covers/cover-qwen-image-3-5.webp 2048w" sizes="(max-width: 640px) 100vw, (max-width: 900px) 50vw, 368px" alt="Soft 3D editorial illustration of one framed picture being edited in small steps while the rest stays unchanged" width="640" height="360" loading="lazy" style="width:100%;height:100%;object-fit:cover;display:block"></div>
+    <div class="card-body">
+      <div class="card-chips"><span class="chip">News</span></div>
+      <h3 class="card-title">Qwen-Image-3.5 edits the same picture 100 times</h3>
+      <p class="card-meta">1 Jan 2027 • 4 min read</p>
+    </div>
+  </a>
+    </div>
+  </div>
+  <section class="comments" aria-label="Comments">
+    <h2 class="h2">Comments</h2>
+    <div id="giscus-container"></div>
+  </section>
+</article>
+<script>
+(function () {
+  var c = document.getElementById('giscus-container');
+  if (!c) return;
+  var s = document.createElement('script');
+  s.src = 'https://giscus.app/client.js';
+  s.async = true;
+  s.crossOrigin = 'anonymous';
+  s.setAttribute('data-repo', 'hey-nous/blog');
+  s.setAttribute('data-repo-id', 'R_kgDOTDK0Dw');
+  s.setAttribute('data-category', 'General');
+  s.setAttribute('data-category-id', 'DIC_kwDOTDK0D84DJVU7');
+  s.setAttribute('data-mapping', 'pathname');
+  s.setAttribute('data-strict', '0');
+  s.setAttribute('data-reactions-enabled', '1');
+  s.setAttribute('data-emit-metadata', '0');
+  s.setAttribute('data-input-position', 'top');
+  s.setAttribute('data-lang', document.documentElement.lang || 'en');
+  s.setAttribute('data-theme', document.documentElement.getAttribute('data-theme') === 'dark' ? 'dark' : 'light');
+  c.appendChild(s);
+})();
+</script>
+<script>
+(function () {
+  var bar = document.getElementById('readingProgress');
+  if (!bar) return;
+  var ticking = false;
+  function update() {
+    var h = document.documentElement;
+    var max = h.scrollHeight - h.clientHeight;
+    var p = max > 0 ? Math.min(1, Math.max(0, (h.scrollTop || document.body.scrollTop) / max)) : 0;
+    bar.style.transform = 'scaleX(' + p + ')';
+    ticking = false;
+  }
+  window.addEventListener('scroll', function () {
+    if (!ticking) { ticking = true; requestAnimationFrame(update); }
+  }, { passive: true });
+  window.addEventListener('resize', update);
+  update();
+})();
+</script>
+
+</main>
+<footer class="site-footer">
+  <div class="container bar">
+    <div>
+      <a class="wordmark" href="/en/" style="font-size:22px">hey<span class="dot">.</span>nous</a>
+      <p class="tag">An AI publication in English. Stay curious. Stay ahead.</p>
+      <p class="fine" style="margin-top:10px">
+        <a href="https://github.com/hey-nous" target="_blank" rel="noopener">GitHub</a> ·
+        <a href="https://www.instagram.com/hey.nous" target="_blank" rel="noopener">Instagram</a> ·
+        <a href="https://www.threads.com/@hey.nous" target="_blank" rel="noopener">Threads</a> ·
+        <a href="https://www.tiktok.com/@hey_nous" target="_blank" rel="noopener">TikTok</a> ·
+        <a href="https://x.com/hey_nous" target="_blank" rel="noopener">X</a> ·
+        <a href="/en/feed.xml" type="application/rss+xml">RSS</a>
+      </p>
+    </div>
+    <div>
+      <span class="locale-switch" role="group" aria-label="Language / Bahasa">
+        <a href="/id/artikel/grok-5-beta-akses-terbatas/" aria-current="false">ID</a><a href="/en/articles/grok-5-beta/" aria-current="true">EN</a>
+      </span>
+      <p class="fine">© 2026 hey.nous<br>Independent AI publication.</p>
+    </div>
+  </div>
+</footer>
+<script>
+(function () {
+  var btn = document.getElementById('menuBtn');
+  var nav = document.getElementById('siteNav');
+  if (btn && nav) btn.addEventListener('click', function () {
+    var open = nav.classList.toggle('open');
+    btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  var tt = document.getElementById('themeToggle');
+  var meta = document.getElementById('themeColor');
+  function sync(dark) {
+    if (tt) tt.setAttribute('aria-pressed', dark ? 'true' : 'false');
+    if (meta) meta.setAttribute('content', dark ? '#0D1220' : '#F7F3EC');
+  }
+  sync(document.documentElement.getAttribute('data-theme') === 'dark');
+  if (tt) tt.addEventListener('click', function () {
+    var dark = document.documentElement.getAttribute('data-theme') !== 'dark';
+    document.documentElement.setAttribute('data-theme', dark ? 'dark' : 'light');
+    try { localStorage.setItem('hn-theme', dark ? 'dark' : 'light'); } catch (e) {}
+    sync(dark);
+    var gf = document.querySelector('iframe.giscus-frame');
+    if (gf) {
+      try { gf.contentWindow.postMessage({ giscus: { setConfig: { theme: dark ? 'dark' : 'light' } } }, 'https://giscus.app'); } catch (e) {}
+    }
+  });
+})();
+</script>
+<!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "ba223815718c4598825d3c1c428cc8e6"}'></script><!-- End Cloudflare Web Analytics -->
+</body>
+</html>
